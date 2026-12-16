@@ -1,0 +1,17 @@
+[Unit]
+Description=Paper 26.3 private staging
+After=network-online.target nftables.service
+StartLimitIntervalSec=300
+StartLimitBurst=3
+[Service]
+User=mcadmin
+WorkingDirectory=/home/mcadmin/minecraft-server-paper/runtime
+ExecStartPre=+/usr/sbin/nft -f /etc/mc-stage.nft
+ExecStart=/home/mcadmin/minecraft-server-paper/ops/start
+Restart=on-failure
+RestartSec=12
+TimeoutStopSec=150
+SuccessExitStatus=143
+UMask=0077
+[Install]
+WantedBy=multi-user.target

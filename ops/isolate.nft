@@ -1,0 +1,9 @@
+table inet mc_stage
+flush table inet mc_stage
+table inet mc_stage {
+ chain input {
+ type filter hook input priority -20; policy accept;
+ iifname != "lo" tcp dport 25565 drop
+ iifname != "lo" udp dport 19132 drop
+ }
+}
