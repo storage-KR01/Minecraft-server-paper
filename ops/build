@@ -1,7 +1,7 @@
 #!/bin/bash
 set -eu
-mkdir -p runtime/stage
+mkdir -p stage
 d=$(mktemp -d)
 trap 'rm -rf "$d"' EXIT
-javac -proc:none -cp "$(find runtime/libraries -name '*.jar' | paste -sd:)" -d "$d" src/*.java
-jar cf runtime/stage/SortedChest.jar -C "$d" . -C src plugin.yml
+javac -proc:none -cp "$(find libraries -name '*.jar' | paste -sd:)" -d "$d" src/*.java
+jar cf stage/SortedChest.jar -C "$d" . -C src plugin.yml

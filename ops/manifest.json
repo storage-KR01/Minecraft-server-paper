@@ -35,11 +35,6 @@
     "hash": "02fb705a9e7f71aa494b264e55bd34ad4eb6dbad2114455dcff2931a0d76144a"
   },
   {
-    "path": "plugins/GravesX-2026.4.9.3.jar",
-    "url": "https://cdn.modrinth.com/data/vCFaodCy/versions/4n77mgrV/GravesX-2026.4.9.3.jar",
-    "hash": "c88c52ea8ce83e57c26db6d65244b6f16e26e76b0f86c533440c638dab5e6c2c"
-  },
-  {
     "path": "plugins/BackPacksPlus-2.1.0.jar",
     "url": "https://cdn.modrinth.com/data/CGa6dQQX/versions/DUPAueQ2/BackPacksPlus-2.1.0.jar",
     "hash": "7eac27e565c509b24bea629bca435777abf0d803a0bba86cc5cb90e71481a908"
@@ -68,5 +63,10 @@
     "path": "plugins/packetevents-spigot-2.15.1.jar",
     "url": "https://cdn.modrinth.com/data/HYKaKraK/versions/qayhOCO2/packetevents-spigot-2.15.1.jar",
     "hash": "7574f06ce5bbe2fc6c342c220465eeba4bae95b1aa9765d7ae2c636f370ddd53"
+  },
+  {
+    "url": "https://cdn.modrinth.com/data/1WumOpfh/versions/V5DkYblz/BetterRIP-1.5.0.jar",
+    "hash": "70ad8eca004a5476199c5e3c7ebee1a8479165fa7cdcc754e87570eaa3810c76",
+    "path": "plugins/BetterRIP-1.5.0.jar"
   }
 ]

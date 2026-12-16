@@ -1,10 +1,17 @@
 table inet mc_stage
 flush table inet mc_stage
 table inet mc_stage {
+ set phones { type ipv4_addr; flags timeout; timeout 1h; }
+ set pcs { type ipv4_addr; flags timeout; timeout 1h; }
  chain input {
  type filter hook input priority -20; policy accept;
- iifname != "lo" tcp dport { 25565, 19132 } drop
- iifname != "lo" udp dport 19132 udp sport { 3478, 19302 } ct state established accept
- iifname != "lo" udp dport 19132 drop
+ iifname "lo" accept
+ ip saddr @phones tcp dport 19132 counter accept
+ ip saddr @phones udp dport 19132 counter accept
+ ip saddr @pcs tcp dport 25565 counter accept
+ udp dport 19132 udp sport { 3478, 19302 } ct state established counter accept
+ tcp dport 19132 counter drop
+ udp dport 19132 counter drop
+ tcp dport 25565 counter drop
  }
 }

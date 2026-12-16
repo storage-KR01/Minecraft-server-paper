@@ -7,7 +7,7 @@ out="$HOME/mc-backups/$(date -u +%Y%m%dT%H%M%SZ).tgz"
 systemctl is-active --quiet mc-paper
 sudo systemctl stop mc-paper
 trap 'sudo systemctl start mc-paper' EXIT
-tar -C runtime --exclude='./test' --exclude='./stage' --exclude='./logs' --exclude='./cache' --exclude='./libraries' --exclude='./versions' --exclude='./console.pipe' -czf "$out.tmp" .
+tar -C . --exclude='./.git' --exclude='./.paper' --exclude='./test' --exclude='./stage' --exclude='./logs' --exclude='./cache' --exclude='./libraries' --exclude='./versions' --exclude='./console.pipe' -czf "$out.tmp" .
 tar -tzf "$out.tmp" >/dev/null
 mv "$out.tmp" "$out"
 echo "$out"

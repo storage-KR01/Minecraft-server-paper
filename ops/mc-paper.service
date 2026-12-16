@@ -5,7 +5,7 @@ StartLimitIntervalSec=300
 StartLimitBurst=3
 [Service]
 User=mcadmin
-WorkingDirectory=/home/mcadmin/minecraft-server-paper/runtime
+WorkingDirectory=/home/mcadmin/minecraft-server-paper
 ExecStartPre=+/usr/sbin/nft -f /etc/mc-stage.nft
 ExecStart=/home/mcadmin/minecraft-server-paper/ops/start
 ExecStop=/home/mcadmin/minecraft-server-paper/ops/shutdown

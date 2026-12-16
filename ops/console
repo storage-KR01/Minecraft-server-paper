@@ -1,6 +1,6 @@
 #!/bin/bash
 set -eu
-cd /home/mcadmin/minecraft-server-paper/runtime
+cd /home/mcadmin/minecraft-server-paper
 test -p console.pipe
 systemctl is-active --quiet mc-paper
 timeout 4 bash -c 'printf "%s\n" "$*" >console.pipe' _ "$@"
