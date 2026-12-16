@@ -1,6 +1,6 @@
 # Cấu hình
 
-Mẫu [server.properties](../ops/server.properties) khớp với các giá trị cần thiết trong thư mục gốc. World normal ngẫu nhiên, không có preset thử nghiệm. Seed riêng của world đọc bằng `ops/console seed`, seed có thể được đọc từ world công khai. Hard, Survival bắt buộc, PvP bật, 10 người, spawn protection 0, không hardcore, không flight. Kiểm tra riêng gamerule players_sleeping_percentage 80, command_blocks_work false, keep_inventory false và pvp true. Paper 26.3 có thể giữ khóa cũ trong properties mà gamerule vẫn khác.
+Mẫu [server.properties](../ops/server.properties) khớp với các giá trị cần thiết trong thư mục gốc. World normal với seed cố định `-712425823741568675`, không có preset thử nghiệm. Seed riêng của world đọc bằng `ops/console seed`, seed có thể được đọc từ world công khai. Hard, Survival bắt buộc, PvP bật, 10 người, spawn protection 0, không hardcore, không flight. Kiểm tra riêng gamerule players_sleeping_percentage 80, command_blocks_work false, keep_inventory false và pvp true. Paper 26.3 có thể giữ khóa cũ trong properties mà gamerule vẫn khác.
 
 ## Danh tính
 
