@@ -1,0 +1,26 @@
+#!/bin/bash
+set -eu
+cd runtime
+if systemctl is-active --quiet mc-paper; then exit 1; fi
+cat >permissions.yml <<'YML'
+group.default:
+  default: true
+  children:
+    graves.teleport: false
+    graves.teleport.command: false
+    graves.gui: false
+    graves.bypass: false
+YML
+cd plugins
+sed -i 's/auth-type: online/auth-type: floodgate/' Geyser-Spigot/config.yml
+sed -i -e 's/kickNonRegistered: false/kickNonRegistered: true/' -e 's/passwordHash: SHA256/passwordHash: BCRYPT/' -e 's/minPasswordLength: 5/minPasswordLength: 12/' -e 's/maxNicknameLength: 16/maxNicknameLength: 17/' -e "s/allowedNicknameCharacters:.*/allowedNicknameCharacters: '[.a-zA-Z0-9_]*'/" AuthMe/config.yml
+sed -i '/^      grave:/,/^      placement:/ {s/time: 10800/time: 600/;s/break: true/break: false/;}
+/^      protection:/,/^        states:/ {s/enabled: false/enabled: true/;s/time: 300/time: -1/;s/killer: true/killer: false/;}
+/^      teleport:/,+2s/enabled: true/enabled: false/
+s/timeout: true/timeout: false/
+s/failure-keep-inventory: true/failure-keep-inventory: false/' GravesX/config/grave.yml
+sed -i 's/Too-Expensive-Bypass: true/Too-Expensive-Bypass: false/;/Resource-Pack:/,+3s/Enabled: true/Enabled: false/' AnvilEnhanced/config.yml
+sed -i 's/efficiency: 5/efficiency: 6/;s/unbreaking: 3/unbreaking: 4/' AnvilEnhanced/Ranks/default.yml
+sed -i 's/"maxChain": 100/"maxChain": 24/;s/"metrics": true/"metrics": false/' Veinminer/settings.json
+mkdir -p DynLight
+unzip -p DynLight-*.jar config.yml | sed 's/update-interval: 1$/update-interval: 4/;s/render-distance: 96/render-distance: 32/;/^  dropped-items:/,/^  tagged-entities:/s/: true/: false/' >DynLight/config.yml

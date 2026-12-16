@@ -1,0 +1,4 @@
+name: SortedChest
+version: '1.0'
+main: local.SortedChest
+api-version: '26.3'

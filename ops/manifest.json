@@ -58,5 +58,15 @@
     "path": "plugins/timebar-1.5.2.jar",
     "url": "https://cdn.modrinth.com/data/3w9zYjq5/versions/OlpticHz/timebar-1.5.2.jar",
     "hash": "b9e1fee7da87f48b4dd444431dea940d1365ca97daf26e1176bf3f84cb8b3489"
+  },
+  {
+    "path": "plugins/DynLight-0.1.0.jar",
+    "url": "https://cdn.modrinth.com/data/CoeYpFIH/versions/eN8eVheB/DynLight-0.1.0.jar",
+    "hash": "8a74de0fd08c056d64368e2e72d3ac83a88d84a6ea74c36dd21ca7b016827d75"
+  },
+  {
+    "path": "plugins/packetevents-spigot-2.15.1.jar",
+    "url": "https://cdn.modrinth.com/data/HYKaKraK/versions/qayhOCO2/packetevents-spigot-2.15.1.jar",
+    "hash": "7574f06ce5bbe2fc6c342c220465eeba4bae95b1aa9765d7ae2c636f370ddd53"
   }
 ]
