@@ -4,6 +4,7 @@ umask 077
 cd /home/mcadmin/minecraft-server-paper
 test "$(id -un)" = mcadmin
 if [[ -d .git ]]; then ops/install-filters; fi
+ops/restore-modrinth
 rm -f console.pipe
 mkfifo console.pipe
 exec 3<>console.pipe

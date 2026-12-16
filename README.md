@@ -11,4 +11,4 @@ Paper chạy tại gốc repository. World đang được theo dõi sẽ thay đ
 - [Mạng và chẩn đoán Terracotta](docs/NETWORK.md)
 - [Kết quả kiểm thử](docs/TEST-REPORT.md)
 
-**Repo công khai chứa seed, world, whitelist, UUID và dữ liệu gameplay.** Khóa Floodgate, danh tính NetherNet và bí mật quản trị được giữ riêng. Sau khi clone, chạy `ops/install-filters` trước lần chạy Paper đầu tiên và `ops/download` để lấy hai plugin còn thiếu. Xem [nguồn và giấy phép](docs/SOURCES.md). Các thay đổi khi chơi chưa tự động đồng bộ.
+**Repo công khai chứa seed, world, whitelist, UUID và dữ liệu gameplay.** Khóa Floodgate, danh tính NetherNet và bí mật quản trị được giữ riêng. Sau khi clone, chạy `ops/install-filters` trước lần chạy Paper đầu tiên để bảo vệ dữ liệu nhạy cảm. Khi khởi động bằng systemd, ops/start tự tải AnvilEnhanced và DynLight nếu thiếu, sau đó kiểm tra SHA-256. Xem [nguồn và giấy phép](docs/SOURCES.md). Các thay đổi khi chơi chưa tự động đồng bộ.

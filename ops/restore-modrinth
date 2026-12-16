@@ -1,0 +1,18 @@
+#!/bin/bash
+# Only restore the two download-only plugins. No network when already installed.
+set -euo pipefail
+umask 077
+mkdir -p plugins
+jq -er '.[] | select(.path | test("^plugins/(AnvilEnhanced|DynLight)-[0-9.]+[.]jar$")) | [.url,.hash,.path] | @tsv' ops/manifest.json |
+while read -r url hash path; do
+    [[ "$url" == https://cdn.modrinth.com/data/* && "$hash" =~ ^[0-9a-f]{64}$ ]] || exit 1
+    if [[ ! -f "$path" ]]; then
+        tmp=$(mktemp plugins/.restore.XXXXXXXX)
+        trap 'unlink "$tmp"' EXIT
+        curl -fsSL --proto '=https' --proto-redir '=https' --connect-timeout 10 --max-time 90 --retry 2 "$url" -o "$tmp"
+        echo "$hash  $tmp" | sha256sum -c --quiet -
+        mv "$tmp" "$path"
+        trap - EXIT
+    fi
+    echo "$hash  $path" | sha256sum -c -
+done
