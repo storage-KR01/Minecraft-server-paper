@@ -45,4 +45,8 @@ Paper Done lần đầu ở thư mục gốc lúc 10:10:18 UTC. save-all flush p
 
 ## Chuyển sang whitelist
 
-Đã gỡ AuthMe khỏi thư mục nạp và manifest. Paper bật 13 plugin, nạp 4 UUID Floodgate và từ chối tài khoản ngoài danh sách. Chưa thử đăng nhập Xbox thật. Whitelist nằm ngoài Git.
+Đã gỡ AuthMe khỏi thư mục nạp và manifest. Paper bật 13 plugin, nạp 4 UUID Floodgate và từ chối tài khoản ngoài danh sách. Chưa thử đăng nhập Xbox thật. Whitelist được đưa vào Git trong đợt đồng bộ sau đó.
+
+## Đồng bộ dữ liệu công khai
+
+Ngày 16/12/2026 lúc 12:15:11 UTC, Paper xác nhận lưu world bằng save-all flush. Commit beceefb chứa dữ liệu gameplay, whitelist và các dimension. Dữ liệu được thu khi server vẫn chạy. Đã kiểm tra 12.510 mục trong các region thay đổi bằng giải nén, kiểm tra JSON, NBT nén và SQLite quick_check. Không mô phỏng khôi phục đăng nhập hoặc đối chiếu vật phẩm trong game.

@@ -1,6 +1,6 @@
 # Plugin
 
-Tất cả 14 plugin được Paper 26.3 nhận và bật trên OpenJDK 25. Các bản Modrinth có khai báo 26.3 và không yêu cầu plugin ngoài danh sách. Thư viện Maven do Paper hoặc plugin tải khi khởi động. [Manifest](../ops/manifest.json) lưu URL chính xác và SHA-256. JAR được chọn có giấy phép MIT kèm trong file hoặc được biên dịch từ mã nguồn nội bộ. Không có yêu cầu mod client để dùng cấu hình này.
+Tất cả 14 plugin được Paper 26.3 nhận và bật trên OpenJDK 25. Các bản Modrinth có khai báo 26.3 và không yêu cầu plugin ngoài danh sách. Thư viện Maven do Paper hoặc plugin tải khi khởi động. [Manifest](../ops/manifest.json) lưu URL chính xác và SHA-256. Xem [nguồn và giấy phép](SOURCES.md) cho từng JAR. Không có yêu cầu mod client để dùng cấu hình này.
 
 Trong bảng, J là Java 26.3, B là Bedrock qua Geyser. “Chờ” là đã nạp phía server, chưa kiểm tra tương tác trên thiết bị. Đường dẫn tính từ plugins. Quyền admin chỉ dành cho console trong triển khai này.
 

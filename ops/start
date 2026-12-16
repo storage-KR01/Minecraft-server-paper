@@ -3,6 +3,7 @@ set -eu
 umask 077
 cd /home/mcadmin/minecraft-server-paper
 test "$(id -un)" = mcadmin
+if [[ -d .git ]]; then ops/install-filters; fi
 rm -f console.pipe
 mkfifo console.pipe
 exec 3<>console.pipe
