@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://fill-data.papermc.io/v1/objects/7b1ede07ecd07adea3b6fa1f6438a4e05c9ad7884306f9f91529e702be66c425/paper-26.3-277.jar",
+    "hash": "7b1ede07ecd07adea3b6fa1f6438a4e05c9ad7884306f9f91529e702be66c425",
+    "path": "paper.jar"
+  },
+  {
+    "url": "https://download.geysermc.org/v2/projects/geyser/versions/2.12.2/builds/1338/downloads/spigot",
+    "hash": "d9fc8d9a4af0e06727bead3e86cead1c4f9375e5ddfa022008e1bce2e0a55b5b",
+    "path": "plugins/Geyser-Spigot.jar"
+  },
+  {
+    "url": "https://download.geysermc.org/v2/projects/floodgate/versions/2.2.5/builds/141/downloads/spigot",
+    "hash": "21570aff9ce17d6983928e8552777760e1ede5050026b04c686b0ae112e6fd7e",
+    "path": "plugins/floodgate-spigot.jar"
+  }
+]

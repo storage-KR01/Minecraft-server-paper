@@ -1,0 +1,8 @@
+#!/bin/bash
+set -euo pipefail
+mkdir -p runtime/plugins
+jq -r '.[]|[.url,.hash,.path]|@tsv' ops/manifest.json | while read -r url hash path; do
+ curl --retry 3 -fsSL -A 'mcadmin/1.0 (github.com/storage-KR01/Minecraft-server-paper)' "$url" -o runtime/"$path".tmp
+ echo "$hash  runtime/$path.tmp" | sha256sum -c -
+ mv runtime/"$path".tmp runtime/"$path"
+done
