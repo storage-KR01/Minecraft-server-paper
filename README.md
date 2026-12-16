@@ -1,6 +1,6 @@
 # Minecraft-server-paper
 
-Paper 26.3 build 277 · OpenJDK 25 · Survival Hard · 10 chỗ. Java 26.3 và Bedrock qua Geyser/Floodgate. Chưa nghiệm thu đăng nhập bằng điện thoại. Firewall máy chủ mặc định chặn kết nối ngoài.
+Paper 26.3 build 277 · OpenJDK 25 · Survival Hard · 10 chỗ. Java 26.3 và Bedrock qua Geyser/Floodgate, chỉ dùng whitelist, không dùng AuthMe. Chưa nghiệm thu đăng nhập bằng điện thoại. Firewall máy chủ mặc định chặn kết nối ngoài.
 
 Paper chạy tại gốc repository. World đang được theo dõi sẽ thay đổi trong lúc chơi. Không checkout hoặc restore đè lên máy chủ đang chạy.
 

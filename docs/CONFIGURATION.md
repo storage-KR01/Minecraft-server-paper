@@ -4,7 +4,7 @@ Mẫu [server.properties](../ops/server.properties) khớp với các giá trị
 
 ## Danh tính
 
-Offline mode không xác minh Java qua Mojang. AuthMe dùng SQLite, BCRYPT, tối thiểu 12 ký tự, tắt phiên theo IP, chặn người chưa đăng ký. Admin tạo tài khoản trước khi thêm whitelist. Geyser dùng Floodgate và tiền tố dấu chấm, khoảng trắng đổi thành gạch dưới. Không tự miễn AuthMe cho tên bắt đầu bằng dấu chấm. Kiểm thử tên Bedrock có dấu chấm và UUID thật trước khi cho phép truy cập. Tránh truyền mật khẩu offline Java qua mạng không tin cậy, dùng VPN hoặc đường hầm mã hóa. Không tái sử dụng mật khẩu Microsoft.
+Java offline không xác minh tên qua Mojang. Chỉ dùng whitelist, không có AuthMe. Bedrock dùng Floodgate theo UUID Xbox, tên có tiền tố dấu chấm và khoảng trắng đổi thành gạch dưới. Không thêm tên Java offline tương ứng. Giữ giới hạn nguồn mạng.
 
 ## Tài nguyên
 

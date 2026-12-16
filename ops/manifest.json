@@ -20,11 +20,6 @@
     "hash": "9a389d6f33b6eb26c69dee6054e45877acca5a49aa26850c67ebdf43113d1b4a"
   },
   {
-    "path": "plugins/AuthMe-6.0.1-Paper.jar",
-    "url": "https://cdn.modrinth.com/data/9js4IEHC/versions/fPuH4uYs/AuthMe-6.0.1-Paper.jar",
-    "hash": "7704335e9e73a634d9d926344f77897f4c74f78f82453a59f5aa0f8d2722450a"
-  },
-  {
     "path": "plugins/veinminer-paper-2.14.1.jar",
     "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/br3NnBxO/veinminer-paper-2.14.1.jar",
     "hash": "5b76ed309093ee12d139e5da0048d8e5b1ad0585c1d07fbc569ee0b19c462264"

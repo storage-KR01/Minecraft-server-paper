@@ -9,8 +9,10 @@ import json,hashlib,sqlite3,yaml,pathlib
 root=pathlib.Path('.')
 for x in json.load(open('ops/manifest.json')):
  assert hashlib.file_digest(open(root/x['path'],'rb'),'sha256').hexdigest()==x['hash'],x['path']
-for f in ['whitelist.json','ops.json']:
+for f in ['ops.json']:
  assert not json.load(open(root/f)),f+' not empty, check manually'
+assert not list(root.glob('plugins/AuthMe*.jar'))
+assert json.load(open('whitelist.json')) and 'white-list=true' in (root/'server.properties').read_text()
 def props(p):
  return dict(x.split('=',1) for x in p.read_text().replace('\\:',':').splitlines() if '=' in x and not x.startswith('#'))
 p=props(root/'server.properties')
@@ -20,7 +22,7 @@ def config(file):return yaml.safe_load((root/'plugins'/file).read_text())
 g=config('BetterRIP/config.yml')
 assert g['expire_minutes']==10 and g['unlock_minutes']==-1 and not g['drop_items_on_expire'] and not g['tips']
 assert config('Geyser-Spigot/config.yml')['java']['auth-type']=='floodgate'
-for db in ['AuthMe/authme.db','BackPacksPlus/backpacks.db']:
+for db in ['BackPacksPlus/backpacks.db']:
  with sqlite3.connect('file:'+str(root/'plugins'/db)+'?mode=ro',uri=True) as c:
   assert c.execute('pragma quick_check').fetchone()==('ok',)
 print('Hashes, staging properties, access lists, graves config, Floodgate and SQLite OK')

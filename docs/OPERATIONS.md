@@ -21,20 +21,15 @@ Dịch vụ chạy khi boot. Lỗi bất thường dẫn đến thử lại sau 
 
 ## Tài khoản
 
-Chỉ tạo sau khi xác minh chủ tài khoản. Thay tên ví dụ bằng tên đã xác nhận. Đặt mật khẩu riêng trong phiên quản trị kín, không truyền qua đối số dòng lệnh. Lưu ý log quản trị có thể ghi lệnh. Dùng kênh bảo mật để chuyển mật khẩu khởi tạo.
+Chỉ thêm đúng Xbox Gamertag đã xác nhận. Không dùng /register hay /login.
 
 ```bash
-read -r -s -p 'Temporary password: ' pw
-printf 'authme register %s %s\n' 'JavaName' "$pw" >console.pipe
-unset pw
-ops/console whitelist add JavaName
 ops/console whitelist list
-ops/console whitelist remove JavaName
 ops/console fwhitelist add XboxName
 ops/console fwhitelist remove XboxName
 ```
 
-Với Bedrock, dùng tên Xbox trong fwhitelist, kiểm tra tên Floodgate thực tế cho AuthMe (mặc định .XboxName). Kiểm tra riêng UUID offline và Floodgate, không cấp OP để xử lý lỗi. Xóa khỏi whitelist không xóa dữ liệu AuthMe. Chưa thử đăng nhập thành công từ thiết bị. Trong game dùng /login qua kết nối được bảo vệ.
+Kiểm tra UUID Floodgate với whitelist list. Không cấp OP hoặc thêm tên Java trùng tên Xbox.
 
 ## Chunky
 

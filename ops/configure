@@ -18,15 +18,12 @@ group.default:
 YML
 cd plugins
 sed -i 's/auth-type: online/auth-type: floodgate/' Geyser-Spigot/config.yml
-sed -i -e 's/kickNonRegistered: false/kickNonRegistered: true/' -e 's/passwordHash: SHA256/passwordHash: BCRYPT/' -e 's/minPasswordLength: 5/minPasswordLength: 12/' -e 's/maxNicknameLength: 16/maxNicknameLength: 17/' -e "s/allowedNicknameCharacters:.*/allowedNicknameCharacters: '[.a-zA-Z0-9_]*'/" AuthMe/config.yml
 sed -i 's/Too-Expensive-Bypass: true/Too-Expensive-Bypass: false/;/Resource-Pack:/,+3s/Enabled: true/Enabled: false/' AnvilEnhanced/config.yml
 sed -i 's/efficiency: 5/efficiency: 6/;s/unbreaking: 3/unbreaking: 4/' AnvilEnhanced/Ranks/default.yml
 sed -i 's/"maxChain": 100/"maxChain": 24/;s/"metrics": true/"metrics": false/' Veinminer/settings.json
 mkdir -p DynLight
 unzip -p DynLight-*.jar config.yml | sed 's/update-interval: 1$/update-interval: 4/;s/render-distance: 96/render-distance: 32/;/^  dropped-items:/,/^  tagged-entities:/s/: true/: false/' >DynLight/config.yml
-sed -i '/geoIpDatabase:/,+2s/enabled: true/enabled: false/' AuthMe/config.yml
 sed -i '/^auto_update:/,+3s/enabled: true/enabled: false/' BetterTimber/config.yml
-sed -i 's@Please visit http://example.com to register yourself!@Contact the server administrator.@' AuthMe/messages/messages_en.yml
 sed -i 's/max_logs: 500/max_logs: 128/' BetterTimber/config.yml
 sed -i '/^Basic:\|^Advanced:\|^Mega:/{n;/Blacklist:/!i\  Blacklist: [PLAYER_HEAD, BUNDLE, SHULKER_BOX]
 }' BackPacksPlus/backpacks.yml

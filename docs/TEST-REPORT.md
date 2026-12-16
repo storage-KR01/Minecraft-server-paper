@@ -42,3 +42,7 @@ Paper Done lúc 09:52:52 UTC sau 44,239 giây. Lấy mẫu mỗi 30 giây từ 0
 Paper Done lần đầu ở thư mục gốc lúc 10:10:18 UTC. save-all flush phản hồi Saved the game. Script backup mới dừng server, ghi archive và khởi động lại. Done lúc 10:11:38 sau 38,168 giây. Cả 14 plugin bật, /graves help phản hồi. Cảnh báo offline mode vẫn đúng với cấu hình. AuthMe không có plugin phân nhóm quyền ngoài, nhưng đã từ chối login chưa đăng ký. Không xác nhận đăng nhập thành công bằng client.
 
 Đã clone branch từ GitHub vào thư mục riêng và chạy ops/download. Kiểm tra đủ 12 file region trên ba dimension, tải lại Paper và JAR còn thiếu, hash manifest đạt. Không chạy server thứ hai. Khôi phục đầy đủ cần archive riêng. GitHub cảnh báo Geyser 51,35 MiB, dưới ngưỡng 100 MiB.
+
+## Chuyển sang whitelist
+
+Đã gỡ AuthMe khỏi thư mục nạp và manifest. Paper bật 13 plugin, nạp 4 UUID Floodgate và từ chối tài khoản ngoài danh sách. Chưa thử đăng nhập Xbox thật. Whitelist nằm ngoài Git.

@@ -30,4 +30,4 @@ if kind==3:
     kind=read(p)
 reason=p.read(220)
 print("Login packet",kind,reason)
-assert kind==0 and b"Only registered users" in reason
+assert kind==0 and b"not whitelisted" in reason
