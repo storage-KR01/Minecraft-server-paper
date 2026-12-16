@@ -1,0 +1,36 @@
+# Kiểm thử nội bộ ngày 16/12/2026 UTC
+
+## Phạm vi đã kiểm chứng
+
+- Ubuntu 26.04.1 LTS x86_64, 4 vCPU, 9.7 GiB RAM, 8.0 GiB khả dụng ban đầu, không swap. Không thấy tiến trình Java hay dịch vụ Minecraft khác. Cổng game trống, nftables ban đầu không có rule.
+- Paper 26.3 build 277 stable, OpenJDK 25.0.5.1. Hash tải về đúng manifest. 14 plugin bật, Paper và Geyser đạt Done. Chunky không có tác vụ.
+- Đã thực hiện start, stop, restart, status, journal, save-all flush. World lưu ba dimension. Seed không đổi sau restart. Ngủ 80%, keep_inventory false, command_blocks_work false, pvp true. Hard, OP và whitelist trống.
+- ops/verify đối chiếu properties, cấu hình mộ, Floodgate và SQLite quick_check của AuthMe và BackPacksPlus. Archive initial.tgz có level.dat và DB.
+- Java loopback trả protocol 777 và 10 slot. LocalProbe bị AuthMe từ chối trước đăng ký. Sau khi tạo tài khoản tạm qua console, whitelist vẫn từ chối. Đã xóa tài khoản và kiểm tra còn 0 bản ghi. Đây là kiểm thử giao thức.
+- TCP 25565, UDP và TCP 19132 lắng nghe. Hai STUN server trả cùng mapping IPv4. Thiếu quyền đọc VPC. Giữ cách ly.
+- Git fsck và git lfs fsck đạt. Không có gitattributes hay pointer. Không đọc được quota billing cá nhân.
+
+## Phát hiện và xử lý
+
+|Hiện tượng|Xử lý và kết quả|
+|---|---|
+|Geyser mặc định online|Đổi sang floodgate và xác minh sau restart|
+|Gamerule command block vẫn true dù property false|Đặt minecraft:command_blocks_work false và đọc lại|
+|Thiếu PacketEvents cho AuthMe|Cài 2.15.1, hết cảnh báo inventory|
+|AuthMe thiếu MaxMind và URL mẫu|Tắt GeoIP tùy chọn, thay thông báo, kiểm tra phản hồi|
+|AnvilEnhanced yêu cầu ProtocolLib cho bypass|Tắt bypass để giữ giới hạn vanilla|
+|SIGTERM khiến GravesX báo crash và lỗi Kotlin lúc thoát|ExecStop gửi stop, đợi Java thoát. Không lặp lại|
+|Chạm giới hạn khởi động do nhiều lần thử|Reset-failed thủ công và giữ giới hạn|
+|Chặn UDP gây STUN timeout|Chỉ nhận phản hồi established từ cổng STUN, đã có hai mapping|
+|Probe trước Done bị timeout|Chờ Done rồi thử lại thành công|
+|Cảnh báo offline, GravesX library manager và armor stand|Giữ offline theo yêu cầu, thư viện tải thành công, armor-stands.tick true|
+
+## Chưa nghiệm thu
+
+Cần Java 26.3 và Bedrock Android/iOS có Xbox thật để thử đăng nhập hợp lệ, sai mật khẩu, quyền trước và sau login, giả mạo danh tính, whitelist theo UUID, cùng world và từ chối lệnh quản trị. Chưa đo tải 10 người, reboot VM, khôi phục backup hoặc độ trễ Internet.
+
+Kiểm tra từng tính năng trong PLUGINS.md bằng Survival. Thử mộ hai người ở giây 599 và 601, unload, restart, balo đang mang. Kiểm tra thao tác chạm và chuột, kéo thả, lồng balo, mở cùng lúc, rương đôi, mất kết nối, chi phí XP, hiệu lực phù phép, ánh sáng sau khi đổi dimension và thoát. Chưa xác nhận chống dupe hay mất đồ bằng gameplay.
+
+## Đo không tải
+
+Paper Done lúc 09:52:52 UTC sau 44,239 giây. Lấy mẫu mỗi 30 giây từ 09:52:59 đến 09:58:00, cùng PID 16062, 0 restart tự động. Không thấy ERROR hoặc exception trong log lần cuối. Spark báo 20 TPS trong 5 phút. Phút cuối MSPT trung vị 0,2, p95 0,3, tối đa 108,6 ms. Có tick vượt ngân sách 50 ms, chưa rõ nguyên nhân. CPU tiến trình 1%, hệ thống 6% trong phút cuối. RSS 2,39 GiB. Còn 51 GiB đĩa. Không suy rộng kết quả này sang tải thực.
