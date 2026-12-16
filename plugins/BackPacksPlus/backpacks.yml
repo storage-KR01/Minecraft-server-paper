@@ -1,0 +1,121 @@
+# More Info https://gitlab.com/aj-rom/backpacks/-/wikis/BackPack-File
+# Every top level section is one backpack. To add one, copy a section, paste it
+# at the bottom and give it a new name.
+#
+# Name:        Name of the item.
+# Title:       Title of the inventory.
+#              Name, Title and Lore take colour codes like &c and &#ff8800, and on
+#              Paper also MiniMessage tags like <gradient:red:gold>.
+# Size:        Number of slots, a multiple of 9 from 9 to 900. Up to 45 fit on one
+#              screen; above that the backpack has pages of 45 slots.
+#
+# Optional:
+# Recipe:      How it is crafted: up to 3 rows of up to 3 characters, a space is
+#              an empty slot, and the material every character stands for.
+#              Without it the backpack can only be given, or made by upgrading.
+# Upgrade:     A second recipe that turns another backpack into this one and keeps
+#              what is inside. From is the backpack to upgrade, and one of the
+#              Materials must be BACKPACK, standing for that backpack.
+# Material:    The item to use. Leave it out for a player head.
+# Texture:     Skin of the player head. Pick one on https://minecraft-heads.com/
+#              and copy its "Minecraft URL".
+# Lore:        Lines shown under the item name. %used% is the number of slots in
+#              use and %size% the number of slots. <key:key.use> is the key or
+#              button the player uses items with; on Spigot it reads "Right Click".
+# Enchanted:   true to make the item glow.
+# Model:       Item model from a resource pack, for example "myserver:backpack".
+# CustomData:  Custom model data number, for resource packs that select models that way.
+# Whitelist:   The only items that may be stored, for example [ "DIAMOND", "EMERALD" ].
+#              "#minecraft:logs" stands for every item in that item tag.
+# Blacklist:   Items that may not be stored. Ignored when there is a whitelist.
+# Sounds:      Open and Close, the sounds played when it is opened and closed.
+#              Left out, it is the sound of putting on leather armour; "" is no sound.
+# KeepOnDeath: true to let players keep it when they die.
+# Wearable:    true to let players wear it in their chest slot. Sneaking and pressing
+#              the swap hands key opens it. It shows on the player only with a
+#              resource pack that gives it a model for that.
+# AutoPickup:  true to put items the player walks over into it when their
+#              inventory is full. Needs Paper or a fork of it.
+# EnderChest:  true to open the player's ender chest instead. Size is not used then.
+Basic:
+  Blacklist: [PLAYER_HEAD, BUNDLE, SHULKER_BOX]
+  Name: "BackPack"
+  Title: "Basic BackPack"
+  Texture: "http://textures.minecraft.net/texture/8351e505989838e27287e7afbc7f97e796cab5f3598a76160c131c940d0c5"
+  Lore:
+    - "&8&m                                      "
+    - " &7Open this with &e<key:key.use>"
+    - " &7Slots used: &e%used%&7/&e%size%"
+    - "&8&m                                      "
+  Size: 27
+  Recipe:
+    Shape:
+      - "LLL"
+      - "LCL"
+      - "LLL"
+    Materials:
+      L: "LEATHER"
+      C: "CHEST"
+Advanced:
+  Blacklist: [PLAYER_HEAD, BUNDLE, SHULKER_BOX]
+  Name: "&e&lAdvanced &c&lBackPack+"
+  Title: "&e&lAdvanced&c&lBackPack"
+  Texture: "http://textures.minecraft.net/texture/a3c153c391c34e2d328a60839e683a9f82ad3048299d8bc6a39e6f915cc5a"
+  Lore:
+    - "&8&m                                      "
+    - " &7Open this with &e<key:key.use>"
+    - " &7Slots used: &e%used%&7/&e%size%"
+    - "&8&m                                      "
+  Enchanted: true
+  Size: 45
+  Upgrade:
+    From: "Basic"
+    Shape:
+      - "GGG"
+      - "GBG"
+      - "GGG"
+    Materials:
+      G: "GOLD_INGOT"
+      B: "BACKPACK"
+Mega:
+  Blacklist: [PLAYER_HEAD, BUNDLE, SHULKER_BOX]
+  Name: "&b&lMega &c&lBackPack+"
+  Title: "&b&lMega&c&lBackPack"
+  Texture: "http://textures.minecraft.net/texture/df70fab3246fe027ce0bba885a73c6e82d8ff8f358231e8461f956560cfa58f"
+  Lore:
+    - "&8&m                                      "
+    - " &7Open this with &e<key:key.use>"
+    - " &7Slots used: &e%used%&7/&e%size%"
+    - "&8&m                                      "
+  Enchanted: true
+  Size: 108
+  Upgrade:
+    From: "Advanced"
+    Shape:
+      - "DDD"
+      - "DBD"
+      - "DDD"
+    Materials:
+      D: "DIAMOND"
+      B: "BACKPACK"
+EndPack:
+  EnderChest: true
+  Name: "&5&lEndPack"
+  Title: "&5&lEndPack"
+  Texture: "http://textures.minecraft.net/texture/b12c0a39cf46a72c18fba307b815462d19974feee7a078643569decbf5b7"
+  Sounds:
+    Open: "minecraft:block.portal.trigger"
+    Close: "minecraft:block.portal.trigger"
+  Lore:
+    - "&8&m                                      "
+    - "  &7Open this with &e<key:key.use>"
+    - "  &7Slots used: &e%used%&7/&e%size%"
+    - "&8&m                                      "
+  Recipe:
+    Shape:
+      - "LLL"
+      - "LCL"
+      - "LLL"
+    Materials:
+      L: "LEATHER"
+      C: "ENDER_CHEST"

@@ -1,0 +1,96 @@
+# ==========================================
+# BetterRIP – config.yml
+# ==========================================
+# When a player dies, a grave (the player's head) is placed where they died.
+# All items stay in it - in their original slots - and the experience too.
+# Right-click or break the grave to get everything back: armor is put on again,
+# the hotbar is restored exactly like before.
+# All messages are in messages_en.yml / messages_de.yml (MiniMessage like <red> or <gradient:...> and & color codes)
+# Check the plugin page for more information: https://modrinth.com/plugin/betterrip
+# ==========================================
+# If you need help or have a bug please contact me via discord (add hassanbwo).
+# I will guarantee quick help - Thanks for supporting :)
+# ==========================================
+
+# Minutes until a grave disappears (0 = graves never disappear)
+expire_minutes: 10
+
+# What happens with the items when a grave disappears:
+# true = they drop on the ground, false = they are deleted
+drop_items_on_expire: false
+
+# Minutes until everybody can open a grave (protects the items from other players first)
+# 0 = everybody can open graves right away, -1 = only the owner (and admins) can ever open it
+unlock_minutes: -1
+
+# Maximum graves per player. When a player dies more often, the oldest grave disappears.
+# 0 = no limit
+max_graves_per_player: 5
+
+# Keep the experience in the grave (percent of the experience the player had, 0 = vanilla behaviour)
+# Vanilla only drops a small part of the experience, a grave can keep much more.
+experience_percent: 100
+
+# Put the items back into their original slots (armor, offhand, hotbar).
+# false = the items are just added to the inventory
+restore_slots: true
+
+# Hologram above the grave (texts are in the messages file)
+hologram:
+  enabled: true
+  # Height above the grave block
+  height: 1.2
+
+# A tombstone around the grave head: headstone with an engraving, grave bed, moss, candles and flowers.
+# Made of vanilla blocks (display entities) - no resource pack needed. Only on solid ground.
+tombstone:
+  enabled: true
+  # Text on the headstone ("" = no text)
+  engraving: "RIP"
+
+# Grave compass: the owner sees the direction and distance to their newest grave in the action bar,
+# until the grave is opened or disappears. Players can turn it off and on with /graves compass.
+compass:
+  enabled: false
+  # The compass is hidden when the player is this close to the grave (blocks)
+  hide_distance: 3
+
+# Small soul particles at the grave
+particles: true
+
+# Sounds (Minecraft sound names, "" = no sound)
+sounds:
+  open: "entity.experience_orb.pickup"
+  created: "block.bell.resonate"
+
+# Worlds without graves (players drop their items like in vanilla)
+disabled_worlds:
+  - example_world
+
+# One-time tip: after their first grave, players learn how to get their items back and about /graves.
+# Every player sees it only once. Text: tips.grave in the messages file.
+tips: false
+
+# Bedrock players (Geyser / Floodgate): Bedrock Edition can't show the tombstone (display entities). With
+# enabled: true they see a mossy stone wall behind the head instead - only they, the real block doesn't change.
+# Only used if Geyser or Floodgate is installed.
+bedrock:
+  enabled: true
+
+# ------------------------------------------
+# Language of all messages: en (English), de (Deutsch), fr (Français), es (Español),
+# pl (Polski), ru (Русский), pt (Português), tr (Türkçe), zh (简体中文), it (Italiano),
+# nl (Nederlands), uk (Українська), ja (日本語), vi (Tiếng Việt), ko (한국어), cs (Čeština) or id (Bahasa Indonesia)
+# You can add your own language, e.g. messages_hu.yml -> language: hu
+# /graves reload (permission betterrip.admin) reloads config and messages.
+# ------------------------------------------
+language: en
+
+# Updates from Modrinth: a newer version is always announced in the console.
+# enabled: download new versions automatically. Downloads are checked with the SHA-512 checksum from Modrinth
+#          and installed on the next server restart (plugins/update folder). Only releases for your
+#          Minecraft version and server software (Paper, Purpur, Folia) are downloaded.
+# major_versions: also download big updates (e.g. 2.x -> 3.0) automatically, otherwise they are only announced.
+auto_update:
+  enabled: false
+  major_versions: false

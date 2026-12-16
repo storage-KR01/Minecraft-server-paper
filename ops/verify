@@ -14,6 +14,7 @@ for f in ['whitelist.json','ops.json']:
 def props(p):
  return dict(x.split('=',1) for x in p.read_text().replace('\\:',':').splitlines() if '=' in x and not x.startswith('#'))
 p=props(root/'server.properties')
+assert len(props(pathlib.Path("ops/server.properties")))>60
 for k,v in props(pathlib.Path('ops/server.properties')).items():assert p[k]==v,k
 def config(file):return yaml.safe_load((root/'plugins'/file).read_text())
 g=config('BetterRIP/config.yml')

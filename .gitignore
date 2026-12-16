@@ -47,3 +47,9 @@
 *.tmp
 *.hprof
 .env*
+/plugins/Veinminer/update/
+/plugins/DynLight/players.yml
+/plugins/BackPacksPlus/lang/
+/plugins/DynLight/messages.yml
+/plugins/BetterRIP/messages_*.yml
+/plugins/BetterTimber/messages_*.yml

@@ -1,0 +1,86 @@
+# BackPacks+ by CoachL_ck
+# Wiki: https://gitlab.com/aj-rom/backpacks/-/wikis/home
+# Support: https://gitlab.com/aj-rom/backpacks/-/work_items/new?type=Issue
+# Please do not change Config-Version
+Config-Version: 5
+
+# Language used for console messages or the whole plugin if Use-Client-Language is set to false.
+Language: "en"
+
+# true to show each player the file in the lang folder that matches their game language.
+# Language is then used for the console, and for players whose language has no file.
+Use-Client-Language: true
+
+# Look for a newer version of the plugin on GitLab when the server starts, and say so in the console.
+Check-For-Update: true
+
+# Which newer versions are downloaded when one is found at startup, needs Check-For-Update:
+#   "none"   nothing is downloaded
+#   "patch"  fixes only, such as 2.1.0 to 2.1.3
+#   "minor"  fixes and new features, such as 2.1.0 to 2.4.0
+# A new major version, such as 3.0.0, is never downloaded by itself. /backpack update downloads the
+# newest version whatever this says. A downloaded version is used from the next restart on.
+Auto-Update: "none"
+
+# Enabled: true lets every player have only as many backpacks as their backpacks.limit.<number>
+# permission allows; backpacks.limit.* is for no limit. A backpack is theirs from when they open it
+# until someone else does, and they can't open one more than their limit. Ender chests are not counted,
+# and neither are backpacks that burned, despawned or fell out of the world.
+BackPackLimiter:
+  Enabled: false
+
+# The menu /backpack opens. It shows players the backpacks they may craft; clicking one shows its
+# recipe, and the recipe that upgrades another backpack into it.
+RecipeMenu:
+  # Whether or not to show the backpacks that have no recipe and can only be given
+  ShowUncraftable: false
+
+# The items of the buttons under the slots of a backpack and under the menus. Material is an item
+# name such as "ARROW". With a resource pack a button can also have Model: "namespace:path" for an
+# item model, or CustomData: <number> for packs that select models that way.
+# What the buttons are called is in the language file, under BackPack.Buttons and BackPack.Pages.
+Buttons:
+  Previous:
+    Material: "ARROW"
+  Next:
+    Material: "ARROW"
+  # The page number between the two
+  Page:
+    Material: "PAPER"
+  Sort:
+    Material: "HOPPER"
+  Deposit:
+    Material: "CHEST"
+  # Takes up the slots that hold nothing
+  Filler:
+    Material: "GRAY_STAINED_GLASS_PANE"
+
+# Enabled: true makes ender chests, and backpacks with "EnderChest: true", open a bigger ender chest
+# kept by this plugin instead of the normal one. The first time a player opens it, whatever is in
+# their normal ender chest is moved over. Turning this off again leaves those items in the plugin's
+# ender chest, where players can't reach them until it is turned back on.
+EnderChest:
+  Enabled: false
+  # Number of slots, a multiple of 9 from 27 to 900
+  Size: 54
+  # The container title
+  Title: "&5Ender Chest"
+
+# Where backpack contents are saved: "sqlite" (the file backpacks.db in this folder), "mysql",
+# "postgresql" or "mongodb". SQLite needs nothing but Type and Table; the others are servers, and
+# the rest says where the one in use is.
+# Changing anything here needs a server restart, and does not move contents that were already saved.
+Storage:
+  Type: "sqlite"
+  # The table the backpacks are kept in, or the collection in MongoDB
+  Table: "backpacks"
+  # For MongoDB this may also be a whole connection string that starts with mongodb:// or
+  # mongodb+srv://, and Port, Username and Password are then not used.
+  Host: "localhost"
+  # The port for the database server, Defaults: 3306 for MySQL, 5432 for PostgreSQL and 27017 for MongoDB
+  Port: 0
+  # The name of the database
+  Database: "minecraft"
+  # Database user credentials
+  Username: ""
+  Password: ""

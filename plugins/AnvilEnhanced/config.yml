@@ -1,0 +1,41 @@
+#########################################################
+#   _           _ _ ___      _                        _ #
+#  /_\  _ ___ _(_) | __|_ _ | |_  __ _ _ _  __ ___ __| |#
+# / _ \| ' \ V / | | _|| ' \| ' \/ _` | ' \/ _/ -_) _` |#
+#/_/ \_\_||_\_/|_|_|___|_||_|_||_\__,_|_||_\__\___\__,_|#
+#       Continued by BitByLogic, Original Author mvez73 #
+#########################################################
+
+Settings:
+  # Whether to enable the color in the anvil.
+  # If you use another plugin for renaming in color,
+  # you can disable this option to avoid conflict.
+  Color-Enabled: true
+  # Whether to bypass the too expensive vanilla check.
+  Too-Expensive-Bypass: false
+  Cost:
+    # The minimum cost of an enchantment.
+    Maximum: 40
+    # Whether to send a chat alert when the cost is higher
+    # than the maximum vanilla limit.
+    Chat-Alert: true
+    # The message to send when the cost is too high.
+    Alert-Message: "&7ᴇɴᴄʜᴀɴᴛ ᴄᴏꜱᴛ &8» &c%cost%"
+  Resource-Pack:
+    # Whether to enable the resource pack.
+    Enabled: false
+    # The URL of the resource pack.
+    # The default resource pack only contains Roman numerals
+    # beyond enchantment level 10.
+    URL: "https://github.com/mvez73/roman_numerals/raw/main/roman_numerals.zip"
+    # The SHA-1 hash of the resource pack.
+    # The SHA-1 hash MUST match the hash of the resource pack.
+    # If the hashes do not match, the resource pack will not load.
+    #
+    # Generate your own SHA-1 hash here: https://emn178.github.io/online-tools/sha1_checksum.html
+    SHA-1: "3281e3d8fa8cfdf3a47591d22dfe33f49fda0df0"
+  Update-Checker:
+    # Whether to receive notifications about new versions.
+    Enabled: true
+    # How often to check for updates (in hours).
+    Check-Interval: 12

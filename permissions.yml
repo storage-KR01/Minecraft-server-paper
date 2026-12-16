@@ -1,0 +1,13 @@
+group.default:
+  default: true
+  children:
+    backpacks.use: true
+    backpacks.use.basic: true
+    backpacks.use.advanced: true
+    backpacks.use.mega: true
+    backpacks.craft.basic: true
+    backpacks.craft.advanced: true
+    backpacks.craft.mega: true
+    betterrip.teleport: false
+    betterrip.open.others: false
+    betterrip.admin: false

@@ -1,0 +1,16 @@
+version: 1
+playersCanBreakWaystones: true
+allPlayersSeeAllWaystones: false
+sortWaystonesBy: NAME
+recipeShape:
+  - "OEO"
+  - "EBE"
+  - "OCO"
+recipeMaterials:
+  O: OBSIDIAN
+  E: ENDER_EYE
+  B: LIGHT_BLUE_CANDLE
+  C: COMPASS
+
+# The following options might break things. Only use if you know what you are doing:
+waystoneMaterial: BEACON

@@ -1,0 +1,131 @@
+# ==========================================
+# BetterTimber – config.yml
+# ==========================================
+# You can customise the axes and enchantments here:
+# If both are left blank, each axe is accepted regardless of whether it is enchanted or not.
+# If only one field is left empty, either every axe is accepted or every enchantment or none.
+# Check the plugin page for correct values:
+# https://modrinth.com/plugin/bettertimber
+# ==========================================
+# Add-on "BetterTimberEnchantment" (https://modrinth.com/plugin/bettertimberenchantment):
+# adds the enchantment "Timber" (enchanting table, villagers, loot). If it is installed, only axes with
+# the Timber enchantment fell whole trees and valid_axes / required_enchantments below are not used.
+# ==========================================
+# If you need help or have a bug please contact me via discord (add hassanbwo).
+# I will guarantee quick help - Thanks for supporting :)
+# ==========================================
+
+# Default: every axe fells whole trees. Example for a stricter setup (only a fully enchanted netherite axe):
+# valid_axes:
+#   - NETHERITE_AXE
+# required_enchantments:
+#   unbreaking: 3
+#   efficiency: 5
+#   fortune: 3
+#   mending: 1
+
+valid_axes: []
+
+required_enchantments: {}
+
+# ==========================================
+# Here you can decide whether bare hands can trigger the animation
+# ==========================================
+
+use_hand: false
+
+# ==========================================
+# Which logs belong to the tree:
+# same_wood_only: only logs of the same wood as the broken log are felled - two trees that touch each other
+#                 (e.g. an oak growing into a birch) are not felled together. false = every touching log.
+# max_logs: the biggest tree that is felled at once (logs). Bigger trees are felled up to this number.
+# Players need the permission bettertimber.use (everybody has it by default) to fell whole trees.
+# ==========================================
+
+same_wood_only: true
+max_logs: 128
+
+# ==========================================
+# Replant: a sapling of the same wood is planted where the felled tree stood (also 4 saplings for
+# 2x2 trees like dark oak and big jungle trees, mangrove propagules and nether fungi).
+# require_sapling: true = the player must have the saplings in the inventory, they are used up.
+# ==========================================
+
+replant:
+  enabled: true
+  require_sapling: false
+
+# ==========================================
+# Worlds without BetterTimber (normal block breaking there)
+# ==========================================
+
+disabled_worlds:
+  - example_world
+
+# ==========================================
+# When a player sneaks, the animation is not triggered. true by default.
+# Deactivate it here (replace true with false), the message can be changed in the messages file.
+# ==========================================
+
+sneak_skip_enabled: true
+
+# ==========================================
+# One-time tips: after a player fells the first tree, they get a short tip how to cut only one log
+# (sneak). Every player sees it only once. Text: "tip" in the messages file.
+# ==========================================
+
+tips: true
+
+# ==========================================
+# Here you can choose if only one durability point should be taken per tree or as many as the tree has logs
+# Example: If the tree has 5 logs, 5 durability points are taken (default = true)
+# If you want only 1 durability point to be taken per tree, set this to false
+# ==========================================
+
+durability_per_log: true
+
+# ==========================================
+# The leaves of a felled tree decay quickly (within a few seconds instead of minutes).
+# Leaves that still belong to another tree and leaves placed by players stay.
+# The drops (saplings, sticks, apples) are the same as in vanilla.
+# ==========================================
+
+fast_leaf_decay: true
+
+# ==========================================
+# Here you can select if the speed of the wood chopping should be according to the type of axe (default = true)
+# ==========================================
+
+axe_type_speed_enabled: true
+
+# ==========================================
+# Here you can adjust the speeds, the higher the number the slower the animation
+# ==========================================
+
+axe_speed_multipliers:
+  WOODEN_AXE: 10
+  STONE_AXE: 8
+  IRON_AXE: 6
+  GOLDEN_AXE: 4
+  DIAMOND_AXE: 3
+  NETHERITE_AXE: 2
+
+# ==========================================
+# Language of all messages: en (English), de (Deutsch), fr (Français), es (Español),
+# pl (Polski), ru (Русский), pt (Português), tr (Türkçe), zh (简体中文), it (Italiano),
+# nl (Nederlands), uk (Українська), ja (日本語), vi (Tiếng Việt), ko (한국어), cs (Čeština) or id (Bahasa Indonesia)
+# The texts are in messages_en.yml / messages_de.yml and support MiniMessage (<red>, <gradient:...>)
+# and the classic color codes (&c). You can add your own language, e.g. messages_hu.yml -> language: hu
+# /bettertimber reload (permission bettertimber.reload) reloads config and messages.
+# ==========================================
+
+language: en
+
+# Updates from Modrinth: a newer version is always announced in the console.
+# enabled: download new versions automatically. Downloads are checked with the SHA-512 checksum from Modrinth
+#          and installed on the next server restart (plugins/update folder). Only releases for your
+#          Minecraft version and server software (Paper, Purpur, Folia) are downloaded.
+# major_versions: also download big updates (e.g. 2.x -> 3.0) automatically, otherwise they are only announced.
+auto_update:
+  enabled: false
+  major_versions: false

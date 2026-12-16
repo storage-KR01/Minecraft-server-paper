@@ -1,0 +1,47 @@
+#########################################################
+#   _           _ _ ___      _                        _ #
+#  /_\  _ ___ _(_) | __|_ _ | |_  __ _ _ _  __ ___ __| |#
+# / _ \| ' \ V / | | _|| ' \| ' \/ _` | ' \/ _/ -_) _` |#
+#/_/ \_\_||_\_/|_|_|___|_||_|_||_\__,_|_||_\__\___\__,_|#
+#                                                       #
+#########################################################
+#   Developed by BitByLogic, Original Author mvez73     #
+#########################################################
+#                    <rank>.yml                         #
+#########################################################
+
+Required-Permission: "group.default"
+Priority: 0
+Too-Expensive-Limit: 40
+
+Enchantment-Limits:
+  bane_of_arthropods: 5
+  blast_protection: 4
+  depth_strider: 3
+  efficiency: 6
+  feather_falling: 4
+  fire_aspect: 2
+  fire_protection: 4
+  fortune: 3
+  frost_walker: 2
+  impaling: 5
+  knockback: 2
+  looting: 3
+  loyalty: 3
+  luck_of_the_sea: 3
+  lure: 3
+  piercing: 4
+  power: 5
+  projectile_protection: 4
+  protection: 4
+  punch: 2
+  quick_charge: 3
+  respiration: 3
+  riptide: 3
+  sharpness: 5
+  smite: 5
+  soul_speed: 3
+  sweeping: 3
+  swift_sneak: 3
+  thorns: 3
+  unbreaking: 4
