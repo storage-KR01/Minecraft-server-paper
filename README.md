@@ -1,12 +1,14 @@
 # Minecraft-server-paper
 
-Paper 26.3 build 277 chạy với Java 25 trên Ubuntu. Một world Survival Hard cho tối đa 10 người chơi Java và Bedrock. Máy chủ đang cách ly bằng nftables. Không mở Internet khi chưa kiểm tra đăng nhập hợp lệ, quyền và giao diện trên cả hai nền tảng.
+Paper 26.3 build 277 · OpenJDK 25 · Survival Hard · 10 chỗ. Java 26.3 và Bedrock qua Geyser/Floodgate. Chưa nghiệm thu đăng nhập bằng điện thoại. Firewall máy chủ mặc định chặn kết nối ngoài.
 
-- [Cài đặt và xác minh file](docs/INSTALLATION.md)
-- [Cấu hình thế giới, xác thực và hiệu năng](docs/CONFIGURATION.md)
-- [Plugin, công thức và quyền](docs/PLUGINS.md)
+Paper chạy tại gốc repository. World đang được theo dõi sẽ thay đổi trong lúc chơi. Không checkout hoặc restore đè lên máy chủ đang chạy.
+
+- [Khôi phục trên VM mới](docs/INSTALLATION.md)
+- [Cấu hình và xác thực](docs/CONFIGURATION.md)
+- [Plugin và công thức](docs/PLUGINS.md)
 - [Vận hành và sao lưu](docs/OPERATIONS.md)
-- [Mạng và firewall](docs/NETWORK.md)
+- [Mạng và chẩn đoán Terracotta](docs/NETWORK.md)
 - [Kết quả kiểm thử](docs/TEST-REPORT.md)
 
-Git chỉ lưu mã nguồn, cấu hình mẫu và manifest. World, dữ liệu người chơi và khóa nằm ngoài Git.
+**Repo công khai chứa bản chụp world và có thể tiết lộ seed.** Chỉ lưu dữ liệu đã kiểm tra, JAR có giấy phép phù hợp và cấu hình đã loại bí mật. Cần bản sao lưu riêng để khôi phục tài khoản, khóa và dữ liệu cá nhân. Không tự động push từ máy đang chạy.

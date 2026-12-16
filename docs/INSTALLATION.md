@@ -1,37 +1,26 @@
-# Cài đặt trên máy mới
+# Khôi phục trên VM mới
 
-Dùng tài khoản mcadmin tại /home/mcadmin/minecraft-server-paper. Cần OpenJDK 25 JDK, Bash, jq, curl, unzip, Python 3 với PyYAML, nftables, Git, Git LFS và systemd. Kiểm tra cổng và dịch vụ trùng trước khi cài. Không chạy lại quy trình khởi tạo trên world đang dùng.
-
-1. Clone nhánh version26-3. Kiểm tra [API Paper](https://fill.papermc.io/v3/projects/paper/versions/26.3/builds) và ops/paper.json. Chạy các lệnh bên dưới từ gốc dự án. Bản tải được cố định bằng SHA-256, không tự nâng cấp.
-2. Đọc [EULA](https://www.minecraft.net/en-us/eula). Chỉ sau khi người vận hành đồng ý mới tạo runtime/eula.txt với một dòng `eula=true`.
-3. Khởi động lần đầu trong chế độ cách ly để Paper tải thư viện và tạo file mặc định.
+Chỉ thực hiện trên đích trống. Dùng tài khoản mcadmin, Ubuntu, OpenJDK 25 JDK, git, git-lfs, curl, jq, unzip, python3-yaml, nftables và systemd. Kiểm tra không trùng cổng hoặc service. Đọc [Minecraft EULA](https://www.minecraft.net/en-us/eula) và chỉ ghi eula=true khi đã đồng ý.
 
 ```bash
 umask 077
-mkdir -m700 runtime
+cd /home/mcadmin
+git clone -b version26-3 https://github.com/storage-KR01/Minecraft-server-paper.git minecraft-server-paper
+cd minecraft-server-paper
+test -s world/level.dat && test -s ops/server.properties
 ops/download
-cp ops/server.properties runtime/
-# Tạo eula.txt sau khi chấp thuận
+cp ops/server.properties server.properties
+```
+
+Để phục hồi đầy đủ, trước khi chạy hãy giải nén bản dự phòng riêng cùng thời điểm vào thư mục tạm quyền 700 rồi khôi phục đồng bộ world, plugins, whitelist, danh sách quyền và file cấu hình. Giữ bí mật AuthMe và khóa Floodgate. Đối chiếu hash bằng ops/download. Không ghép các DB khác thời điểm. Nếu chỉ có Git, whitelist, thông tin đăng nhập, khóa và các mộ đang hoạt động không được khôi phục. Phải cấp lại danh tính an toàn.
+
+```bash
+test -s world/level.dat && grep -qx 'eula=true' eula.txt
 sudo install -m644 ops/isolate.nft /etc/mc-stage.nft
 sudo install -m644 ops/mc-paper.service /etc/systemd/system/
 sudo systemctl daemon-reload
 sudo systemctl enable --now mc-paper
-journalctl -u mc-paper -f
+journalctl -fu mc-paper
 ```
 
-Sau dòng Done của Paper, thoát journal bằng Ctrl+C và chạy
-
-```bash
-ops/console gamerule minecraft:players_sleeping_percentage 80
-ops/console gamerule minecraft:command_blocks_work false
-ops/console save-all flush
-sudo systemctl stop mc-paper
-ops/build
-cp runtime/stage/SortedChest.jar runtime/plugins/
-ops/configure
-sudo systemctl start mc-paper
-```
-
-Sau Done lần hai, chạy `ops/verify` khi whitelist và OP còn trống. Đọc log để kiểm tra gamerule và plugin. Script configure áp dụng cho file mặc định đúng phiên bản, ghi lại permissions.yml và DynLight/config.yml. Sao lưu trước khi áp dụng lại.
-
-Không đẩy runtime lên GitHub. Dùng ops/commit sau khi xem git diff --cached. Không có mẫu LFS tự động. Kiểm tra git check-attr filter và git lfs ls-files trước khi thêm tài sản lớn. File trên 100 MiB phải có quyền phân phối và đủ quota mới được đưa qua LFS.
+Nếu chỉ có Git, đợi Paper Done trong chế độ cách ly rồi dừng bằng sudo systemctl stop mc-paper. Chạy ops/configure cho AuthMe mới sinh và khởi động lại. Không áp dụng script mặc định này lên hệ thống đã tùy chỉnh. Kiểm tra seed, gamerule, permissions và danh sách plugin trước khi cho truy cập. Không dùng ops/verify khi đã có người trong whitelist vì kịch bản kiểm tra ban đầu yêu cầu danh sách trống.

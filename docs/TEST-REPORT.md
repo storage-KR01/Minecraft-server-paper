@@ -8,7 +8,7 @@
 - ops/verify đối chiếu properties, cấu hình mộ, Floodgate và SQLite quick_check của AuthMe và BackPacksPlus. Archive initial.tgz có level.dat và DB.
 - Java loopback trả protocol 777 và 10 slot. LocalProbe bị AuthMe từ chối trước đăng ký. Sau khi tạo tài khoản tạm qua console, whitelist vẫn từ chối. Đã xóa tài khoản và kiểm tra còn 0 bản ghi. Đây là kiểm thử giao thức.
 - TCP 25565, UDP và TCP 19132 lắng nghe. Hai STUN server trả cùng mapping IPv4. Thiếu quyền đọc VPC. Giữ cách ly.
-- Git fsck và git lfs fsck đạt. Không có gitattributes hay pointer. Không đọc được quota billing cá nhân.
+- Git fsck và git lfs fsck đạt. Đã thêm .gitattributes khi chuyển thư mục, không có pointer LFS. Không đọc được quota billing cá nhân.
 
 ## Phát hiện và xử lý
 
@@ -34,3 +34,11 @@ Kiểm tra từng tính năng trong PLUGINS.md bằng Survival. Thử mộ hai n
 ## Đo không tải
 
 Paper Done lúc 09:52:52 UTC sau 44,239 giây. Lấy mẫu mỗi 30 giây từ 09:52:59 đến 09:58:00, cùng PID 16062, 0 restart tự động. Không thấy ERROR hoặc exception trong log lần cuối. Spark báo 20 TPS trong 5 phút. Phút cuối MSPT trung vị 0,2, p95 0,3, tối đa 108,6 ms. Có tick vượt ngân sách 50 ms, chưa rõ nguyên nhân. CPU tiến trình 1%, hệ thống 6% trong phút cuối. RSS 2,39 GiB. Còn 51 GiB đĩa. Không suy rộng kết quả này sang tải thực.
+
+## Di chuyển sau sự cố điện thoại
+
+Đã dừng sạch, lưu archive trước khi chuyển và so sánh SHA-256 của level.dat hai bên. Seed đối chiếu qua console không đổi. Đã thay GravesX bằng BetterRIP 1.5.0, kiểm tra SHA-512 Modrinth, quyền và cấu hình 10 phút, kiểm tra đường xử lý hết hạn qua mã JAR. Không có mộ đang hoạt động để thử mất đồ sau restart hoặc unload. Giữ nguyên các plugin khác.
+
+Paper Done lần đầu ở thư mục gốc lúc 10:10:18 UTC. save-all flush phản hồi Saved the game. Script backup mới dừng server, ghi archive và khởi động lại. Done lúc 10:11:38 sau 38,168 giây. Cả 14 plugin bật, /graves help phản hồi. Cảnh báo offline mode vẫn đúng với cấu hình. AuthMe không có plugin phân nhóm quyền ngoài, nhưng đã từ chối login chưa đăng ký. Không xác nhận đăng nhập thành công bằng client.
+
+Đã clone branch từ GitHub vào thư mục riêng và chạy ops/download. Kiểm tra đủ 12 file region trên ba dimension, tải lại Paper và JAR còn thiếu, hash manifest đạt. Không chạy server thứ hai. Khôi phục đầy đủ cần archive riêng. GitHub cảnh báo Geyser 51,35 MiB, dưới ngưỡng 100 MiB.

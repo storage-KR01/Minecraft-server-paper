@@ -25,7 +25,7 @@ Chỉ tạo sau khi xác minh chủ tài khoản. Thay tên ví dụ bằng tên
 
 ```bash
 read -r -s -p 'Temporary password: ' pw
-printf 'authme register %s %s\n' 'JavaName' "$pw" >runtime/console.pipe
+printf 'authme register %s %s\n' 'JavaName' "$pw" >console.pipe
 unset pw
 ops/console whitelist add JavaName
 ops/console whitelist list
@@ -55,4 +55,4 @@ ops/console chunky continue
 
 `ops/backup` tạo gián đoạn có chủ đích. Script dừng server, tạo và đọc kiểm tra archive riêng trong ~/mc-backups rồi khởi động lại. Thư mục này chứa dữ liệu nhạy cảm. Bản initial.tgz ban đầu chỉ gồm world và plugins. Archive chỉ nằm cùng ổ đĩa VM, chưa có bản ngoài máy. Cần mã hóa và chuyển bản sao sang nơi độc lập có kiểm soát truy cập khi được phép.
 
-Phục hồi bằng cách dừng dịch vụ, giữ nguyên runtime cũ dưới tên khác, giải nén vào runtime mới quyền 700, kiểm tra chủ sở hữu và các khóa. Với initial.tgz phải bổ sung lại cấu hình và binary. Kiểm tra ở chế độ cách ly trước khi cho đăng nhập. Không ghép riêng DB balo cũ vào world mới.
+Khôi phục theo [INSTALLATION.md](INSTALLATION.md). Bản native dùng trực tiếp thư mục gốc. ops/backup sao lưu cả dữ liệu riêng, không đưa archive lên GitHub. Trước khi commit world, dừng server và kiểm tra dữ liệu cá nhân. Không dùng git add -A. Dùng Git LFS theo đường dẫn riêng cho file trên 100 MiB khi có quyền phân phối.
