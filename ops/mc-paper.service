@@ -8,6 +8,7 @@ User=mcadmin
 WorkingDirectory=/home/mcadmin/minecraft-server-paper/runtime
 ExecStartPre=+/usr/sbin/nft -f /etc/mc-stage.nft
 ExecStart=/home/mcadmin/minecraft-server-paper/ops/start
+ExecStop=/home/mcadmin/minecraft-server-paper/ops/shutdown
 Restart=on-failure
 RestartSec=12
 TimeoutStopSec=150

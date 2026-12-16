@@ -1,0 +1,6 @@
+#!/bin/bash
+set -eu
+if [[ -p console.pipe && -n ${MAINPID:-} ]]; then
+ timeout 3 bash -c 'echo stop >console.pipe'
+ while kill -0 "$MAINPID" 2>/dev/null; do sleep 1; done
+fi

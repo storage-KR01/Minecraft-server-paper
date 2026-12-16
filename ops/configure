@@ -6,6 +6,13 @@ cat >permissions.yml <<'YML'
 group.default:
   default: true
   children:
+    backpacks.use: true
+    backpacks.use.basic: true
+    backpacks.use.advanced: true
+    backpacks.use.mega: true
+    backpacks.craft.basic: true
+    backpacks.craft.advanced: true
+    backpacks.craft.mega: true
     graves.teleport: false
     graves.teleport.command: false
     graves.gui: false
@@ -24,3 +31,5 @@ sed -i 's/efficiency: 5/efficiency: 6/;s/unbreaking: 3/unbreaking: 4/' AnvilEnha
 sed -i 's/"maxChain": 100/"maxChain": 24/;s/"metrics": true/"metrics": false/' Veinminer/settings.json
 mkdir -p DynLight
 unzip -p DynLight-*.jar config.yml | sed 's/update-interval: 1$/update-interval: 4/;s/render-distance: 96/render-distance: 32/;/^  dropped-items:/,/^  tagged-entities:/s/: true/: false/' >DynLight/config.yml
+sed -i '/geoIpDatabase:/,+2s/enabled: true/enabled: false/' AuthMe/config.yml
+sed -i '/^auto_update:/,+3s/enabled: true/enabled: false/' BetterTimber/config.yml
