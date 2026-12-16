@@ -1,0 +1,29 @@
+#!/bin/bash
+set -euo pipefail
+systemctl is-active mc-paper
+systemctl is-enabled mc-paper
+grep -F 'Done (' runtime/logs/latest.log |grep 'For help'
+python3 ops/probe.py
+python3 - <<'PY'
+import json,hashlib,sqlite3,yaml,pathlib
+root=pathlib.Path('runtime')
+for x in json.load(open('ops/manifest.json')):
+ assert hashlib.file_digest(open(root/x['path'],'rb'),'sha256').hexdigest()==x['hash'],x['path']
+for f in ['whitelist.json','ops.json']:
+ assert not json.load(open(root/f)),f+' not empty, check manually'
+def props(p):
+ return dict(x.split('=',1) for x in p.read_text().replace('\\:',':').splitlines() if '=' in x and not x.startswith('#'))
+p=props(root/'server.properties')
+for k,v in props(pathlib.Path('ops/server.properties')).items():assert p[k]==v,k
+def config(file):return yaml.safe_load((root/'plugins'/file).read_text())
+g=config('GravesX/config/grave.yml')['settings']['default']['default']
+assert g['grave']['time']==600 and not g['drop']['timeout'] and not g['teleport']['enabled']
+a=g['protection']
+assert a['enabled'] and a['time']==-1 and a['open']['owner'] and not a['open']['killer'] and not a['open']['other']
+assert config('Geyser-Spigot/config.yml')['java']['auth-type']=='floodgate'
+for db in ['AuthMe/authme.db','BackPacksPlus/backpacks.db']:
+ with sqlite3.connect('file:'+str(root/'plugins'/db)+'?mode=ro',uri=True) as c:
+  assert c.execute('pragma quick_check').fetchone()==('ok',)
+print('Hashes, staging properties, access lists, graves config, Floodgate and SQLite OK')
+PY
+for cmd in "gamerule minecraft:players_sleeping_percentage" "gamerule minecraft:keep_inventory" "gamerule minecraft:command_blocks_work" "gamerule minecraft:pvp" "plugins" "geyser version" "chunky progress" "spark tps"; do ops/console "$cmd"; done

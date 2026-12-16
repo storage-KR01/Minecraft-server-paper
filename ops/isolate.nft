@@ -4,6 +4,7 @@ table inet mc_stage {
  chain input {
  type filter hook input priority -20; policy accept;
  iifname != "lo" tcp dport { 25565, 19132 } drop
+ iifname != "lo" udp dport 19132 udp sport { 3478, 19302 } ct state established accept
  iifname != "lo" udp dport 19132 drop
  }
 }
