@@ -1,0 +1,7 @@
+#!/bin/bash
+set -eu
+mkdir -p stage
+d=$(mktemp -d)
+trap 'find "$d" -depth -delete' EXIT
+javac -proc:none -cp "$(find libraries -name '*.jar' | paste -sd:)" -d "$d" src/glowingores/GlowingOres.java
+jar cf stage/GlowingOres.jar -C "$d" . -C src/glowingores plugin.yml

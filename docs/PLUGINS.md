@@ -1,6 +1,6 @@
 # Plugin
 
-Tất cả 13 plugin được Paper 26.3 nhận và bật trên OpenJDK 25. Các bản Modrinth có khai báo 26.3 và không yêu cầu plugin ngoài danh sách. Thư viện Maven do Paper hoặc plugin tải khi khởi động. [Manifest](../ops/manifest.json) lưu URL chính xác và SHA-256. JAR được chọn có giấy phép MIT kèm trong file hoặc được biên dịch từ mã nguồn nội bộ. Không có yêu cầu mod client để dùng cấu hình này.
+Tất cả 14 plugin được Paper 26.3 nhận và bật trên OpenJDK 25. Các bản Modrinth có khai báo 26.3 và không yêu cầu plugin ngoài danh sách. Thư viện Maven do Paper hoặc plugin tải khi khởi động. [Manifest](../ops/manifest.json) lưu URL chính xác và SHA-256. JAR được chọn có giấy phép MIT kèm trong file hoặc được biên dịch từ mã nguồn nội bộ. Không có yêu cầu mod client để dùng cấu hình này.
 
 Trong bảng, J là Java 26.3, B là Bedrock qua Geyser. “Chờ” là đã nạp phía server, chưa kiểm tra tương tác trên thiết bị. Đường dẫn tính từ plugins. Quyền admin chỉ dành cho console trong triển khai này.
 
@@ -15,6 +15,7 @@ Trong bảng, J là Java 26.3, B là Bedrock qua Geyser. “Chờ” là đã n�
 |[BetterRIP](https://modrinth.com/plugin/betterrip/version/V5DkYblz)|1.5.0|Tương tác trực tiếp, /graves help, betterrip.use. Tắt betterrip.teleport, betterrip.open.others và betterrip.admin|BetterRIP/config.yml|J và B chờ gameplay, chế độ Bedrock bật|
 |[TeaWaystones](https://modrinth.com/plugin/teawaystones)|1.0.9|Chế tạo, đặt và tương tác, không cần lệnh quản trị|TeaWaystones/config.yml|J / B chờ|
 |[BackPacksPlus](https://modrinth.com/plugin/backpacks-plus)|2.1.0|/bp, backpacks.use và backpacks.craft theo cấp, không give/admin|BackPacksPlus/backpacks.yml và config.yml|SQLite đạt, J / B chờ|
+|[GlowingOres](../src/glowingores/GlowingOres.java)|1.0.0 nội bộ|Tự động khi nhìn thấy quặng lộ thiên, không cần lệnh|Mã nguồn, Paper API 26.3|J hiển thị sáng, B hạt sáng, chờ kiểm tra client|
 |[SortedChest](../src/SortedChest.java)|1.0 nội bộ|Công thức Survival, tự sắp khi người cuối đóng, không lệnh|Mã nguồn, Paper API 26.3|Biên dịch và bật, J / B chờ|
 |[DynLight](https://modrinth.com/plugin/dynlight)|0.1.0|Cầm đuốc, gửi block ảo, không lệnh|DynLight/config.yml|J / B chờ, chưa xác nhận Geyser dịch ánh sáng|
 |[TimeBar](https://modrinth.com/plugin/timebar)|1.5.2|Boss bar tự hiện, không cần đồng hồ|TimeBar/config.yml|J / B chờ|
@@ -39,3 +40,7 @@ Metadata Modrinth tại lúc chọn bản cho biết BetterTimber và BetterRIP 
 AuthMe đã được gỡ. BetterRIP không cần chìa khóa, hiển thị hướng và khoảng cách đến mộ mới nhất trên action bar (ẩn trong 3 block, bật hoặc tắt bằng `/graves compass`), tắt tips, khóa cho chủ sở hữu và xóa sau 10 phút. Kiểm tra mã JAR cho thấy plugin lưu thời điểm tạo, đọc graves.yml sau restart và tải chunk bất đồng bộ khi hết hạn. Chưa kiểm thử với mộ chứa vật phẩm.
 
 Nếu chỉ muốn bộ bảy plugin, có thể tắt DynLight, AnvilEnhanced và SortedChest sau khi kiểm tra tác động. Giữ TeaWaystones và BackPacksPlus cho đến khi đã xử lý điểm dịch chuyển và vật phẩm lưu trong DB. Không xóa dữ liệu.
+
+## GlowingOres
+
+Dùng ops/build-ores để biên dịch sau lần chạy Paper đầu tiên. Bản đã biên dịch có trong plugins/GlowingOres.jar. Mỗi 10 tick, plugin tìm tối đa 16 khối quặng hoặc ancient debris trong bán kính 6 block tính từ mắt, chỉ xét chunk đã tải và mặt giáp không khí nhìn thấy được. Java dùng BlockDisplay không lưu xuống world với độ sáng 15. Người chơi Floodgate nhận hạt END_ROD tại bề mặt, không cần resource pack. Đây là hiệu ứng hiển thị, không làm sáng môi trường, thay block hoặc thay đổi loot. Cần kiểm tra thực tế trên từng thiết bị.
