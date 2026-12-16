@@ -1,0 +1,8 @@
+#!/bin/bash
+set -eu
+git diff --cached --name-only -z | while IFS= read -r -d '' f; do
+ test "$(git cat-file -s ":$f")" -le 104857600 || exit 1
+done
+git lfs status >/dev/null
+git commit -m "$1"
+git push
