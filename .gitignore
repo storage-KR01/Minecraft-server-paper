@@ -3,7 +3,6 @@
 /crash-reports/
 /console.pipe
 /world/session.lock
-/plugins/spark/tmp/
 *.log
 *.log.gz
 *.hprof
@@ -32,8 +31,10 @@
 /cache/mojang_*.jar
 /versions/*/paper-*.jar
 /libraries/
-/plugins/Geyser-Spigot/cache/default_player_skins/
+/plugins/Geyser-Spigot/cache/default_player_skins/*/*.png
 /plugins/Geyser-Spigot/cache/GeyserIntegratedPack.mcpack
-/plugins/Geyser-Spigot/locales/
+/plugins/Geyser-Spigot/locales/en_us.json
+/plugins/Geyser-Spigot/locales/vi_vn.json
+/plugins/Geyser-Spigot/locales/deprecated.json
 /plugins/.paper-remapped/
-/plugins/Veinminer/update/
+/plugins/Veinminer/update/*.jar
