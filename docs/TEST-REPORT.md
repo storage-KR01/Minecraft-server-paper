@@ -7,7 +7,7 @@
 - Đã thực hiện start, stop, restart, status, journal, save-all flush. World lưu ba dimension. Seed không đổi sau restart. Ngủ 80%, keep_inventory false, command_blocks_work false, pvp true. Hard, OP và whitelist trống.
 - ops/verify đối chiếu properties, cấu hình mộ, Floodgate và SQLite quick_check của AuthMe và BackPacksPlus. Archive initial.tgz có level.dat và DB.
 - Java loopback trả protocol 777 và 10 slot. LocalProbe bị AuthMe từ chối trước đăng ký. Sau khi tạo tài khoản tạm qua console, whitelist vẫn từ chối. Đã xóa tài khoản và kiểm tra còn 0 bản ghi. Đây là kiểm thử giao thức.
-- TCP 25565, UDP và TCP 19132 lắng nghe. Hai STUN server trả cùng mapping IPv4. Thiếu quyền đọc VPC. Giữ cách ly.
+- TCP 25565, UDP và TCP 19132 lắng nghe. Hai STUN server trả cùng mapping IPv4. Thiếu quyền đọc VPC. Đã gỡ lớp cách ly trên VM lúc 10:18 UTC.
 - Git fsck và git lfs fsck đạt. Đã thêm .gitattributes khi chuyển thư mục, không có pointer LFS. Không đọc được quota billing cá nhân.
 
 ## Phát hiện và xử lý

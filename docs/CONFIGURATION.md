@@ -4,7 +4,7 @@ Mẫu [server.properties](../ops/server.properties) khớp với các giá trị
 
 ## Danh tính
 
-Java offline không xác minh tên qua Mojang. Chỉ dùng whitelist, không có AuthMe. Bedrock dùng Floodgate theo UUID Xbox, tên có tiền tố dấu chấm và khoảng trắng đổi thành gạch dưới. Không thêm tên Java offline tương ứng. Giữ giới hạn nguồn mạng.
+Java offline không xác minh tên qua Mojang. Chỉ dùng whitelist, không có AuthMe. Bedrock dùng Floodgate theo UUID Xbox, tên có tiền tố dấu chấm và khoảng trắng đổi thành gạch dưới. Không thêm tên Java offline tương ứng. Nên giới hạn nguồn truy cập trong VPC.
 
 ## Tài nguyên
 

@@ -16,11 +16,10 @@ cp ops/server.properties server.properties
 
 ```bash
 test -s world/level.dat && grep -qx 'eula=true' eula.txt
-sudo install -m644 ops/isolate.nft /etc/mc-stage.nft
 sudo install -m644 ops/mc-paper.service /etc/systemd/system/
 sudo systemctl daemon-reload
 sudo systemctl enable --now mc-paper
 journalctl -fu mc-paper
 ```
 
-Nếu chỉ có Git, cấp lại whitelist qua Floodgate trong chế độ cách ly. Kiểm tra seed, gamerule, permissions và danh sách plugin. ops/verify yêu cầu whitelist có người và danh sách OP trống.
+Nếu chỉ có Git, cấp lại whitelist qua Floodgate trước khi cho phép truy cập qua VPC. Kiểm tra seed, gamerule, permissions và danh sách plugin. ops/verify yêu cầu whitelist có người và danh sách OP trống.
