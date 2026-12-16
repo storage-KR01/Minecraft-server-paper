@@ -1,13 +1,14 @@
 # Vận hành
 
+minecraft.service là tên khác của mc-paper.service. Cả hai cùng quản lý một tiến trình Paper.
 Dùng mcadmin và thư mục dự án. Console chỉ nhận lệnh qua FIFO nội bộ, một lệnh mỗi lần, không có dấu / ở đầu. Xem kết quả ở cửa sổ journal riêng. Không mở RCON.
 
 ```bash
 cd /home/mcadmin/minecraft-server-paper
-sudo systemctl start mc-paper
-sudo systemctl stop mc-paper
-sudo systemctl restart mc-paper
-systemctl status mc-paper --no-pager
+sudo systemctl start minecraft
+sudo systemctl stop minecraft
+sudo systemctl restart minecraft
+systemctl status minecraft --no-pager
 journalctl -fu mc-paper
 ops/console list
 ops/console plugins
