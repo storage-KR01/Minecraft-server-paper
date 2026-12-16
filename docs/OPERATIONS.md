@@ -52,3 +52,11 @@ ops/console chunky continue
 `ops/backup` tạo gián đoạn có chủ đích. Script dừng server, tạo và đọc kiểm tra archive riêng trong ~/mc-backups rồi khởi động lại. Thư mục này chứa dữ liệu nhạy cảm. Bản initial.tgz ban đầu chỉ gồm world và plugins. Archive chỉ nằm cùng ổ đĩa VM, chưa có bản ngoài máy. Cần mã hóa và chuyển bản sao sang nơi độc lập có kiểm soát truy cập khi được phép.
 
 Khôi phục theo [INSTALLATION.md](INSTALLATION.md). Bản native dùng trực tiếp thư mục gốc. ops/backup sao lưu cả dữ liệu riêng, không đưa archive lên GitHub. Trước khi commit world, dừng server và kiểm tra dữ liệu cá nhân. Không dùng git add -A. Dùng Git LFS theo đường dẫn riêng cho file trên 100 MiB khi có quyền phân phối.
+
+### Tạo trước Overworld theo 8 đợt
+
+ops/chunky-batches.py điều khiển Chunky cho vùng square tâm 0,0, tăng bán kính từ 500 đến 4000 block, mỗi lần 500. Mỗi đợt chờ Chunky hoàn tất, save-all flush, đọc trạng thái chunk từ region rồi chỉ stage các tệp địa hình và POI. Không đưa playerdata, danh sách người chơi hay khóa lên Git. Kiểm tra SHA nhánh version26-3 trên GitHub trước khi bắt đầu đợt kế tiếp.
+
+Xem tiến độ qua `journalctl -fu mc-chunky-batches`, `ops/console chunky progress` và `git log -10 --oneline`. Dùng `ops/console chunky pause` để yêu cầu dừng tạo trước. Nếu cần dừng cả quy trình, dừng mc-chunky-batches trước rồi pause Chunky. Không dừng mc-paper để tạm dừng Chunky.
+
+Chỉ chạy lại khi không còn tiến trình cũ và đã xác nhận nhánh đồng bộ. Từ thư mục dự án, truyền bán kính đầu tiên chưa push cho script. Thêm --adopt nếu tác vụ tương ứng đã bắt đầu trong logs/latest.log. Dịch vụ tạm chạy độc lập với SSH và không tự chạy lại sau reboot. Không chỉnh index hoặc push song song.
