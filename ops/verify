@@ -21,6 +21,7 @@ for k,v in props(pathlib.Path('ops/server.properties')).items():assert p[k]==v,k
 def config(file):return yaml.safe_load((root/'plugins'/file).read_text())
 g=config('BetterRIP/config.yml')
 assert g['expire_minutes']==10 and g['unlock_minutes']==-1 and not g['drop_items_on_expire'] and not g['tips']
+assert g['compass']['enabled'] and g['compass']['hide_distance']==3
 assert config('Geyser-Spigot/config.yml')['java']['auth-type']=='floodgate'
 for db in ['BackPacksPlus/backpacks.db']:
  with sqlite3.connect('file:'+str(root/'plugins'/db)+'?mode=ro',uri=True) as c:

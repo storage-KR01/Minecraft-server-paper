@@ -36,6 +36,6 @@ Metadata Modrinth tại lúc chọn bản cho biết BetterTimber và BetterRIP 
 
 ## Phạm vi giữ lại
 
-AuthMe đã được gỡ. BetterRIP không cần chìa khóa, không phát la bàn, tắt tips, khóa cho chủ sở hữu và xóa sau 10 phút. Kiểm tra mã JAR cho thấy plugin lưu thời điểm tạo, đọc graves.yml sau restart và tải chunk bất đồng bộ khi hết hạn. Chưa kiểm thử với mộ chứa vật phẩm.
+AuthMe đã được gỡ. BetterRIP không cần chìa khóa, hiển thị hướng và khoảng cách đến mộ mới nhất trên action bar (ẩn trong 3 block, bật hoặc tắt bằng `/graves compass`), tắt tips, khóa cho chủ sở hữu và xóa sau 10 phút. Kiểm tra mã JAR cho thấy plugin lưu thời điểm tạo, đọc graves.yml sau restart và tải chunk bất đồng bộ khi hết hạn. Chưa kiểm thử với mộ chứa vật phẩm.
 
 Nếu chỉ muốn bộ bảy plugin, có thể tắt DynLight, AnvilEnhanced và SortedChest sau khi kiểm tra tác động. Giữ TeaWaystones và BackPacksPlus cho đến khi đã xử lý điểm dịch chuyển và vật phẩm lưu trong DB. Không xóa dữ liệu.

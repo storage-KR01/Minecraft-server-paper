@@ -51,7 +51,7 @@ tombstone:
 # Grave compass: the owner sees the direction and distance to their newest grave in the action bar,
 # until the grave is opened or disappears. Players can turn it off and on with /graves compass.
 compass:
-  enabled: false
+  enabled: true
   # The compass is hidden when the player is this close to the grave (blocks)
   hide_distance: 3
 
