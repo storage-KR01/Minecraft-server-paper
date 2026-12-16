@@ -6,4 +6,4 @@ test "$(id -un)" = mcadmin
 rm -f console.pipe
 mkfifo console.pipe
 exec 3<>console.pipe
-exec java -Xms2G -Xmx5G -XX:+UseG1GC -Dterminal.jline=false -Dterminal.ansi=false -jar paper.jar --nogui <&3
+exec java -Duser.country=US -Xms2G -Xmx5G -XX:+UseG1GC -Dterminal.jline=false -Dterminal.ansi=false -jar paper.jar --nogui <&3

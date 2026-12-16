@@ -13,5 +13,50 @@
     "url": "https://download.geysermc.org/v2/projects/floodgate/versions/2.2.5/builds/141/downloads/spigot",
     "hash": "21570aff9ce17d6983928e8552777760e1ede5050026b04c686b0ae112e6fd7e",
     "path": "plugins/floodgate-spigot.jar"
+  },
+  {
+    "path": "plugins/Chunky-Paper-1.5.120.jar",
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/IGu4woND/Chunky-Paper-1.5.120.jar",
+    "hash": "9a389d6f33b6eb26c69dee6054e45877acca5a49aa26850c67ebdf43113d1b4a"
+  },
+  {
+    "path": "plugins/AuthMe-6.0.1-Paper.jar",
+    "url": "https://cdn.modrinth.com/data/9js4IEHC/versions/fPuH4uYs/AuthMe-6.0.1-Paper.jar",
+    "hash": "7704335e9e73a634d9d926344f77897f4c74f78f82453a59f5aa0f8d2722450a"
+  },
+  {
+    "path": "plugins/veinminer-paper-2.14.1.jar",
+    "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/br3NnBxO/veinminer-paper-2.14.1.jar",
+    "hash": "5b76ed309093ee12d139e5da0048d8e5b1ad0585c1d07fbc569ee0b19c462264"
+  },
+  {
+    "path": "plugins/BetterTimber-4.12.0.jar",
+    "url": "https://cdn.modrinth.com/data/l0XLrNVq/versions/Wx8ugiCd/BetterTimber-4.12.0.jar",
+    "hash": "02fb705a9e7f71aa494b264e55bd34ad4eb6dbad2114455dcff2931a0d76144a"
+  },
+  {
+    "path": "plugins/GravesX-2026.4.9.3.jar",
+    "url": "https://cdn.modrinth.com/data/vCFaodCy/versions/4n77mgrV/GravesX-2026.4.9.3.jar",
+    "hash": "c88c52ea8ce83e57c26db6d65244b6f16e26e76b0f86c533440c638dab5e6c2c"
+  },
+  {
+    "path": "plugins/BackPacksPlus-2.1.0.jar",
+    "url": "https://cdn.modrinth.com/data/CGa6dQQX/versions/DUPAueQ2/BackPacksPlus-2.1.0.jar",
+    "hash": "7eac27e565c509b24bea629bca435777abf0d803a0bba86cc5cb90e71481a908"
+  },
+  {
+    "path": "plugins/Waystones-1.0.9.jar",
+    "url": "https://cdn.modrinth.com/data/P9hapbJh/versions/eycmWo1H/Waystones-1.0.9.jar",
+    "hash": "1e2ea26eb6851793c6953925254f9de2862cbec6de66750d33245c8f2369905e"
+  },
+  {
+    "path": "plugins/AnvilEnhanced-3.0.4.jar",
+    "url": "https://cdn.modrinth.com/data/LShqAhqR/versions/FXUeozFF/AnvilEnhanced-3.0.4.jar",
+    "hash": "44ece9a406d1bf2f05182426f5c052886ffefafe897266bc9610fb93177999bc"
+  },
+  {
+    "path": "plugins/timebar-1.5.2.jar",
+    "url": "https://cdn.modrinth.com/data/3w9zYjq5/versions/OlpticHz/timebar-1.5.2.jar",
+    "hash": "b9e1fee7da87f48b4dd444431dea940d1365ca97daf26e1176bf3f84cb8b3489"
   }
 ]
