@@ -1,0 +1,29 @@
+# ==========================================
+# BetterTimber - Nachrichten (Deutsch)
+# ==========================================
+# Formatierung: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Farben:     <red>, <gold>, <#ff8800>
+#   Stile:      <bold>, <italic>, <underlined>
+#   Verlauf:    <gradient:#ff5555:#ffaa00>Text</gradient>
+#   Regenbogen: <rainbow>Text</rainbow>
+# Klassische Farbcodes wie &c, &l oder &#ff8800 funktionieren weiterhin.
+#
+# Die Sprache wird in der config.yml gewählt (language: de). Du kannst auch eine eigene
+# Datei anlegen, z. B. messages_fr.yml, und "language: fr" setzen. Fehlende Texte werden auf Englisch angezeigt.
+# Eine leere Nachricht ("") wird nicht gesendet.
+# ==========================================
+
+# Actionbar, wenn der Spieler während der Animation die Axt fallen lässt
+axe_dropped: "<gray>Du hast deine Axt fallen gelassen, deine <gradient:#ffaa00:#ff5500>Holzfäller</gradient>-Aktion wurde gestoppt!"
+
+# Actionbar, wenn der Spieler schleicht (sneak_skip_enabled in der config.yml)
+sneak_skip: "<gray>Du schleichst, du bist kein <gradient:#ffaa00:#ff5500>Holzfäller</gradient> mehr!"
+
+# /bettertimber reload
+reload_success: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>Konfiguration erfolgreich neu geladen!"
+no_permission: "<red>Dazu hast du keine Berechtigung."
+usage: "<red>Benutzung: /bettertimber reload"
+
+help: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>- einen Stamm abbauen und der ganze Baum fällt.<newline><gold>Schleiche</gold> <gray>beim Abbauen, um nur einen Stamm zu fällen.<newline><gold>/bettertimber reload</gold> <gray>- Config und Texte neu laden (Admin)"
+
+tip: "<gradient:#ffaa00:#ff5500>Tipp:</gradient> <gray>schleiche beim Abbauen, um nur diesen einen Stamm zu fällen."

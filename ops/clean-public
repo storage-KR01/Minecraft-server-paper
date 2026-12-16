@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""Fail closed on unexpected keys in the live server properties file."""
+import sys
+from pathlib import Path
+if sys.argv[1]=='server.properties':
+    allowed={s.partition('=')[0] for s in Path('ops/server.properties').read_text().splitlines() if '=' in s}
+    forbidden={'rcon.password','management-server-secret','management-server-tls-keystore-password'}
+    for line in sys.stdin:
+        if not line.strip() or line.startswith(('#','!')): continue
+        key,sep,val=line.rstrip('\n').partition('=')
+        if key in forbidden: continue
+        if key not in allowed or not sep or val.endswith('\\'): sys.exit('Review unexpected server.properties entry')
+        print(line,end='')
+elif sys.argv[1]=='plugins/bStats/config.yml':
+    for line in sys.stdin:
+        if not line.lstrip().lower().startswith('serveruuid:'): print(line,end='')
+elif sys.argv[1]=='banned-ips.json':
+    print('[]')
+else:
+    sys.exit('Unknown sensitive path')

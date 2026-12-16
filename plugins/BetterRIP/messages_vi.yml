@@ -1,0 +1,64 @@
+# ==========================================
+# BetterRIP - messages (Tiếng Việt)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors: <red>, <gray>, <#ff8800>   Styles: <bold>, <italic>   Gradients: <gradient:#ffaa00:#ff5555>Text</gradient>
+# Classic color codes like &c or &#ff8800 still work as well.
+# Placeholders: %player% (owner of the grave), %x% %y% %z% %world%, %time% (time left), %items%, %id%
+# Leave a message empty ("") to disable it. Missing texts fall back to English.
+# ==========================================
+
+prefix: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <dark_gray>»</dark_gray> "
+
+grave:
+  # Sent to the player after death
+  created: "<gray>Vật phẩm của bạn được giữ an toàn trong một ngôi mộ tại <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>.<newline><gray>Nó sẽ biến mất sau <gold>%time%</gold>."
+  created_no_expire: "<gray>Vật phẩm của bạn được giữ an toàn trong một ngôi mộ tại <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>."
+  restored: "<green>Bạn đã lấy lại vật phẩm của mình! <dark_gray>(%items% vật phẩm)"
+  looted: "<gray>Bạn đã mở mộ của <gold>%player%</gold>."
+  looted_owner: "<red>%player% đã mở mộ của bạn!"
+  locked: "<red>Đây là mộ của <gold>%player%</gold>. <gray>Nó sẽ mở khóa sau <gold>%time%</gold>."
+  locked_forever: "<red>Đây là mộ của <gold>%player%</gold>."
+  expired: "<gray>Mộ của bạn tại <gold>%x% %y% %z%</gold> đã biến mất."
+  oldest_removed: "<gray>Bạn có quá nhiều mộ, ngôi mộ cũ nhất đã biến mất."
+  inventory_full: "<gray>Túi đồ của bạn đã đầy, một số vật phẩm đã rơi ra."
+
+hologram:
+  # Lines above the grave, <newline> for a new line
+  text: "<gold>☠ <white>%player%</white> ☠</gold><newline><gray>%time%"
+  # %time% in the hologram when the grave never expires
+  no_expire: "<gray>R.I.P."
+
+time:
+  format_hours: "%h%h %m%m"
+  format_minutes: "%m%m %s%s"
+  format_seconds: "%s%s"
+
+commands:
+  list_header: "<gray>Mộ của <gold>%player%</gold>:"
+  list_entry: "<dark_gray>#%id%</dark_gray> <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>%items% vật phẩm · %time%"
+  list_entry_teleport: " <click:run_command:'/graves teleport %id%'><hover:show_text:'<green>Dịch chuyển'><green>[Dịch chuyển]</green></hover></click>"
+  list_empty: "<gray>Không tìm thấy mộ nào."
+  teleported: "<gray>Đã dịch chuyển đến mộ <gold>#%id%</gold>."
+  not_found: "<red>Không tìm thấy mộ <gold>#%id%</gold>."
+  player_not_found: "<red>Không tìm thấy người chơi <gold>%player%</gold>."
+  usage: "<gray>Cách dùng: <gold>/graves</gold> <dark_gray>[list [người chơi] | compass | teleport <id> | reload]"
+  reload_success: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>đã tải lại cấu hình!"
+  no_permission: "<red>Bạn không có quyền dùng lệnh này."
+  players_only: "<red>Chỉ người chơi mới dùng được lệnh này."
+  help: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>- khi bạn chết, vật phẩm được giữ trong một ngôi mộ.<newline><gold>Chuột phải</gold> <gray>vào mộ để lấy lại vật phẩm.<newline><gold>/graves</gold> <gray>- các ngôi mộ của bạn<newline><gold>/graves compass</gold> <gray>- bật/tắt la bàn mộ trên thanh hành động<newline><gold>/graves list [người chơi]</gold> <gray>- mộ của một người chơi (admin)<newline><gold>/graves teleport [id]</gold> <gray>- dịch chuyển đến một ngôi mộ (admin)<newline><gold>/graves reload</gold> <gray>- tải lại cấu hình và tin nhắn (admin)"
+
+compass:
+  # Action bar: %arrow% = direction to the grave, %distance% = blocks, also %x% %y% %z% %world%
+  text: "<gold>☠</gold> <gray>Mộ</gray> <gold><bold>%arrow%</bold></gold> <white>%distance%m"
+  other_world: "<gold>☠</gold> <gray>Mộ của bạn ở thế giới <gold>%world%"
+  enabled: "<gray>Đã <green>bật</green> la bàn mộ."
+  disabled: "<gray>Đã <red>tắt</red> la bàn mộ. <dark_gray>/graves compass"
+
+tips:
+  grave: "<gray>Mẹo: <gold>chuột phải</gold> <gray>vào mộ để lấy lại vật phẩm. Mũi tên trên thanh hành động chỉ đường, <gold>/graves</gold> <gray>liệt kê tất cả mộ của bạn."
+
+# Shown to admins (betterrip.admin) when they join and a new version exists
+update:
+  available: "<gray>Đã có phiên bản mới của BetterRIP: <gold>%version%</gold> <click:open_url:'%url%'><hover:show_text:'<green>Mở Modrinth'><green><bold>[Download]</bold></green></hover></click>"
+  downloaded: "<gray>BetterRIP <gold>%version%</gold> đã được tải xuống và sẽ được cài đặt khi máy chủ khởi động lại."

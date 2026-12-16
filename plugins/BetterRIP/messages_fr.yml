@@ -1,0 +1,64 @@
+# ==========================================
+# BetterRIP - messages (Français)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors: <red>, <gray>, <#ff8800>   Styles: <bold>, <italic>   Gradients: <gradient:#ffaa00:#ff5555>Text</gradient>
+# Classic color codes like &c or &#ff8800 still work as well.
+# Variables : %player% (propriétaire de la tombe), %x% %y% %z% %world%, %time% (temps restant), %items%, %id%
+# Un message vide ("") n'est pas envoyé. Les textes manquants sont affichés en anglais.
+# ==========================================
+
+prefix: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <dark_gray>»</dark_gray> "
+
+grave:
+  # Sent to the player after death
+  created: "<gray>Tes objets sont en sécurité dans une tombe en <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>.<newline><gray>Elle disparaît dans <gold>%time%</gold>."
+  created_no_expire: "<gray>Tes objets sont en sécurité dans une tombe en <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>."
+  restored: "<green>Tu as récupéré tes objets ! <dark_gray>(%items% objets)"
+  looted: "<gray>Tu as ouvert la tombe de <gold>%player%</gold>."
+  looted_owner: "<red>%player% a ouvert ta tombe !"
+  locked: "<red>C'est la tombe de <gold>%player%</gold>. <gray>Elle sera ouverte à tous dans <gold>%time%</gold>."
+  locked_forever: "<red>C'est la tombe de <gold>%player%</gold>."
+  expired: "<gray>Ta tombe en <gold>%x% %y% %z%</gold> a disparu."
+  oldest_removed: "<gray>Tu as trop de tombes, ta plus ancienne tombe a disparu."
+  inventory_full: "<gray>Ton inventaire est plein, certains objets sont tombés par terre."
+
+hologram:
+  # Lines above the grave, <newline> for a new line
+  text: "<gold>☠ <white>%player%</white> ☠</gold><newline><gray>%time%"
+  # %time% in the hologram when the grave never expires
+  no_expire: "<gray>R.I.P."
+
+time:
+  format_hours: "%h% h %m% min"
+  format_minutes: "%m% min %s% s"
+  format_seconds: "%s% s"
+
+commands:
+  list_header: "<gray>Tombes de <gold>%player%</gold> :"
+  list_entry: "<dark_gray>#%id%</dark_gray> <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>%items% objets · %time%"
+  list_entry_teleport: " <click:run_command:'/graves teleport %id%'><hover:show_text:'<green>Se téléporter'><green>[Téléporter]</green></hover></click>"
+  list_empty: "<gray>Aucune tombe trouvée."
+  teleported: "<gray>Téléporté à la tombe <gold>#%id%</gold>."
+  not_found: "<red>La tombe <gold>#%id%</gold> est introuvable."
+  player_not_found: "<red>Le joueur <gold>%player%</gold> est introuvable."
+  usage: "<gray>Utilisation : <gold>/graves</gold> <dark_gray>[list [joueur] | compass | teleport <id> | reload]"
+  reload_success: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>configuration rechargée !"
+  no_permission: "<red>Tu n'as pas la permission d'utiliser cette commande."
+  players_only: "<red>Cette commande ne peut être utilisée que par des joueurs."
+  help: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>- quand tu meurs, tes objets restent dans une tombe.<newline><gold>Clic droit</gold> <gray>sur ta tombe pour récupérer tes objets.<newline><gold>/graves</gold> <gray>- tes tombes<newline><gold>/graves compass</gold> <gray>- boussole de tombe dans l'action bar on/off<newline><gold>/graves list [joueur]</gold> <gray>- tombes d'un joueur (admin)<newline><gold>/graves teleport [id]</gold> <gray>- se téléporter à une tombe (admin)<newline><gold>/graves reload</gold> <gray>- recharger la config et les messages (admin)"
+
+compass:
+  # Action bar: %arrow% = direction to the grave, %distance% = blocks, also %x% %y% %z% %world%
+  text: "<gold>☠</gold> <gray>Tombe</gray> <gold><bold>%arrow%</bold></gold> <white>%distance%m"
+  other_world: "<gold>☠</gold> <gray>Ta tombe est dans <gold>%world%"
+  enabled: "<gray>Boussole de tombe <green>activée</green>."
+  disabled: "<gray>Boussole de tombe <red>désactivée</red>. <dark_gray>/graves compass"
+
+tips:
+  grave: "<gray>Astuce : <gold>clic droit</gold> <gray>sur ta tombe pour récupérer tes objets. La flèche dans l'action bar montre le chemin, <gold>/graves</gold> <gray>liste toutes tes tombes."
+
+# Shown to admins (betterrip.admin) when they join and a new version exists
+update:
+  available: "<gray>Une nouvelle version de BetterRIP est disponible : <gold>%version%</gold> <click:open_url:'%url%'><hover:show_text:'<green>Ouvrir Modrinth'><green><bold>[Télécharger]</bold></green></hover></click>"
+  downloaded: "<gray>BetterRIP <gold>%version%</gold> a été téléchargé et sera installé au prochain redémarrage du serveur."

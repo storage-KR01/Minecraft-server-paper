@@ -1,0 +1,64 @@
+# ==========================================
+# BetterRIP - mensajes (Español)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors: <red>, <gray>, <#ff8800>   Styles: <bold>, <italic>   Gradients: <gradient:#ffaa00:#ff5555>Text</gradient>
+# Classic color codes like &c or &#ff8800 still work as well.
+# Variables: %player% (dueño de la tumba), %x% %y% %z% %world%, %time% (tiempo restante), %items%, %id%
+# Un mensaje vacío ("") no se envía. Los textos que faltan se muestran en inglés.
+# ==========================================
+
+prefix: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <dark_gray>»</dark_gray> "
+
+grave:
+  # Sent to the player after death
+  created: "<gray>Tus objetos están a salvo en una tumba en <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>.<newline><gray>Desaparece en <gold>%time%</gold>."
+  created_no_expire: "<gray>Tus objetos están a salvo en una tumba en <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>."
+  restored: "<green>¡Has recuperado tus objetos! <dark_gray>(%items% objetos)"
+  looted: "<gray>Has abierto la tumba de <gold>%player%</gold>."
+  looted_owner: "<red>¡%player% ha abierto tu tumba!"
+  locked: "<red>Esta es la tumba de <gold>%player%</gold>. <gray>Se desbloquea en <gold>%time%</gold>."
+  locked_forever: "<red>Esta es la tumba de <gold>%player%</gold>."
+  expired: "<gray>Tu tumba en <gold>%x% %y% %z%</gold> ha desaparecido."
+  oldest_removed: "<gray>Tienes demasiadas tumbas, tu tumba más antigua ha desaparecido."
+  inventory_full: "<gray>Tu inventario está lleno, algunos objetos han caído al suelo."
+
+hologram:
+  # Lines above the grave, <newline> for a new line
+  text: "<gold>☠ <white>%player%</white> ☠</gold><newline><gray>%time%"
+  # %time% in the hologram when the grave never expires
+  no_expire: "<gray>R.I.P."
+
+time:
+  format_hours: "%h% h %m% min"
+  format_minutes: "%m% min %s% s"
+  format_seconds: "%s% s"
+
+commands:
+  list_header: "<gray>Tumbas de <gold>%player%</gold>:"
+  list_entry: "<dark_gray>#%id%</dark_gray> <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>%items% objetos · %time%"
+  list_entry_teleport: " <click:run_command:'/graves teleport %id%'><hover:show_text:'<green>Teletransportarse'><green>[Teletransportar]</green></hover></click>"
+  list_empty: "<gray>No se encontraron tumbas."
+  teleported: "<gray>Teletransportado a la tumba <gold>#%id%</gold>."
+  not_found: "<red>No se encontró la tumba <gold>#%id%</gold>."
+  player_not_found: "<red>No se encontró al jugador <gold>%player%</gold>."
+  usage: "<gray>Uso: <gold>/graves</gold> <dark_gray>[list [jugador] | compass | teleport <id> | reload]"
+  reload_success: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>¡configuración recargada!"
+  no_permission: "<red>No tienes permiso para usar este comando."
+  players_only: "<red>Este comando solo puede ser usado por jugadores."
+  help: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>- cuando mueres, tus objetos quedan en una tumba.<newline><gold>Clic derecho</gold> <gray>en tu tumba para recuperar tus objetos.<newline><gold>/graves</gold> <gray>- tus tumbas<newline><gold>/graves compass</gold> <gray>- brújula de tumba en la action bar sí/no<newline><gold>/graves list [jugador]</gold> <gray>- tumbas de un jugador (admin)<newline><gold>/graves teleport [id]</gold> <gray>- teletransportarse a una tumba (admin)<newline><gold>/graves reload</gold> <gray>- recargar la configuración y los mensajes (admin)"
+
+compass:
+  # Action bar: %arrow% = direction to the grave, %distance% = blocks, also %x% %y% %z% %world%
+  text: "<gold>☠</gold> <gray>Tumba</gray> <gold><bold>%arrow%</bold></gold> <white>%distance%m"
+  other_world: "<gold>☠</gold> <gray>Tu tumba está en <gold>%world%"
+  enabled: "<gray>Brújula de tumba <green>activada</green>."
+  disabled: "<gray>Brújula de tumba <red>desactivada</red>. <dark_gray>/graves compass"
+
+tips:
+  grave: "<gray>Consejo: <gold>clic derecho</gold> <gray>en tu tumba para recuperar tus objetos. La flecha en la action bar muestra el camino, <gold>/graves</gold> <gray>lista todas tus tumbas."
+
+# Shown to admins (betterrip.admin) when they join and a new version exists
+update:
+  available: "<gray>Hay una nueva versión de BetterRIP disponible: <gold>%version%</gold> <click:open_url:'%url%'><hover:show_text:'<green>Abrir Modrinth'><green><bold>[Descargar]</bold></green></hover></click>"
+  downloaded: "<gray>BetterRIP <gold>%version%</gold> se ha descargado y se instalará en el próximo reinicio del servidor."

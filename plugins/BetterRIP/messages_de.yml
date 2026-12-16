@@ -1,0 +1,64 @@
+# ==========================================
+# BetterRIP - Nachrichten (Deutsch)
+# ==========================================
+# Formatierung: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors: <red>, <gray>, <#ff8800>   Styles: <bold>, <italic>   Gradients: <gradient:#ffaa00:#ff5555>Text</gradient>
+# Klassische Farbcodes wie &c oder &#ff8800 funktionieren auch.
+# Platzhalter: %player% (Besitzer des Grabs), %x% %y% %z% %world%, %time% (Restzeit), %items%, %id%
+# Leere Nachricht ("") = wird nicht gesendet. Fehlende Texte werden auf Englisch angezeigt.
+# ==========================================
+
+prefix: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <dark_gray>»</dark_gray> "
+
+grave:
+  # Wird nach dem Tod an den Spieler gesendet
+  created: "<gray>Deine Items sind sicher in einem Grab bei <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>.<newline><gray>Es verschwindet in <gold>%time%</gold>."
+  created_no_expire: "<gray>Deine Items sind sicher in einem Grab bei <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>."
+  restored: "<green>Du hast deine Items zurück! <dark_gray>(%items% Items)"
+  looted: "<gray>Du hast das Grab von <gold>%player%</gold> geöffnet."
+  looted_owner: "<red>%player% hat dein Grab geöffnet!"
+  locked: "<red>Das ist das Grab von <gold>%player%</gold>. <gray>Es wird in <gold>%time%</gold> freigegeben."
+  locked_forever: "<red>Das ist das Grab von <gold>%player%</gold>."
+  expired: "<gray>Dein Grab bei <gold>%x% %y% %z%</gold> ist verschwunden."
+  oldest_removed: "<gray>Du hast zu viele Gräber, dein ältestes Grab ist verschwunden."
+  inventory_full: "<gray>Dein Inventar ist voll, einige Items wurden fallen gelassen."
+
+hologram:
+  # Zeilen über dem Grab, <newline> für eine neue Zeile
+  text: "<gold>☠ <white>%player%</white> ☠</gold><newline><gray>%time%"
+  # %time% im Hologramm, wenn das Grab nie verschwindet
+  no_expire: "<gray>R.I.P."
+
+time:
+  format_hours: "%h% Std. %m% Min."
+  format_minutes: "%m% Min. %s% Sek."
+  format_seconds: "%s% Sek."
+
+commands:
+  list_header: "<gray>Gräber von <gold>%player%</gold>:"
+  list_entry: "<dark_gray>#%id%</dark_gray> <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>%items% Items · %time%"
+  list_entry_teleport: " <click:run_command:'/graves teleport %id%'><hover:show_text:'<green>Teleportieren'><green>[Teleport]</green></hover></click>"
+  list_empty: "<gray>Keine Gräber gefunden."
+  teleported: "<gray>Zu Grab <gold>#%id%</gold> teleportiert."
+  not_found: "<red>Grab <gold>#%id%</gold> wurde nicht gefunden."
+  player_not_found: "<red>Spieler <gold>%player%</gold> wurde nicht gefunden."
+  usage: "<gray>Benutzung: <gold>/graves</gold> <dark_gray>[list [Spieler] | compass | teleport <ID> | reload]"
+  reload_success: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>Konfiguration neu geladen!"
+  no_permission: "<red>Dazu hast du keine Berechtigung."
+  players_only: "<red>Dieser Befehl kann nur von Spielern benutzt werden."
+  help: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>- wenn du stirbst, bleiben deine Items in einem Grab.<newline><gold>Rechtsklick</gold> <gray>auf dein Grab gibt dir deine Items zurück.<newline><gold>/graves</gold> <gray>- deine Gräber<newline><gold>/graves compass</gold> <gray>- Grab-Kompass in der Actionbar an/aus<newline><gold>/graves list [Spieler]</gold> <gray>- Gräber eines Spielers (Admin)<newline><gold>/graves teleport [ID]</gold> <gray>- zu einem Grab teleportieren (Admin)<newline><gold>/graves reload</gold> <gray>- Config und Texte neu laden (Admin)"
+
+compass:
+  # Action bar: %arrow% = direction to the grave, %distance% = blocks, also %x% %y% %z% %world%
+  text: "<gold>☠</gold> <gray>Grab</gray> <gold><bold>%arrow%</bold></gold> <white>%distance%m"
+  other_world: "<gold>☠</gold> <gray>Dein Grab ist in <gold>%world%"
+  enabled: "<gray>Grab-Kompass <green>aktiviert</green>."
+  disabled: "<gray>Grab-Kompass <red>deaktiviert</red>. <dark_gray>/graves compass"
+
+tips:
+  grave: "<gray>Tipp: <gold>Rechtsklick</gold> <gray>auf dein Grab gibt dir deine Items zurück. Der Pfeil in der Actionbar zeigt den Weg, <gold>/graves</gold> <gray>listet alle deine Gräber."
+
+# Wird Admins (betterrip.admin) beim Joinen angezeigt, wenn es eine neue Version gibt
+update:
+  available: "<gray>Eine neue Version von BetterRIP ist verfügbar: <gold>%version%</gold> <click:open_url:'%url%'><hover:show_text:'<green>Modrinth öffnen'><green><bold>[Download]</bold></green></hover></click>"
+  downloaded: "<gray>BetterRIP <gold>%version%</gold> wurde heruntergeladen und wird beim nächsten Server-Neustart installiert."

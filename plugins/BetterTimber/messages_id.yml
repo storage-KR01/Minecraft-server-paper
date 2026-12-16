@@ -1,0 +1,29 @@
+# ==========================================
+# BetterTimber - messages (Bahasa Indonesia)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors:    <red>, <gold>, <#ff8800>
+#   Styles:    <bold>, <italic>, <underlined>
+#   Gradients: <gradient:#ff5555:#ffaa00>Text</gradient>
+#   Rainbow:   <rainbow>Text</rainbow>
+# Classic color codes like &c, &l or &#ff8800 still work as well.
+#
+# Select the language in config.yml (language: en). You can also create your own
+# file, e.g. messages_fr.yml, and set "language: fr". Missing texts fall back to English.
+# Leave a message empty ("") to disable it.
+# ==========================================
+
+# Action bar when the player drops the axe during the animation
+axe_dropped: "<gray>Kamu menjatuhkan kapakmu, aksi <gradient:#ffaa00:#ff5500>penebang kayu</gradient> dihentikan!"
+
+# Action bar when the player sneaks (sneak_skip_enabled in config.yml)
+sneak_skip: "<gray>Kamu sedang menyelinap, kamu bukan lagi <gradient:#ffaa00:#ff5500>penebang kayu</gradient>!"
+
+# /bettertimber reload
+reload_success: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>konfigurasi berhasil dimuat ulang!"
+no_permission: "<red>Kamu tidak punya izin untuk memakai perintah ini."
+usage: "<red>Penggunaan: /bettertimber reload"
+
+help: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>- tebang satu batang dan seluruh pohon akan tumbang.<newline><gold>Menyelinap</gold> <gray>saat menebang untuk menebang satu batang saja.<newline><gold>/bettertimber reload</gold> <gray>- muat ulang konfigurasi dan pesan (admin)"
+
+tip: "<gradient:#ffaa00:#ff5500>Tips:</gradient> <gray>menyelinap saat menebang batang untuk menebang batang itu saja."

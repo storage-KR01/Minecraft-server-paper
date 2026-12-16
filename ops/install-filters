@@ -1,0 +1,5 @@
+#!/bin/bash
+set -eu
+git config --local filter.mc-public.clean 'ops/clean-public %f'
+git config --local filter.mc-public.smudge cat
+git config --local filter.mc-public.required true

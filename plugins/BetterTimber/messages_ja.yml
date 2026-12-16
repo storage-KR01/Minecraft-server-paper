@@ -1,0 +1,29 @@
+# ==========================================
+# BetterTimber - messages (日本語)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors:    <red>, <gold>, <#ff8800>
+#   Styles:    <bold>, <italic>, <underlined>
+#   Gradients: <gradient:#ff5555:#ffaa00>Text</gradient>
+#   Rainbow:   <rainbow>Text</rainbow>
+# Classic color codes like &c, &l or &#ff8800 still work as well.
+#
+# Select the language in config.yml (language: en). You can also create your own
+# file, e.g. messages_fr.yml, and set "language: fr". Missing texts fall back to English.
+# Leave a message empty ("") to disable it.
+# ==========================================
+
+# Action bar when the player drops the axe during the animation
+axe_dropped: "<gray>斧を落としたため、<gradient:#ffaa00:#ff5500>きこり</gradient>の作業を中断しました！"
+
+# Action bar when the player sneaks (sneak_skip_enabled in config.yml)
+sneak_skip: "<gray>スニークしたため、<gradient:#ffaa00:#ff5500>きこり</gradient>の作業は行われません！"
+
+# /bettertimber reload
+reload_success: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>設定を再読み込みしました！"
+no_permission: "<red>このコマンドを使う権限がありません。"
+usage: "<red>使い方: /bettertimber reload"
+
+help: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>- 原木を1つ壊すと木全体が倒れます。<newline><gold>スニーク</gold> <gray>しながら壊すと原木を1つだけ切ります。<newline><gold>/bettertimber reload</gold> <gray>- 設定とメッセージを再読み込み（管理者）"
+
+tip: "<gradient:#ffaa00:#ff5500>ヒント:</gradient> <gray>スニークしながら原木を壊すと、その1つだけを切れます。"

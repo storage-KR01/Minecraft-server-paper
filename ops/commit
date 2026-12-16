@@ -1,8 +1,15 @@
 #!/bin/bash
-set -eu
-git diff --cached --name-only -z | while IFS= read -r -d '' f; do
+set -euo pipefail
+# Scan index contents, not the live files that Paper may be rewriting.
+git diff --cached --diff-filter=ACMRT --name-only -z | while IFS= read -r -d '' f; do
  test "$(git cat-file -s ":$f")" -le 104857600 || exit 1
+ case "$f" in
+   server.properties|plugins/bStats/config.yml|banned-ips.json)
+     git show ":$f" | ops/clean-public "$f" | cmp - <(git show ":$f") ;;
+   *.pem|*.key|*.jks|*.p12|*/saved-refresh-tokens.json|plugins/AuthMe/*)
+     echo "Sensitive path: $f" >&2; exit 1 ;;
+ esac
 done
 git lfs status >/dev/null
-git commit -m "$1"
+git commit -q -m "$1"
 git push

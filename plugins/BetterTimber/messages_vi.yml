@@ -1,0 +1,29 @@
+# ==========================================
+# BetterTimber - messages (Tiếng Việt)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors:    <red>, <gold>, <#ff8800>
+#   Styles:    <bold>, <italic>, <underlined>
+#   Gradients: <gradient:#ff5555:#ffaa00>Text</gradient>
+#   Rainbow:   <rainbow>Text</rainbow>
+# Classic color codes like &c, &l or &#ff8800 still work as well.
+#
+# Select the language in config.yml (language: en). You can also create your own
+# file, e.g. messages_fr.yml, and set "language: fr". Missing texts fall back to English.
+# Leave a message empty ("") to disable it.
+# ==========================================
+
+# Action bar when the player drops the axe during the animation
+axe_dropped: "<gray>Bạn đã làm rơi rìu, hành động <gradient:#ffaa00:#ff5500>tiều phu</gradient> đã dừng lại!"
+
+# Action bar when the player sneaks (sneak_skip_enabled in config.yml)
+sneak_skip: "<gray>Bạn đang ngồi xuống, bạn không còn là <gradient:#ffaa00:#ff5500>tiều phu</gradient> nữa!"
+
+# /bettertimber reload
+reload_success: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>đã tải lại cấu hình thành công!"
+no_permission: "<red>Bạn không có quyền dùng lệnh này."
+usage: "<red>Cách dùng: /bettertimber reload"
+
+help: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>- chặt một khúc gỗ và cả cây sẽ đổ.<newline><gold>Ngồi xuống</gold> <gray>khi chặt để chỉ chặt một khúc gỗ.<newline><gold>/bettertimber reload</gold> <gray>- tải lại cấu hình và tin nhắn (admin)"
+
+tip: "<gradient:#ffaa00:#ff5500>Mẹo:</gradient> <gray>ngồi xuống khi chặt để chỉ chặt đúng khúc gỗ đó."

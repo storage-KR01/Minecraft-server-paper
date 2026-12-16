@@ -1,0 +1,29 @@
+# ==========================================
+# BetterTimber - mensajes (Español)
+# ==========================================
+# Formato: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colores:    <red>, <gold>, <#ff8800>
+#   Estilos:    <bold>, <italic>, <underlined>
+#   Degradados: <gradient:#ff5555:#ffaa00>Texto</gradient>
+#   Arcoíris:   <rainbow>Texto</rainbow>
+# Los códigos de color clásicos como &c, &l o &#ff8800 también funcionan.
+#
+# El idioma se elige en config.yml (language: es). También puedes crear tu propio
+# archivo, p. ej. messages_it.yml, y poner "language: it". Los textos que falten se muestran en inglés.
+# Deja un mensaje vacío ("") para desactivarlo.
+# ==========================================
+
+# Barra de acción cuando el jugador suelta el hacha durante la animación
+axe_dropped: "<gray>Has soltado tu hacha, ¡tu acción de <gradient:#ffaa00:#ff5500>leñador</gradient> se ha detenido!"
+
+# Barra de acción cuando el jugador se agacha (sneak_skip_enabled en config.yml)
+sneak_skip: "<gray>Te has agachado, ¡ya no eres un <gradient:#ffaa00:#ff5500>leñador</gradient>!"
+
+# /bettertimber reload
+reload_success: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>¡configuración recargada correctamente!"
+no_permission: "<red>No tienes permiso para usar este comando."
+usage: "<red>Uso: /bettertimber reload"
+
+help: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>- rompe un tronco y cae el árbol entero.<newline><gold>Agáchate</gold> <gray>al romper para cortar solo un tronco.<newline><gold>/bettertimber reload</gold> <gray>- recargar la configuración y los mensajes (admin)"
+
+tip: "<gradient:#ffaa00:#ff5500>Consejo:</gradient> <gray>agáchate al romper un tronco para cortar solo ese tronco."

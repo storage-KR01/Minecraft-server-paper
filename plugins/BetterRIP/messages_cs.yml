@@ -1,0 +1,64 @@
+# ==========================================
+# BetterRIP - messages (Čeština)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors: <red>, <gray>, <#ff8800>   Styles: <bold>, <italic>   Gradients: <gradient:#ffaa00:#ff5555>Text</gradient>
+# Classic color codes like &c or &#ff8800 still work as well.
+# Placeholders: %player% (owner of the grave), %x% %y% %z% %world%, %time% (time left), %items%, %id%
+# Leave a message empty ("") to disable it. Missing texts fall back to English.
+# ==========================================
+
+prefix: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <dark_gray>»</dark_gray> "
+
+grave:
+  # Sent to the player after death
+  created: "<gray>Tvoje předměty jsou v bezpečí v hrobě na <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>.<newline><gray>Zmizí za <gold>%time%</gold>."
+  created_no_expire: "<gray>Tvoje předměty jsou v bezpečí v hrobě na <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>."
+  restored: "<green>Dostal jsi své předměty zpět! <dark_gray>(%items% předmětů)"
+  looted: "<gray>Otevřel jsi hrob hráče <gold>%player%</gold>."
+  looted_owner: "<red>%player% otevřel tvůj hrob!"
+  locked: "<red>Toto je hrob hráče <gold>%player%</gold>. <gray>Odemkne se za <gold>%time%</gold>."
+  locked_forever: "<red>Toto je hrob hráče <gold>%player%</gold>."
+  expired: "<gray>Tvůj hrob na <gold>%x% %y% %z%</gold> zmizel."
+  oldest_removed: "<gray>Máš příliš mnoho hrobů, tvůj nejstarší hrob zmizel."
+  inventory_full: "<gray>Tvůj inventář je plný, některé předměty vypadly."
+
+hologram:
+  # Lines above the grave, <newline> for a new line
+  text: "<gold>☠ <white>%player%</white> ☠</gold><newline><gray>%time%"
+  # %time% in the hologram when the grave never expires
+  no_expire: "<gray>R.I.P."
+
+time:
+  format_hours: "%h%h %m%m"
+  format_minutes: "%m%m %s%s"
+  format_seconds: "%s%s"
+
+commands:
+  list_header: "<gray>Hroby hráče <gold>%player%</gold>:"
+  list_entry: "<dark_gray>#%id%</dark_gray> <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>%items% předmětů · %time%"
+  list_entry_teleport: " <click:run_command:'/graves teleport %id%'><hover:show_text:'<green>Teleport'><green>[Teleport]</green></hover></click>"
+  list_empty: "<gray>Žádné hroby nenalezeny."
+  teleported: "<gray>Teleportován k hrobu <gold>#%id%</gold>."
+  not_found: "<red>Hrob <gold>#%id%</gold> nebyl nalezen."
+  player_not_found: "<red>Hráč <gold>%player%</gold> nebyl nalezen."
+  usage: "<gray>Použití: <gold>/graves</gold> <dark_gray>[list [hráč] | compass | teleport <id> | reload]"
+  reload_success: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>konfigurace znovu načtena!"
+  no_permission: "<red>Nemáš oprávnění použít tento příkaz."
+  players_only: "<red>Tento příkaz mohou použít jen hráči."
+  help: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>- když zemřeš, tvoje předměty zůstanou v hrobě.<newline><gold>Pravý klik</gold> <gray>na svůj hrob ti vrátí předměty.<newline><gold>/graves</gold> <gray>- tvoje hroby<newline><gold>/graves compass</gold> <gray>- kompas hrobu v action baru zap/vyp<newline><gold>/graves list [hráč]</gold> <gray>- hroby hráče (admin)<newline><gold>/graves teleport [id]</gold> <gray>- teleport k hrobu (admin)<newline><gold>/graves reload</gold> <gray>- znovu načíst konfiguraci a texty (admin)"
+
+compass:
+  # Action bar: %arrow% = direction to the grave, %distance% = blocks, also %x% %y% %z% %world%
+  text: "<gold>☠</gold> <gray>Hrob</gray> <gold><bold>%arrow%</bold></gold> <white>%distance%m"
+  other_world: "<gold>☠</gold> <gray>Tvůj hrob je ve světě <gold>%world%"
+  enabled: "<gray>Kompas hrobu <green>zapnut</green>."
+  disabled: "<gray>Kompas hrobu <red>vypnut</red>. <dark_gray>/graves compass"
+
+tips:
+  grave: "<gray>Tip: <gold>pravý klik</gold> <gray>na tvůj hrob ti vrátí předměty. Šipka v action baru ukazuje cestu, <gold>/graves</gold> <gray>vypíše všechny tvoje hroby."
+
+# Shown to admins (betterrip.admin) when they join and a new version exists
+update:
+  available: "<gray>Je dostupná nová verze BetterRIP: <gold>%version%</gold> <click:open_url:'%url%'><hover:show_text:'<green>Otevřít Modrinth'><green><bold>[Download]</bold></green></hover></click>"
+  downloaded: "<gray>BetterRIP <gold>%version%</gold> byl stažen a nainstaluje se při příštím restartu serveru."

@@ -1,0 +1,29 @@
+# ==========================================
+# BetterTimber - messages (한국어)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors:    <red>, <gold>, <#ff8800>
+#   Styles:    <bold>, <italic>, <underlined>
+#   Gradients: <gradient:#ff5555:#ffaa00>Text</gradient>
+#   Rainbow:   <rainbow>Text</rainbow>
+# Classic color codes like &c, &l or &#ff8800 still work as well.
+#
+# Select the language in config.yml (language: en). You can also create your own
+# file, e.g. messages_fr.yml, and set "language: fr". Missing texts fall back to English.
+# Leave a message empty ("") to disable it.
+# ==========================================
+
+# Action bar when the player drops the axe during the animation
+axe_dropped: "<gray>도끼를 떨어뜨려서 <gradient:#ffaa00:#ff5500>나무꾼</gradient> 작업이 중단되었습니다!"
+
+# Action bar when the player sneaks (sneak_skip_enabled in config.yml)
+sneak_skip: "<gray>웅크렸기 때문에 <gradient:#ffaa00:#ff5500>나무꾼</gradient> 작업이 실행되지 않습니다!"
+
+# /bettertimber reload
+reload_success: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>설정을 다시 불러왔습니다!"
+no_permission: "<red>이 명령어를 사용할 권한이 없습니다."
+usage: "<red>사용법: /bettertimber reload"
+
+help: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>- 원목 하나를 부수면 나무 전체가 쓰러집니다.<newline><gold>웅크린 채</gold> <gray>부수면 원목 하나만 벱니다.<newline><gold>/bettertimber reload</gold> <gray>- 설정과 메시지 다시 불러오기 (관리자)"
+
+tip: "<gradient:#ffaa00:#ff5500>팁:</gradient> <gray>웅크린 채 원목을 부수면 그 원목 하나만 벨 수 있습니다."

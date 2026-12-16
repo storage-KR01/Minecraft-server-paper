@@ -1,0 +1,64 @@
+# ==========================================
+# BetterRIP - messages (English)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors: <red>, <gray>, <#ff8800>   Styles: <bold>, <italic>   Gradients: <gradient:#ffaa00:#ff5555>Text</gradient>
+# Classic color codes like &c or &#ff8800 still work as well.
+# Placeholders: %player% (owner of the grave), %x% %y% %z% %world%, %time% (time left), %items%, %id%
+# Leave a message empty ("") to disable it. Missing texts fall back to English.
+# ==========================================
+
+prefix: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <dark_gray>»</dark_gray> "
+
+grave:
+  # Sent to the player after death
+  created: "<gray>Your items are safe in a grave at <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>.<newline><gray>It disappears in <gold>%time%</gold>."
+  created_no_expire: "<gray>Your items are safe in a grave at <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>."
+  restored: "<green>You got your items back! <dark_gray>(%items% items)"
+  looted: "<gray>You opened the grave of <gold>%player%</gold>."
+  looted_owner: "<red>%player% opened your grave!"
+  locked: "<red>This is the grave of <gold>%player%</gold>. <gray>It unlocks in <gold>%time%</gold>."
+  locked_forever: "<red>This is the grave of <gold>%player%</gold>."
+  expired: "<gray>Your grave at <gold>%x% %y% %z%</gold> has disappeared."
+  oldest_removed: "<gray>You have too many graves, your oldest grave has disappeared."
+  inventory_full: "<gray>Your inventory is full, some items were dropped."
+
+hologram:
+  # Lines above the grave, <newline> for a new line
+  text: "<gold>☠ <white>%player%</white> ☠</gold><newline><gray>%time%"
+  # %time% in the hologram when the grave never expires
+  no_expire: "<gray>R.I.P."
+
+time:
+  format_hours: "%h%h %m%m"
+  format_minutes: "%m%m %s%s"
+  format_seconds: "%s%s"
+
+commands:
+  list_header: "<gray>Graves of <gold>%player%</gold>:"
+  list_entry: "<dark_gray>#%id%</dark_gray> <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>%items% items · %time%"
+  list_entry_teleport: " <click:run_command:'/graves teleport %id%'><hover:show_text:'<green>Teleport'><green>[Teleport]</green></hover></click>"
+  list_empty: "<gray>No graves found."
+  teleported: "<gray>Teleported to grave <gold>#%id%</gold>."
+  not_found: "<red>Grave <gold>#%id%</gold> was not found."
+  player_not_found: "<red>Player <gold>%player%</gold> was not found."
+  usage: "<gray>Usage: <gold>/graves</gold> <dark_gray>[list [player] | compass | teleport <id> | reload]"
+  reload_success: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>configuration reloaded!"
+  no_permission: "<red>You don't have permission to use this command."
+  players_only: "<red>This command can only be used by players."
+  help: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>- when you die, your items are kept in a grave.<newline><gold>Right-click</gold> <gray>your grave to get your items back.<newline><gold>/graves</gold> <gray>- your graves<newline><gold>/graves compass</gold> <gray>- grave compass in the action bar on/off<newline><gold>/graves list [player]</gold> <gray>- graves of a player (admin)<newline><gold>/graves teleport [id]</gold> <gray>- teleport to a grave (admin)<newline><gold>/graves reload</gold> <gray>- reload config and messages (admin)"
+
+compass:
+  # Action bar: %arrow% = direction to the grave, %distance% = blocks, also %x% %y% %z% %world%
+  text: "<gold>☠</gold> <gray>Grave</gray> <gold><bold>%arrow%</bold></gold> <white>%distance%m"
+  other_world: "<gold>☠</gold> <gray>Your grave is in <gold>%world%"
+  enabled: "<gray>Grave compass <green>enabled</green>."
+  disabled: "<gray>Grave compass <red>disabled</red>. <dark_gray>/graves compass"
+
+tips:
+  grave: "<gray>Tip: <gold>right-click</gold> <gray>your grave to get your items back. The arrow in the action bar shows the way, <gold>/graves</gold> <gray>lists all your graves."
+
+# Shown to admins (betterrip.admin) when they join and a new version exists
+update:
+  available: "<gray>A new version of BetterRIP is available: <gold>%version%</gold> <click:open_url:'%url%'><hover:show_text:'<green>Open Modrinth'><green><bold>[Download]</bold></green></hover></click>"
+  downloaded: "<gray>BetterRIP <gold>%version%</gold> has been downloaded and will be installed on the next server restart."

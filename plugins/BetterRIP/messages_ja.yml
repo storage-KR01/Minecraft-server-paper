@@ -1,0 +1,64 @@
+# ==========================================
+# BetterRIP - messages (日本語)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors: <red>, <gray>, <#ff8800>   Styles: <bold>, <italic>   Gradients: <gradient:#ffaa00:#ff5555>Text</gradient>
+# Classic color codes like &c or &#ff8800 still work as well.
+# Placeholders: %player% (owner of the grave), %x% %y% %z% %world%, %time% (time left), %items%, %id%
+# Leave a message empty ("") to disable it. Missing texts fall back to English.
+# ==========================================
+
+prefix: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <dark_gray>»</dark_gray> "
+
+grave:
+  # Sent to the player after death
+  created: "<gray>アイテムはお墓に保管されています: <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>.<newline><gray><gold>%time%</gold> 後に消えます。"
+  created_no_expire: "<gray>アイテムはお墓に保管されています: <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>."
+  restored: "<green>アイテムを取り戻しました！ <dark_gray>(%items% 個)"
+  looted: "<gray><gold>%player%</gold> のお墓を開けました。"
+  looted_owner: "<red>%player% があなたのお墓を開けました！"
+  locked: "<red>これは <gold>%player%</gold> のお墓です。 <gray><gold>%time%</gold> 後に開けられます。"
+  locked_forever: "<red>これは <gold>%player%</gold> のお墓です。"
+  expired: "<gray><gold>%x% %y% %z%</gold> のお墓が消えました。"
+  oldest_removed: "<gray>お墓が多すぎるため、一番古いお墓が消えました。"
+  inventory_full: "<gray>インベントリがいっぱいのため、一部のアイテムを落としました。"
+
+hologram:
+  # Lines above the grave, <newline> for a new line
+  text: "<gold>☠ <white>%player%</white> ☠</gold><newline><gray>%time%"
+  # %time% in the hologram when the grave never expires
+  no_expire: "<gray>R.I.P."
+
+time:
+  format_hours: "%h%h %m%m"
+  format_minutes: "%m%m %s%s"
+  format_seconds: "%s%s"
+
+commands:
+  list_header: "<gray><gold>%player%</gold> のお墓:"
+  list_entry: "<dark_gray>#%id%</dark_gray> <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>%items% 個 · %time%"
+  list_entry_teleport: " <click:run_command:'/graves teleport %id%'><hover:show_text:'<green>テレポート'><green>[テレポート]</green></hover></click>"
+  list_empty: "<gray>お墓が見つかりません。"
+  teleported: "<gray>お墓 <gold>#%id%</gold> にテレポートしました。"
+  not_found: "<red>お墓 <gold>#%id%</gold> が見つかりません。"
+  player_not_found: "<red>プレイヤー <gold>%player%</gold> が見つかりません。"
+  usage: "<gray>使い方: <gold>/graves</gold> <dark_gray>[list [プレイヤー] | compass | teleport <id> | reload]"
+  reload_success: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>設定を再読み込みしました！"
+  no_permission: "<red>このコマンドを使う権限がありません。"
+  players_only: "<red>このコマンドはプレイヤーのみ使用できます。"
+  help: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>- 死ぬとアイテムがお墓に保管されます。<newline><gold>右クリック</gold> <gray>でお墓からアイテムを取り戻せます。<newline><gold>/graves</gold> <gray>- 自分のお墓<newline><gold>/graves compass</gold> <gray>- アクションバーのお墓コンパスのオン/オフ<newline><gold>/graves list [プレイヤー]</gold> <gray>- プレイヤーのお墓 (管理者)<newline><gold>/graves teleport [ID]</gold> <gray>- お墓にテレポート (管理者)<newline><gold>/graves reload</gold> <gray>- 設定とメッセージを再読み込み (管理者)"
+
+compass:
+  # Action bar: %arrow% = direction to the grave, %distance% = blocks, also %x% %y% %z% %world%
+  text: "<gold>☠</gold> <gray>お墓</gray> <gold><bold>%arrow%</bold></gold> <white>%distance%m"
+  other_world: "<gold>☠</gold> <gray>お墓があるワールド: <gold>%world%"
+  enabled: "<gray>お墓コンパスを<green>有効</green>にしました。"
+  disabled: "<gray>お墓コンパスを<red>無効</red>にしました。 <dark_gray>/graves compass"
+
+tips:
+  grave: "<gray>ヒント: お墓を<gold>右クリック</gold> <gray>するとアイテムが戻ります。アクションバーの矢印が道を示し、<gold>/graves</gold> <gray>ですべてのお墓を表示できます。"
+
+# Shown to admins (betterrip.admin) when they join and a new version exists
+update:
+  available: "<gray>BetterRIP の新しいバージョンがあります: <gold>%version%</gold> <click:open_url:'%url%'><hover:show_text:'<green>Modrinth を開く'><green><bold>[Download]</bold></green></hover></click>"
+  downloaded: "<gray>BetterRIP <gold>%version%</gold> をダウンロードしました。次回のサーバー再起動時にインストールされます。"

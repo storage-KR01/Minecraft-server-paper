@@ -1,0 +1,64 @@
+# ==========================================
+# BetterRIP - messages (한국어)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors: <red>, <gray>, <#ff8800>   Styles: <bold>, <italic>   Gradients: <gradient:#ffaa00:#ff5555>Text</gradient>
+# Classic color codes like &c or &#ff8800 still work as well.
+# Placeholders: %player% (owner of the grave), %x% %y% %z% %world%, %time% (time left), %items%, %id%
+# Leave a message empty ("") to disable it. Missing texts fall back to English.
+# ==========================================
+
+prefix: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <dark_gray>»</dark_gray> "
+
+grave:
+  # Sent to the player after death
+  created: "<gray>아이템이 무덤에 안전하게 보관되어 있습니다: <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>.<newline><gray><gold>%time%</gold> 후에 사라집니다."
+  created_no_expire: "<gray>아이템이 무덤에 안전하게 보관되어 있습니다: <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>."
+  restored: "<green>아이템을 되찾았습니다! <dark_gray>(%items% 개)"
+  looted: "<gray><gold>%player%</gold> 님의 무덤을 열었습니다."
+  looted_owner: "<red>%player% 님이 당신의 무덤을 열었습니다!"
+  locked: "<red><gold>%player%</gold> 님의 무덤입니다. <gray><gold>%time%</gold> 후에 열 수 있습니다."
+  locked_forever: "<red><gold>%player%</gold> 님의 무덤입니다."
+  expired: "<gray><gold>%x% %y% %z%</gold> 의 무덤이 사라졌습니다."
+  oldest_removed: "<gray>무덤이 너무 많아 가장 오래된 무덤이 사라졌습니다."
+  inventory_full: "<gray>인벤토리가 가득 차서 일부 아이템이 떨어졌습니다."
+
+hologram:
+  # Lines above the grave, <newline> for a new line
+  text: "<gold>☠ <white>%player%</white> ☠</gold><newline><gray>%time%"
+  # %time% in the hologram when the grave never expires
+  no_expire: "<gray>R.I.P."
+
+time:
+  format_hours: "%h%h %m%m"
+  format_minutes: "%m%m %s%s"
+  format_seconds: "%s%s"
+
+commands:
+  list_header: "<gray><gold>%player%</gold> 님의 무덤:"
+  list_entry: "<dark_gray>#%id%</dark_gray> <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>%items% 개 · %time%"
+  list_entry_teleport: " <click:run_command:'/graves teleport %id%'><hover:show_text:'<green>텔레포트'><green>[텔레포트]</green></hover></click>"
+  list_empty: "<gray>무덤을 찾을 수 없습니다."
+  teleported: "<gray>무덤 <gold>#%id%</gold> 로 텔레포트했습니다."
+  not_found: "<red>무덤 <gold>#%id%</gold> 을(를) 찾을 수 없습니다."
+  player_not_found: "<red>플레이어 <gold>%player%</gold> 을(를) 찾을 수 없습니다."
+  usage: "<gray>사용법: <gold>/graves</gold> <dark_gray>[list [플레이어] | compass | teleport <id> | reload]"
+  reload_success: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>설정을 다시 불러왔습니다!"
+  no_permission: "<red>이 명령어를 사용할 권한이 없습니다."
+  players_only: "<red>이 명령어는 플레이어만 사용할 수 있습니다."
+  help: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>- 죽으면 아이템이 무덤에 보관됩니다.<newline><gold>우클릭</gold> <gray>으로 무덤에서 아이템을 되찾습니다.<newline><gold>/graves</gold> <gray>- 내 무덤<newline><gold>/graves compass</gold> <gray>- 액션 바의 무덤 나침반 켜기/끄기<newline><gold>/graves list [플레이어]</gold> <gray>- 플레이어의 무덤 (관리자)<newline><gold>/graves teleport [ID]</gold> <gray>- 무덤으로 텔레포트 (관리자)<newline><gold>/graves reload</gold> <gray>- 설정과 메시지 다시 불러오기 (관리자)"
+
+compass:
+  # Action bar: %arrow% = direction to the grave, %distance% = blocks, also %x% %y% %z% %world%
+  text: "<gold>☠</gold> <gray>무덤</gray> <gold><bold>%arrow%</bold></gold> <white>%distance%m"
+  other_world: "<gold>☠</gold> <gray>무덤이 있는 월드: <gold>%world%"
+  enabled: "<gray>무덤 나침반을 <green>켰습니다</green>."
+  disabled: "<gray>무덤 나침반을 <red>껐습니다</red>. <dark_gray>/graves compass"
+
+tips:
+  grave: "<gray>팁: 무덤을 <gold>우클릭</gold> <gray>하면 아이템이 돌아옵니다. 액션 바의 화살표가 길을 알려 주고, <gold>/graves</gold> <gray>로 모든 무덤을 볼 수 있습니다."
+
+# Shown to admins (betterrip.admin) when they join and a new version exists
+update:
+  available: "<gray>BetterRIP 새 버전이 있습니다: <gold>%version%</gold> <click:open_url:'%url%'><hover:show_text:'<green>Modrinth 열기'><green><bold>[Download]</bold></green></hover></click>"
+  downloaded: "<gray>BetterRIP <gold>%version%</gold> 을(를) 다운로드했습니다. 다음 서버 재시작 때 설치됩니다."

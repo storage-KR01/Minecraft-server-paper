@@ -1,0 +1,29 @@
+# ==========================================
+# BetterTimber - messages (简体中文)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors:    <red>, <gold>, <#ff8800>
+#   Styles:    <bold>, <italic>, <underlined>
+#   Gradients: <gradient:#ff5555:#ffaa00>Text</gradient>
+#   Rainbow:   <rainbow>Text</rainbow>
+# Classic color codes like &c, &l or &#ff8800 still work as well.
+#
+# Select the language in config.yml (language: en). You can also create your own
+# file, e.g. messages_fr.yml, and set "language: fr". Missing texts fall back to English.
+# Leave a message empty ("") to disable it.
+# ==========================================
+
+# Action bar when the player drops the axe during the animation
+axe_dropped: "<gray>你丢下了斧头，<gradient:#ffaa00:#ff5500>伐木</gradient><gray>已停止！"
+
+# Action bar when the player sneaks (sneak_skip_enabled in config.yml)
+sneak_skip: "<gray>你潜行了，不再是<gradient:#ffaa00:#ff5500>伐木工</gradient><gray>！"
+
+# /bettertimber reload
+reload_success: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>配置已成功重新加载！"
+no_permission: "<red>你没有权限使用此命令。"
+usage: "<red>用法： /bettertimber reload"
+
+help: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>- 砍掉一块原木，整棵树都会倒下。<newline><gold>潜行</gold> <gray>时砍伐只会砍下一块原木。<newline><gold>/bettertimber reload</gold> <gray>- 重新加载配置和消息（管理员）"
+
+tip: "<gradient:#ffaa00:#ff5500>提示：</gradient> <gray>潜行时砍原木，就只会砍下这一块。"

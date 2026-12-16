@@ -1,0 +1,90 @@
+# English translation file
+# Other languages only need the entries they translate: anything missing uses the text from this file.
+# %prefix% is replaced with the text of Prefix.
+Prefix: "&8[&cBack&ePacks&b+&8]"
+General:
+  Permission: "&cYou do not have permission to use this command!"
+  CraftPerm: "&cYou do not have permission to craft this backpack!"
+  Use: "&cYou do not have permission to use this backpack!"
+  Region: "&cBackpacks can't be opened here."
+  Offline-Player: "&e%player% &ccould not be found!!"
+  Reload: "%prefix% &aYou have reloaded the plugin!"
+  ReloadFailed: "%prefix% &cCould not read &e%file%&c, so nothing was reloaded. See the console."
+  Update:
+    Latest: "%prefix% &aYou are running the latest version, &e%version%&a."
+    Downloading: "%prefix% &7Downloading version &e%version%&7..."
+    Ready: "%prefix% &aVersion &e%version% &ahas been downloaded and will be used after the next restart."
+    Failed: "%prefix% &cCould not update the plugin. See the console."
+  BadArgs: "&cIncorrect arguments! &eType &7/backpack help &efor help."
+  Console: "%prefix% &cYou must be a player to use this command!"
+  NoBackPack: "&cYou are not holding or wearing a backpack."
+  NotFound: "&e%backpack% &cdoes not exist."
+  StorageError: "&cYour backpack could not be opened right now. Please tell a staff member."
+  LimitReached: "&cYou can't use this backpack: you may only have &e%limit% &cat once."
+Admin:
+  None: "&e%player% &chas no saved backpacks."
+  Header: "&eBackpacks last used by &c%player%&e:"
+  Entry: " &8[&e%number%&8] %backpack% &7last used %date%"
+  Browser:
+    Title: "Backpacks of %player%"
+    # added under the name of each backpack
+    Entry:
+      - "&7Last used &e%date%"
+      - "&7First saved &e%created%"
+      - "&8%id%"
+      - ""
+      - "&eClick &7to look inside"
+      - "&eShift click &7for a new item holding its contents"
+  # added to a backpack whose item burned, despawned or fell out of the world
+  Lost: "&cItem destroyed %date%"
+  TypeGone: "&cBackpacks of the type &e%backpack% &ccan't be shown or restored."
+  Restored: "&7Gave &e%player% &7a new %backpack% &7holding the saved contents."
+  PurgePreview: "&e%amt% &7backpacks have not been used for &e%days% &7days. &7Run &e/backpack purge %days% confirm &7to delete them for good."
+  Purged: "&7Deleted &e%amt% &7backpacks that had not been used for &e%days% &7days."
+BackPack:
+  AlreadyOpen: "&cThis backpack is already open."
+  Pages:
+    Previous: "&ePrevious page"
+    Next: "&eNext page"
+    Info: "&7Page &e%page% &7of &e%pages%"
+  Buttons:
+    Sort: "&eSort"
+    Deposit: "&eDeposit items this backpack already holds"
+  AutoPickup: "&a+%amt% %item% &7into %backpack%"
+  ItemNotAllowed: "%backpack% &cdoes not let you store &e%item% &cinside."
+  OnCraft:
+    - "&8[&a+&8] &aYou have crafted a %backpack%"
+  OnGive: "&7You have given &e%player% &7- &a%amt%x %backpack%"
+  OnReceive: "&7You have been given &7- &a%amt%x %backpack%"
+  # the menu /backpack opens
+  Recipes:
+    Title: "Backpack recipes"
+    None: "&cThere are no backpacks you can craft."
+    Slots: "&7Slots: &e%size%"
+    Wearable: "&7Can be worn"
+    KeepOnDeath: "&7Stays with you when you die"
+    AutoPickup: "&7Picks up items when your inventory is full"
+    Click: "&eClick &7to see how it is made"
+    NoRecipe: "&cCan't be crafted"
+    Craft: "&eCrafted from scratch"
+    Upgrade: "&eUpgraded from %backpack%"
+    KeepsContents: "&7Keeps what is inside"
+    ShowCraft: "&eClick &7to see the recipe from scratch"
+    ShowUpgrade: "&eClick &7to see the upgrade from %backpack%"
+    UpgradeOf: "&7An upgrade of %backpack%"
+    Back: "&eBack to all backpacks"
+Help:
+  - ""
+  - "&7&m                  &r %prefix% &7&m                "
+  - " &e/backpack &8 - &7Shows the backpacks you can craft and their recipes."
+  - " &e/backpack &ahelp &8- &7Shows this page."
+  - " &e/backpack &aopen &8- &7Opens the backpack you hold or wear."
+  - " &e/backpack &agive &7<&cBackPack&7> <&cPlayer&7> [&camt&7]"
+  - "   &8- &7Give the player the specified backpack"
+  - " &e/backpack &areload &8- &7Reloads the plugin."
+  - " &e/backpack &aupdate &8- &7Downloads the newest version of the plugin."
+  - " &e/backpack &aview &7<&cPlayer&7> [&cnumber&7] &8- &7Browse or open a player's saved backpacks."
+  - " &e/backpack &arestore &7<&cPlayer&7> <&cnumber&7> &8- &7Make a new item for a saved backpack."
+  - " &e/backpack &apurge &7<&cdays&7> &8- &7Delete backpacks nobody used for that long."
+  - "&7&m                                                     "
+  - ""

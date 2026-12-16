@@ -1,0 +1,29 @@
+# ==========================================
+# BetterTimber - messages (Čeština)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors:    <red>, <gold>, <#ff8800>
+#   Styles:    <bold>, <italic>, <underlined>
+#   Gradients: <gradient:#ff5555:#ffaa00>Text</gradient>
+#   Rainbow:   <rainbow>Text</rainbow>
+# Classic color codes like &c, &l or &#ff8800 still work as well.
+#
+# Select the language in config.yml (language: en). You can also create your own
+# file, e.g. messages_fr.yml, and set "language: fr". Missing texts fall back to English.
+# Leave a message empty ("") to disable it.
+# ==========================================
+
+# Action bar when the player drops the axe during the animation
+axe_dropped: "<gray>Upustil jsi sekeru, tvoje akce <gradient:#ffaa00:#ff5500>dřevorubce</gradient> byla zastavena!"
+
+# Action bar when the player sneaks (sneak_skip_enabled in config.yml)
+sneak_skip: "<gray>Plížíš se, už nejsi <gradient:#ffaa00:#ff5500>dřevorubec</gradient>!"
+
+# /bettertimber reload
+reload_success: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>konfigurace byla úspěšně znovu načtena!"
+no_permission: "<red>Nemáš oprávnění použít tento příkaz."
+usage: "<red>Použití: /bettertimber reload"
+
+help: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>- vytěž jeden kmen a spadne celý strom.<newline><gold>Plíž se</gold> <gray>při těžbě, abys pokácel jen jeden kmen.<newline><gold>/bettertimber reload</gold> <gray>- znovu načíst konfiguraci a texty (admin)"
+
+tip: "<gradient:#ffaa00:#ff5500>Tip:</gradient> <gray>plíž se při těžbě kmene, abys pokácel jen ten jeden kmen."

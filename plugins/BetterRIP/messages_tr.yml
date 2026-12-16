@@ -1,0 +1,64 @@
+# ==========================================
+# BetterRIP - messages (Türkçe)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors: <red>, <gray>, <#ff8800>   Styles: <bold>, <italic>   Gradients: <gradient:#ffaa00:#ff5555>Text</gradient>
+# Classic color codes like &c or &#ff8800 still work as well.
+# Placeholders: %player% (owner of the grave), %x% %y% %z% %world%, %time% (time left), %items%, %id%
+# Leave a message empty ("") to disable it. Missing texts fall back to English.
+# ==========================================
+
+prefix: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <dark_gray>»</dark_gray> "
+
+grave:
+  # Sent to the player after death
+  created: "<gray>Eşyaların <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>konumundaki mezarda güvende.<newline><gray><gold>%time%</gold> <gray>sonra kaybolacak."
+  created_no_expire: "<gray>Eşyaların <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>konumundaki mezarda güvende."
+  restored: "<green>Eşyalarını geri aldın! <dark_gray>(%items% eşya)"
+  looted: "<gray><gold>%player%</gold> <gray>adlı oyuncunun mezarını açtın."
+  looted_owner: "<red>%player% mezarını açtı!"
+  locked: "<red>Bu <gold>%player%</gold> <red>adlı oyuncunun mezarı. <gray><gold>%time%</gold> <gray>sonra açılacak."
+  locked_forever: "<red>Bu <gold>%player%</gold> <red>adlı oyuncunun mezarı."
+  expired: "<gray><gold>%x% %y% %z%</gold> <gray>konumundaki mezarın kayboldu."
+  oldest_removed: "<gray>Çok fazla mezarın var, en eski mezarın kayboldu."
+  inventory_full: "<gray>Envanterin dolu, bazı eşyalar yere düştü."
+
+hologram:
+  # Lines above the grave, <newline> for a new line
+  text: "<gold>☠ <white>%player%</white> ☠</gold><newline><gray>%time%"
+  # %time% in the hologram when the grave never expires
+  no_expire: "<gray>R.I.P."
+
+time:
+  format_hours: "%h% sa %m% dk"
+  format_minutes: "%m% dk %s% sn"
+  format_seconds: "%s% sn"
+
+commands:
+  list_header: "<gray><gold>%player%</gold> <gray>adlı oyuncunun mezarları:"
+  list_entry: "<dark_gray>#%id%</dark_gray> <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>%items% eşya · %time%"
+  list_entry_teleport: " <click:run_command:'/graves teleport %id%'><hover:show_text:'<green>Işınlan'><green>[Işınlan]</green></hover></click>"
+  list_empty: "<gray>Mezar bulunamadı."
+  teleported: "<gray><gold>#%id%</gold> <gray>numaralı mezara ışınlandın."
+  not_found: "<red><gold>#%id%</gold> <red>numaralı mezar bulunamadı."
+  player_not_found: "<red><gold>%player%</gold> <red>adlı oyuncu bulunamadı."
+  usage: "<gray>Kullanım: <gold>/graves</gold> <dark_gray>[list [oyuncu] | compass | teleport <id> | reload]"
+  reload_success: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>yapılandırma yeniden yüklendi!"
+  no_permission: "<red>Bu komutu kullanma iznin yok."
+  players_only: "<red>Bu komut sadece oyuncular tarafından kullanılabilir."
+  help: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>- öldüğünde eşyaların bir mezarda saklanır.<newline><gold>Sağ tık</gold> <gray>ile mezarından eşyalarını geri al.<newline><gold>/graves</gold> <gray>- mezarların<newline><gold>/graves compass</gold> <gray>- aksiyon çubuğundaki mezar pusulası aç/kapat<newline><gold>/graves list [oyuncu]</gold> <gray>- bir oyuncunun mezarları (admin)<newline><gold>/graves teleport [id]</gold> <gray>- bir mezara ışınlan (admin)<newline><gold>/graves reload</gold> <gray>- ayarları ve mesajları yeniden yükle (admin)"
+
+compass:
+  # Action bar: %arrow% = direction to the grave, %distance% = blocks, also %x% %y% %z% %world%
+  text: "<gold>☠</gold> <gray>Mezar</gray> <gold><bold>%arrow%</bold></gold> <white>%distance%m"
+  other_world: "<gold>☠</gold> <gray>Mezarın şu dünyada: <gold>%world%"
+  enabled: "<gray>Mezar pusulası <green>açıldı</green>."
+  disabled: "<gray>Mezar pusulası <red>kapatıldı</red>. <dark_gray>/graves compass"
+
+tips:
+  grave: "<gray>İpucu: mezarına <gold>sağ tıklayarak</gold> <gray>eşyalarını geri al. Aksiyon çubuğundaki ok yolu gösterir, <gold>/graves</gold> <gray>tüm mezarlarını listeler."
+
+# Shown to admins (betterrip.admin) when they join and a new version exists
+update:
+  available: "<gray>BetterRIP için yeni bir sürüm mevcut: <gold>%version%</gold> <click:open_url:'%url%'><hover:show_text:'<green>Modrinth sayfasını aç'><green><bold>[İndir]</bold></green></hover></click>"
+  downloaded: "<gray>BetterRIP <gold>%version%</gold> <gray>indirildi ve bir sonraki sunucu yeniden başlatmasında yüklenecek."

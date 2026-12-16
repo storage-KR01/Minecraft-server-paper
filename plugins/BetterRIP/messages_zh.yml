@@ -1,0 +1,64 @@
+# ==========================================
+# BetterRIP - messages (简体中文)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors: <red>, <gray>, <#ff8800>   Styles: <bold>, <italic>   Gradients: <gradient:#ffaa00:#ff5555>Text</gradient>
+# Classic color codes like &c or &#ff8800 still work as well.
+# Placeholders: %player% (owner of the grave), %x% %y% %z% %world%, %time% (time left), %items%, %id%
+# Leave a message empty ("") to disable it. Missing texts fall back to English.
+# ==========================================
+
+prefix: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <dark_gray>»</dark_gray> "
+
+grave:
+  # Sent to the player after death
+  created: "<gray>你的物品安全地保存在位于<gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray><gray>的坟墓中。<newline><gray>它将在<gold>%time%</gold><gray>后消失。"
+  created_no_expire: "<gray>你的物品安全地保存在位于<gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray><gray>的坟墓中。"
+  restored: "<green>你取回了你的物品！<dark_gray>（%items%个物品）"
+  looted: "<gray>你打开了<gold>%player%</gold><gray>的坟墓。"
+  looted_owner: "<red>%player%打开了你的坟墓！"
+  locked: "<red>这是<gold>%player%</gold><red>的坟墓。<gray>将在<gold>%time%</gold><gray>后解锁。"
+  locked_forever: "<red>这是<gold>%player%</gold><red>的坟墓。"
+  expired: "<gray>你位于<gold>%x% %y% %z%</gold><gray>的坟墓已消失。"
+  oldest_removed: "<gray>你的坟墓太多了，最旧的坟墓已消失。"
+  inventory_full: "<gray>你的背包已满，部分物品掉落在地上。"
+
+hologram:
+  # Lines above the grave, <newline> for a new line
+  text: "<gold>☠ <white>%player%</white> ☠</gold><newline><gray>%time%"
+  # %time% in the hologram when the grave never expires
+  no_expire: "<gray>R.I.P."
+
+time:
+  format_hours: "%h%小时%m%分"
+  format_minutes: "%m%分%s%秒"
+  format_seconds: "%s%秒"
+
+commands:
+  list_header: "<gray><gold>%player%</gold><gray>的坟墓："
+  list_entry: "<dark_gray>#%id%</dark_gray> <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>%items%个物品 · %time%"
+  list_entry_teleport: " <click:run_command:'/graves teleport %id%'><hover:show_text:'<green>传送'><green>[传送]</green></hover></click>"
+  list_empty: "<gray>没有找到坟墓。"
+  teleported: "<gray>已传送到坟墓<gold>#%id%</gold><gray>。"
+  not_found: "<red>未找到坟墓<gold>#%id%</gold><red>。"
+  player_not_found: "<red>未找到玩家<gold>%player%</gold><red>。"
+  usage: "<gray>用法： <gold>/graves</gold> <dark_gray>[list [玩家] | compass | teleport <id> | reload]"
+  reload_success: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>配置已重新加载！"
+  no_permission: "<red>你没有权限使用此命令。"
+  players_only: "<red>此命令只能由玩家使用。"
+  help: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>- 死亡时，你的物品会保存在坟墓里。<newline><gold>右键</gold> <gray>你的坟墓即可取回物品。<newline><gold>/graves</gold> <gray>- 你的坟墓<newline><gold>/graves compass</gold> <gray>- 开关动作栏中的坟墓指南针<newline><gold>/graves list [玩家]</gold> <gray>- 玩家的坟墓 (管理员)<newline><gold>/graves teleport [编号]</gold> <gray>- 传送到坟墓 (管理员)<newline><gold>/graves reload</gold> <gray>- 重新加载配置和消息 (管理员)"
+
+compass:
+  # Action bar: %arrow% = direction to the grave, %distance% = blocks, also %x% %y% %z% %world%
+  text: "<gold>☠</gold> <gray>坟墓</gray> <gold><bold>%arrow%</bold></gold> <white>%distance%m"
+  other_world: "<gold>☠</gold> <gray>你的坟墓在 <gold>%world%"
+  enabled: "<gray>坟墓指南针 <green>已开启</green>."
+  disabled: "<gray>坟墓指南针 <red>已关闭</red>. <dark_gray>/graves compass"
+
+tips:
+  grave: "<gray>提示：<gold>右键</gold> <gray>你的坟墓即可取回物品。动作栏中的箭头会指路，<gold>/graves</gold> <gray>会列出你所有的坟墓。"
+
+# Shown to admins (betterrip.admin) when they join and a new version exists
+update:
+  available: "<gray>BetterRIP有新版本可用： <gold>%version%</gold> <click:open_url:'%url%'><hover:show_text:'<green>打开Modrinth'><green><bold>[下载]</bold></green></hover></click>"
+  downloaded: "<gray>BetterRIP <gold>%version%</gold> <gray>已下载，将在服务器下次重启时安装。"

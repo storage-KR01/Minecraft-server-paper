@@ -1,0 +1,29 @@
+# ==========================================
+# BetterTimber - messages (Français)
+# ==========================================
+# Formatage : MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Couleurs :   <red>, <gold>, <#ff8800>
+#   Styles :     <bold>, <italic>, <underlined>
+#   Dégradés :   <gradient:#ff5555:#ffaa00>Texte</gradient>
+#   Arc-en-ciel : <rainbow>Texte</rainbow>
+# Les codes couleur classiques comme &c, &l ou &#ff8800 fonctionnent aussi.
+#
+# La langue se choisit dans config.yml (language: fr). Tu peux aussi créer ton propre
+# fichier, par ex. messages_it.yml, et mettre "language: it". Les textes manquants sont affichés en anglais.
+# Laisse un message vide ("") pour le désactiver.
+# ==========================================
+
+# Barre d'action quand le joueur lâche sa hache pendant l'animation
+axe_dropped: "<gray>Tu as lâché ta hache, ton action de <gradient:#ffaa00:#ff5500>bûcheron</gradient> est arrêtée !"
+
+# Barre d'action quand le joueur s'accroupit (sneak_skip_enabled dans config.yml)
+sneak_skip: "<gray>Tu t'es accroupi, tu n'es plus un <gradient:#ffaa00:#ff5500>bûcheron</gradient> !"
+
+# /bettertimber reload
+reload_success: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>configuration rechargée avec succès !"
+no_permission: "<red>Tu n'as pas la permission d'utiliser cette commande."
+usage: "<red>Utilisation : /bettertimber reload"
+
+help: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>- casse une bûche et tout l'arbre tombe.<newline><gold>Accroupis-toi</gold> <gray>en cassant pour ne couper qu'une bûche.<newline><gold>/bettertimber reload</gold> <gray>- recharger la config et les messages (admin)"
+
+tip: "<gradient:#ffaa00:#ff5500>Astuce :</gradient> <gray>accroupis-toi en cassant une bûche pour ne couper que celle-ci."

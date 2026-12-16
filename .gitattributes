@@ -3,3 +3,6 @@
 *.jar binary
 *.db binary
 *.sh text eol=lf
+/server.properties filter=mc-public
+/plugins/bStats/config.yml filter=mc-public
+/banned-ips.json filter=mc-public

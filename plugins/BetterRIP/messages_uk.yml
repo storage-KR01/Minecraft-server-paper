@@ -1,0 +1,64 @@
+# ==========================================
+# BetterRIP - messages (Українська)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors: <red>, <gray>, <#ff8800>   Styles: <bold>, <italic>   Gradients: <gradient:#ffaa00:#ff5555>Text</gradient>
+# Classic color codes like &c or &#ff8800 still work as well.
+# Placeholders: %player% (owner of the grave), %x% %y% %z% %world%, %time% (time left), %items%, %id%
+# Leave a message empty ("") to disable it. Missing texts fall back to English.
+# ==========================================
+
+prefix: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <dark_gray>»</dark_gray> "
+
+grave:
+  # Sent to the player after death
+  created: "<gray>Твої предмети в безпеці в могилі на <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>.<newline><gray>Вона зникне через <gold>%time%</gold>."
+  created_no_expire: "<gray>Твої предмети в безпеці в могилі на <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>."
+  restored: "<green>Ти повернув свої предмети! <dark_gray>(%items% предм.)"
+  looted: "<gray>Ти відкрив могилу гравця <gold>%player%</gold>."
+  looted_owner: "<red>%player% відкрив твою могилу!"
+  locked: "<red>Це могила гравця <gold>%player%</gold>. <gray>Вона відкриється через <gold>%time%</gold>."
+  locked_forever: "<red>Це могила гравця <gold>%player%</gold>."
+  expired: "<gray>Твоя могила на <gold>%x% %y% %z%</gold> зникла."
+  oldest_removed: "<gray>У тебе забагато могил, найстаріша зникла."
+  inventory_full: "<gray>Твій інвентар заповнений, деякі предмети випали."
+
+hologram:
+  # Lines above the grave, <newline> for a new line
+  text: "<gold>☠ <white>%player%</white> ☠</gold><newline><gray>%time%"
+  # %time% in the hologram when the grave never expires
+  no_expire: "<gray>R.I.P."
+
+time:
+  format_hours: "%h%h %m%m"
+  format_minutes: "%m%m %s%s"
+  format_seconds: "%s%s"
+
+commands:
+  list_header: "<gray>Могили гравця <gold>%player%</gold>:"
+  list_entry: "<dark_gray>#%id%</dark_gray> <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>%items% предм. · %time%"
+  list_entry_teleport: " <click:run_command:'/graves teleport %id%'><hover:show_text:'<green>Телепорт'><green>[Телепорт]</green></hover></click>"
+  list_empty: "<gray>Могил не знайдено."
+  teleported: "<gray>Телепортовано до могили <gold>#%id%</gold>."
+  not_found: "<red>Могилу <gold>#%id%</gold> не знайдено."
+  player_not_found: "<red>Гравця <gold>%player%</gold> не знайдено."
+  usage: "<gray>Використання: <gold>/graves</gold> <dark_gray>[list [гравець] | compass | teleport <id> | reload]"
+  reload_success: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>конфігурацію перезавантажено!"
+  no_permission: "<red>У тебе немає дозволу на цю команду."
+  players_only: "<red>Цю команду можуть використовувати лише гравці."
+  help: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>- коли ти помираєш, твої предмети залишаються в могилі.<newline><gold>ПКМ</gold> <gray>по своїй могилі, щоб повернути предмети.<newline><gold>/graves</gold> <gray>- твої могили<newline><gold>/graves compass</gold> <gray>- компас могили в панелі дій увімк./вимк.<newline><gold>/graves list [гравець]</gold> <gray>- могили гравця (адмін)<newline><gold>/graves teleport [id]</gold> <gray>- телепорт до могили (адмін)<newline><gold>/graves reload</gold> <gray>- перезавантажити конфіг і тексти (адмін)"
+
+compass:
+  # Action bar: %arrow% = direction to the grave, %distance% = blocks, also %x% %y% %z% %world%
+  text: "<gold>☠</gold> <gray>Могила</gray> <gold><bold>%arrow%</bold></gold> <white>%distance%m"
+  other_world: "<gold>☠</gold> <gray>Твоя могила у світі <gold>%world%"
+  enabled: "<gray>Компас могили <green>увімкнено</green>."
+  disabled: "<gray>Компас могили <red>вимкнено</red>. <dark_gray>/graves compass"
+
+tips:
+  grave: "<gray>Порада: <gold>ПКМ</gold> <gray>по своїй могилі повертає предмети. Стрілка в панелі дій показує шлях, <gold>/graves</gold> <gray>показує всі твої могили."
+
+# Shown to admins (betterrip.admin) when they join and a new version exists
+update:
+  available: "<gray>Доступна нова версія BetterRIP: <gold>%version%</gold> <click:open_url:'%url%'><hover:show_text:'<green>Відкрити Modrinth'><green><bold>[Download]</bold></green></hover></click>"
+  downloaded: "<gray>BetterRIP <gold>%version%</gold> завантажено, його буде встановлено під час наступного перезапуску сервера."

@@ -1,0 +1,29 @@
+# ==========================================
+# BetterTimber - messages (Italiano)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors:    <red>, <gold>, <#ff8800>
+#   Styles:    <bold>, <italic>, <underlined>
+#   Gradients: <gradient:#ff5555:#ffaa00>Text</gradient>
+#   Rainbow:   <rainbow>Text</rainbow>
+# Classic color codes like &c, &l or &#ff8800 still work as well.
+#
+# Select the language in config.yml (language: en). You can also create your own
+# file, e.g. messages_fr.yml, and set "language: fr". Missing texts fall back to English.
+# Leave a message empty ("") to disable it.
+# ==========================================
+
+# Action bar when the player drops the axe during the animation
+axe_dropped: "<gray>Hai lasciato cadere l'ascia, la tua azione da <gradient:#ffaa00:#ff5500>taglialegna</gradient> è stata interrotta!"
+
+# Action bar when the player sneaks (sneak_skip_enabled in config.yml)
+sneak_skip: "<gray>Ti sei accovacciato, non sei più un <gradient:#ffaa00:#ff5500>taglialegna</gradient>!"
+
+# /bettertimber reload
+reload_success: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>configurazione ricaricata con successo!"
+no_permission: "<red>Non hai il permesso di usare questo comando."
+usage: "<red>Uso: /bettertimber reload"
+
+help: "<gradient:#ffaa00:#ff5500><bold>BetterTimber</bold></gradient> <gray>- rompi un tronco e cade l'intero albero.<newline><gold>Accovacciati</gold> <gray>mentre rompi per tagliare un solo tronco.<newline><gold>/bettertimber reload</gold> <gray>- ricarica configurazione e messaggi (admin)"
+
+tip: "<gradient:#ffaa00:#ff5500>Suggerimento:</gradient> <gray>accovacciati mentre rompi un tronco per tagliare solo quel tronco."

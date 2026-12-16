@@ -1,0 +1,64 @@
+# ==========================================
+# BetterRIP - messages (Bahasa Indonesia)
+# ==========================================
+# Formatting: MiniMessage - https://docs.advntr.dev/minimessage/format
+#   Colors: <red>, <gray>, <#ff8800>   Styles: <bold>, <italic>   Gradients: <gradient:#ffaa00:#ff5555>Text</gradient>
+# Classic color codes like &c or &#ff8800 still work as well.
+# Placeholders: %player% (owner of the grave), %x% %y% %z% %world%, %time% (time left), %items%, %id%
+# Leave a message empty ("") to disable it. Missing texts fall back to English.
+# ==========================================
+
+prefix: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <dark_gray>»</dark_gray> "
+
+grave:
+  # Sent to the player after death
+  created: "<gray>Itemmu aman di dalam makam di <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>.<newline><gray>Makam akan hilang dalam <gold>%time%</gold>."
+  created_no_expire: "<gray>Itemmu aman di dalam makam di <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray>."
+  restored: "<green>Kamu mendapatkan kembali itemmu! <dark_gray>(%items% item)"
+  looted: "<gray>Kamu membuka makam milik <gold>%player%</gold>."
+  looted_owner: "<red>%player% membuka makammu!"
+  locked: "<red>Ini makam milik <gold>%player%</gold>. <gray>Terbuka dalam <gold>%time%</gold>."
+  locked_forever: "<red>Ini makam milik <gold>%player%</gold>."
+  expired: "<gray>Makammu di <gold>%x% %y% %z%</gold> telah hilang."
+  oldest_removed: "<gray>Makammu terlalu banyak, makam tertuamu telah hilang."
+  inventory_full: "<gray>Inventarismu penuh, beberapa item terjatuh."
+
+hologram:
+  # Lines above the grave, <newline> for a new line
+  text: "<gold>☠ <white>%player%</white> ☠</gold><newline><gray>%time%"
+  # %time% in the hologram when the grave never expires
+  no_expire: "<gray>R.I.P."
+
+time:
+  format_hours: "%h%h %m%m"
+  format_minutes: "%m%m %s%s"
+  format_seconds: "%s%s"
+
+commands:
+  list_header: "<gray>Makam milik <gold>%player%</gold>:"
+  list_entry: "<dark_gray>#%id%</dark_gray> <gold>%x% %y% %z%</gold> <dark_gray>(%world%)</dark_gray> <gray>%items% item · %time%"
+  list_entry_teleport: " <click:run_command:'/graves teleport %id%'><hover:show_text:'<green>Teleportasi'><green>[Teleportasi]</green></hover></click>"
+  list_empty: "<gray>Tidak ada makam yang ditemukan."
+  teleported: "<gray>Teleportasi ke makam <gold>#%id%</gold>."
+  not_found: "<red>Makam <gold>#%id%</gold> tidak ditemukan."
+  player_not_found: "<red>Pemain <gold>%player%</gold> tidak ditemukan."
+  usage: "<gray>Penggunaan: <gold>/graves</gold> <dark_gray>[list [pemain] | compass | teleport <id> | reload]"
+  reload_success: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>konfigurasi dimuat ulang!"
+  no_permission: "<red>Kamu tidak punya izin untuk memakai perintah ini."
+  players_only: "<red>Perintah ini hanya bisa dipakai oleh pemain."
+  help: "<gradient:#ffaa00:#ff5555><bold>BetterRIP</bold></gradient> <gray>- saat kamu mati, itemmu disimpan di dalam makam.<newline><gold>Klik kanan</gold> <gray>makammu untuk mendapatkan kembali itemmu.<newline><gold>/graves</gold> <gray>- makam-makammu<newline><gold>/graves compass</gold> <gray>- kompas makam di action bar nyala/mati<newline><gold>/graves list [pemain]</gold> <gray>- makam milik pemain (admin)<newline><gold>/graves teleport [id]</gold> <gray>- teleportasi ke makam (admin)<newline><gold>/graves reload</gold> <gray>- muat ulang konfigurasi dan pesan (admin)"
+
+compass:
+  # Action bar: %arrow% = direction to the grave, %distance% = blocks, also %x% %y% %z% %world%
+  text: "<gold>☠</gold> <gray>Makam</gray> <gold><bold>%arrow%</bold></gold> <white>%distance%m"
+  other_world: "<gold>☠</gold> <gray>Makammu ada di <gold>%world%"
+  enabled: "<gray>Kompas makam <green>diaktifkan</green>."
+  disabled: "<gray>Kompas makam <red>dinonaktifkan</red>. <dark_gray>/graves compass"
+
+tips:
+  grave: "<gray>Tips: <gold>klik kanan</gold> <gray>makammu untuk mendapatkan kembali itemmu. Panah di action bar menunjukkan jalan, <gold>/graves</gold> <gray>menampilkan semua makammu."
+
+# Shown to admins (betterrip.admin) when they join and a new version exists
+update:
+  available: "<gray>Versi baru BetterRIP tersedia: <gold>%version%</gold> <click:open_url:'%url%'><hover:show_text:'<green>Buka Modrinth'><green><bold>[Download]</bold></green></hover></click>"
+  downloaded: "<gray>BetterRIP <gold>%version%</gold> telah diunduh dan akan dipasang saat server dimulai ulang."
