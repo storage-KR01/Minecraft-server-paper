@@ -50,3 +50,19 @@ Paper Done lần đầu ở thư mục gốc lúc 10:10:18 UTC. save-all flush p
 ## Đồng bộ dữ liệu công khai
 
 Ngày 16/12/2026 lúc 12:15:11 UTC, Paper xác nhận lưu world bằng save-all flush. Commit beceefb chứa dữ liệu gameplay, whitelist và các dimension. Dữ liệu được thu khi server vẫn chạy. Đã kiểm tra 12.510 mục trong các region thay đổi bằng giải nén, kiểm tra JSON, NBT nén và SQLite quick_check. Không mô phỏng khôi phục đăng nhập hoặc đối chiếu vật phẩm trong game.
+
+## 2026-12-17 UTC · Rương, balo và Chunky
+
+Paper 26.3 đạt Done lúc 16:58 UTC sau khi dừng an toàn và sao lưu. 14 plugin gồm SortedChest 2.0 và GlowingOres 1.0.0 đã bật. ops/verify kiểm tra hash, whitelist, cấu hình và SQLite thành công. Geyser đăng ký bốn skin và tạo gói có đủ bốn PNG. Có người chơi vào qua Geyser và Floodgate lúc 18:51 UTC. Chưa xác minh bằng mắt texture, ánh sáng quặng hay thao tác rương trên client. Cần thử nâng cấp, chuyển đồ, đóng mở, sắp xếp, chặn phá khi còn đồ và kiểm tra tồn kho qua restart.
+
+Chunky square Overworld tâm 0,0 hoàn tất 11/11. Mỗi mốc đã save-all flush, kiểm tra minecraft:full trong phạm vi và đối chiếu SHA GitHub. Không thiếu chunk nào. Số đếm dưới đây chỉ tính các chunk giao với hình vuông yêu cầu, có thể khác số Chunky xử lý ở biên.
+
+|Bán kính|Chunk đã kiểm tra|Commit|
+|---:|---:|---|
+|3500|191844|49df402|
+|4000|251001|2653f17|
+|4500|318096|85bd9c1|
+|5000|391876|c5c26b8|
+|5500|473344|6d45c18|
+
+Đến 20:30 UTC không có ERROR hoặc Exception. Có cảnh báo offline mode, ba cảnh báo ICE errno=101 và 15 cảnh báo chuyển động ngựa. Spark lúc 20:30 ghi nhận TPS 15 phút đạt 20, MSPT trung vị một phút 5,5 ms và p95 7,3 ms.
