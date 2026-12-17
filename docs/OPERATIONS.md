@@ -55,7 +55,7 @@ Khôi phục theo [INSTALLATION.md](INSTALLATION.md). Bản native dùng trực 
 
 ### Tạo trước Overworld theo 8 đợt
 
-ops/chunky-batches.py điều khiển Chunky cho vùng square tâm 0,0, tăng bán kính từ 500 đến 4000 block, mỗi lần 500. Mỗi đợt chờ Chunky hoàn tất, save-all flush, đọc trạng thái chunk từ region rồi chỉ stage các tệp địa hình và POI. Không đưa playerdata, danh sách người chơi hay khóa lên Git. Kiểm tra SHA nhánh version26-3 trên GitHub trước khi bắt đầu đợt kế tiếp.
+ops/chunky-batches.py điều khiển Chunky cho vùng square tâm 0,0, tăng bán kính từ 500 đến 5500 block, mỗi lần 500. Mỗi đợt chờ Chunky hoàn tất, save-all flush, đọc trạng thái chunk từ region rồi chỉ stage các tệp địa hình và POI. Không đưa playerdata, danh sách người chơi hay khóa lên Git. Kiểm tra SHA nhánh version26-3 trên GitHub trước khi bắt đầu đợt kế tiếp.
 
 Xem tiến độ qua `journalctl -fu mc-chunky-batches`, `ops/console chunky progress` và `git log -10 --oneline`. Dùng `ops/console chunky pause` để yêu cầu dừng tạo trước. Nếu cần dừng cả quy trình, dừng mc-chunky-batches trước rồi pause Chunky. Không dừng mc-paper để tạm dừng Chunky.
 

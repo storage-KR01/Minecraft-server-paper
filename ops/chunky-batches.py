@@ -131,7 +131,7 @@ def publish(r):
     if any(not re.fullmatch(str(BASE)+r'/(region|poi)/r\.-?\d+\.-?\d+\.mca',p) for p in staged):
         raise RuntimeError('Unexpected file staged')
     if staged:
-        print(git('commit','-m',f'world: Chunky square radius {r} at 0,0 ({r//500}/8)','--quiet'),flush=True)
+        print(git('commit','-m',f'world: Chunky square radius {r} at 0,0 ({r//500}/11)','--quiet'),flush=True)
     sha=git('rev-parse','HEAD')
     for delay in (0,15,45,120):
         time.sleep(delay)
@@ -146,15 +146,15 @@ def publish(r):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
-    parser.add_argument('first',type=int,choices=range(500,4001,500))
+    parser.add_argument('first',type=int,choices=range(500,5501,500))
     parser.add_argument('--adopt',action='store_true')
     opts=parser.parse_args()
     lock=open('.git/chunky-batches.lock','w')
     fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-    for radius in range(opts.first,4001,500):
+    for radius in range(opts.first,5501,500):
         checkrepo()
         print('START',radius,flush=True)
         watch(radius,opts.adopt and radius==opts.first)
         publish(radius)
         command('spark tps')
-    print('DONE 8/8',flush=True)
+    print('DONE 11/11',flush=True)
