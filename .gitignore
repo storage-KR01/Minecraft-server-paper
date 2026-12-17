@@ -38,3 +38,6 @@
 /plugins/Geyser-Spigot/locales/deprecated.json
 /plugins/.paper-remapped/
 /plugins/Veinminer/update/*.jar
+
+/plugins/Geyser-Spigot/cache/player_skulls.mcpack
+/plugins/Geyser-Spigot/cache/player_skulls/*.png

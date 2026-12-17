@@ -16,7 +16,7 @@ Trong bảng, J là Java 26.3, B là Bedrock qua Geyser. “Chờ” là đã n�
 |[TeaWaystones](https://modrinth.com/plugin/teawaystones)|1.0.9|Chế tạo, đặt và tương tác, không cần lệnh quản trị|TeaWaystones/config.yml|J / B chờ|
 |[BackPacksPlus](https://modrinth.com/plugin/backpacks-plus)|2.1.0|/bp, backpacks.use và backpacks.craft theo cấp, không give/admin|BackPacksPlus/backpacks.yml và config.yml|SQLite đạt, J / B chờ|
 |[GlowingOres](../src/glowingores/GlowingOres.java)|1.0.0 nội bộ|Tự động khi nhìn thấy quặng lộ thiên, không cần lệnh|Mã nguồn, Paper API 26.3|J hiển thị sáng, B hạt sáng, chờ kiểm tra client|
-|[SortedChest](../src/SortedChest.java)|1.0 nội bộ|Công thức Survival, tự sắp khi người cuối đóng, không lệnh|Mã nguồn, Paper API 26.3|Biên dịch và bật, J / B chờ|
+|[SortedChest](../src/SortedChest.java)|2.0 nội bộ|Nâng cấp và sắp xếp Survival, tự sắp khi người cuối đóng, không lệnh|Mã nguồn, Paper API 26.3|Biên dịch và bật, J / B chờ|
 |[DynLight](https://modrinth.com/plugin/dynlight)|0.1.0|Cầm đuốc, gửi block ảo, không lệnh|DynLight/config.yml|J / B chờ, chưa xác nhận Geyser dịch ánh sáng|
 |[TimeBar](https://modrinth.com/plugin/timebar)|1.5.2|Boss bar tự hiện, không cần đồng hồ|TimeBar/config.yml|J / B chờ|
 |[AnvilEnhanced](https://modrinth.com/plugin/anvilenhanced)|3.0.4|Đe và XP, group.default. Không cần ProtocolLib khi bỏ bypass|AnvilEnhanced/config.yml và Ranks/default.yml|Đã nạp rank, J / B chờ|
@@ -27,7 +27,9 @@ Spark tích hợp Paper. Không cần ViaVersion hoặc ViaBackwards cho cặp g
 
 - Waystone có ba hàng OEO / EBE / OCO. O là obsidian, E là mắt Ender, B là nến xanh nhạt, C là la bàn.
 - Balo dùng rương giữa tám da, 27 ô. Bao quanh bằng tám thỏi vàng để có 45 ô rồi tám kim cương để có 108 ô. Chặn player head, bundle và shulker box thường. Thử cả vật phẩm nhuộm màu, Shift-click, kéo thả, touch, thoát bất ngờ, chết khi đeo và mở đồng thời. Chưa chứng minh chống mọi kiểu lồng hoặc nhân đôi.
-- Rương tự sắp dùng một rương giữa bốn thỏi sắt theo hình dấu cộng. Đặt thêm rương liền cạnh cùng hướng để nâng từ 27 lên 54 ô theo cơ chế vanilla. Không có cấp dung lượng trên 54 ô. Khi phá và đặt lại có thể mất thuộc tính sắp xếp. Không dùng cho hệ thống lọc phụ thuộc vị trí ô.
+- Chế tạo rương tự sắp bằng một rương giữa bốn thỏi sắt hình dấu cộng. Rương sắp theo mã vật phẩm khi người cuối đóng. Với rương thường, cúi và dùng gậy để sắp một lần. Tránh dùng trên bộ lọc phụ thuộc vị trí ô.
+- Trong Survival, cúi và dùng một kim cương thường lên rương để thêm 27 ô. Cúi và mở tay chính trống để vào ngăn phụ của nửa rương vừa chạm. Rương đơn đạt 54 ô, rương đôi tối đa 108 ô nếu nâng cả hai nửa. Hopper chỉ dùng ngăn chính. Mỗi ngăn phụ chỉ cho một người mở. Dữ liệu nằm trong block entity. Lấy hết đồ ngăn phụ và đóng trước khi phá. Phá rương sẽ mất nâng cấp và thuộc tính tự sắp. Không gỡ hoặc hạ phiên bản SortedChest khi còn đồ trong ngăn phụ.
+- [Ánh xạ đầu tùy chỉnh của Geyser](https://geysermc.org/wiki/geyser/custom-skulls/) dùng bốn skin_hash tại plugins/Geyser-Spigot/custom_mappings/backpacks.json theo Texture của BackPacksPlus. Nếu thay Texture, đồng bộ hash rồi khởi động lại. Gói Bedrock được tạo tự động.
 - BetterRIP giữ khóa chủ sở hữu đến lúc xóa sau 600 giây. Không cho killer mở, không drop khi timeout, không teleport. Không cấp quyền ghi đè. Kiểm thử hai người trước và sau mốc 600 giây, lặp khi unload và restart.
 - Đe tăng tối đa Efficiency VI và Unbreaking IV, giữ chi phí vanilla và giới hạn Too Expensive. Không ép resource pack.
 

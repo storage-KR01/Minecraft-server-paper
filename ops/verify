@@ -29,3 +29,15 @@ for db in ['BackPacksPlus/backpacks.db']:
 print('Hashes, staging properties, access lists, graves config, Floodgate and SQLite OK')
 PY
 for cmd in "gamerule minecraft:players_sleeping_percentage" "gamerule minecraft:keep_inventory" "gamerule minecraft:command_blocks_work" "gamerule minecraft:pvp" "plugins" "geyser version" "chunky progress" "spark tps"; do ops/console "$cmd"; done
+python3 - <<'PY'
+import json,yaml,zipfile,pathlib
+root=pathlib.Path('plugins/Geyser-Spigot')
+hashes=json.loads((root/'custom_mappings/backpacks.json').read_text())['skulls']['skin_hash']
+skins=yaml.safe_load(open('plugins/BackPacksPlus/backpacks.yml'))
+assert sorted(hashes)==sorted(v['Texture'].split('/')[-1] for v in skins.values())
+with zipfile.ZipFile(root/'cache/player_skulls.mcpack') as pack:
+ assert pack.testzip() is None
+ for h in hashes:
+  assert pack.read('skull_resource_pack/textures/blocks/'+h[:32]+'.png').startswith(b'\x89PNG')
+print('BackPacksPlus textures in Geyser pack:',len(hashes))
+PY
