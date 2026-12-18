@@ -1,0 +1,11 @@
+[Unit]
+Description=Save Paper gameplay to GitHub every 30 minutes UTC
+
+[Timer]
+OnCalendar=*-*-* *:00,30:00 UTC
+AccuracySec=10s
+Persistent=true
+Unit=mc-github-backup.service
+
+[Install]
+WantedBy=timers.target

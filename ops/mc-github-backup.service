@@ -1,0 +1,18 @@
+[Unit]
+Description=Save Paper gameplay to GitHub
+Wants=network-online.target
+After=network-online.target mc-paper.service
+
+[Service]
+Type=oneshot
+User=mcadmin
+WorkingDirectory=/home/mcadmin/minecraft-server-paper
+Environment=HOME=/home/mcadmin GIT_TERMINAL_PROMPT=0
+ExecStart=/usr/bin/python3 -u /home/mcadmin/minecraft-server-paper/ops/github-backup.py
+UMask=0077
+Nice=12
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+NoNewPrivileges=true
+PrivateTmp=true
+TimeoutStartSec=28min
