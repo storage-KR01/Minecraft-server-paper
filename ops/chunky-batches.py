@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Run increasing Chunky square radii for this Overworld, publish just terrain and POI."""
+"""Run increasing Chunky square radii for the selected dimension, publish just terrain and POI."""
 import argparse, os, shutil, subprocess, time, zlib, re, fcntl
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
 LOG=Path('logs/latest.log')
-BASE=Path('world/dimensions/minecraft/overworld')
+dimension='overworld'
+BASE=Path('world/dimensions/minecraft')/dimension
+limit=5500
 BRANCH='version26-3'
 os.environ['GIT_TERMINAL_PROMPT']='0'
 
@@ -49,12 +51,12 @@ def resources():
 def watch(r,adopt):
     start=mark()
     if not adopt:
-        for cmd in ['world world','shape square','center 0 0',f'radius {r}','start']:
+        for cmd in [f'world minecraft:{dimension}','shape square','center 0 0',f'radius {r}','start']:
             command('chunky '+cmd)
-        wait(start,rf'Task started in minecraft:overworld for the square region centered at 0, 0 with radius {r}\.',45)
+        wait(start,rf'Task started in minecraft:{dimension} for the square region centered at 0, 0 with radius {r}\.',45)
     else:
         s=LOG.read_text(errors='replace')
-        key=f'Task started in minecraft:overworld for the square region centered at 0, 0 with radius {r}.'
+        key=f'Task started in minecraft:{dimension} for the square region centered at 0, 0 with radius {r}.'
         if key not in s or 'Task started in ' in s.rsplit(key,1)[1]:
             raise RuntimeError('No matching task to adopt')
         start=len(s[:s.rindex(key)].encode())
@@ -75,12 +77,12 @@ def watch(r,adopt):
                     raise RuntimeError('Server restarted or no progress for 10 minutes')
                 continue
             if '[Chunky]' not in line: continue
-            if 'Task finished for minecraft:overworld.' in line:
+            if f'Task finished for minecraft:{dimension}.' in line:
                 print(line.strip(),flush=True)
                 return
             if 'Task paused for' in line or 'Task stopped for' in line:
                 raise RuntimeError(line)
-            if 'Task running for minecraft:overworld.' in line:
+            if f'Task running for minecraft:{dimension}.' in line:
                 last=time.monotonic()
                 if last-report>=60:
                     print(line.strip(),resources(),flush=True)
@@ -131,7 +133,7 @@ def publish(r):
     if any(not re.fullmatch(str(BASE)+r'/(region|poi)/r\.-?\d+\.-?\d+\.mca',p) for p in staged):
         raise RuntimeError('Unexpected file staged')
     if staged:
-        print(git('commit','-m',f'world: Chunky square radius {r} at 0,0 ({r//500}/11)','--quiet'),flush=True)
+        print(git('commit','-m',f'world: Chunky {dimension} square radius {r} at 0,0 ({r//500}/{limit//500})','--quiet'),flush=True)
     sha=git('rev-parse','HEAD')
     for delay in (0,15,45,120):
         time.sleep(delay)
@@ -148,13 +150,18 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('first',type=int,choices=range(500,5501,500))
     parser.add_argument('--adopt',action='store_true')
+    parser.add_argument('--dimension', choices=['overworld','the_nether'],default='overworld')
     opts=parser.parse_args()
+    dimension=opts.dimension
+    BASE=BASE.parent/dimension
+    limit=3000 if dimension=='the_nether' else 5500
+    if opts.first>limit: parser.error('First radius exceeds dimension limit')
     lock=open('.git/chunky-batches.lock','w')
     fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-    for radius in range(opts.first,5501,500):
+    for radius in range(opts.first,limit+1,500):
         checkrepo()
         print('START',radius,flush=True)
         watch(radius,opts.adopt and radius==opts.first)
         publish(radius)
         command('spark tps')
-    print('DONE 11/11',flush=True)
+    print(f'DONE {dimension} {limit//500}/{limit//500}',flush=True)
