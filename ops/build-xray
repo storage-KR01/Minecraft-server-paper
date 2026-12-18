@@ -1,0 +1,8 @@
+#!/bin/bash
+set -eu
+cd /home/mcadmin/minecraft-server-paper
+d=$(mktemp -d)
+trap 'rm -rf "$d"' EXIT
+javac -proc:none -cp "$(find libraries -name '*.jar' | paste -sd:)" -d "$d" src/xray/OreXRay.java
+jar cf "$d/ore.jar" -C "$d" local -C src/xray plugin.yml
+install -m 600 "$d/ore.jar" "${1:-plugins/OreXRay.jar}"

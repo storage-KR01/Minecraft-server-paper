@@ -15,6 +15,7 @@ Trong bảng, J là Java 26.3, B là Bedrock qua Geyser. “Chờ” là đã n�
 |[BetterRIP](https://modrinth.com/plugin/betterrip/version/V5DkYblz)|1.5.0|Tương tác trực tiếp, /graves help, betterrip.use. Tắt betterrip.teleport, betterrip.open.others và betterrip.admin|BetterRIP/config.yml|J và B chờ gameplay, chế độ Bedrock bật|
 |[TeaWaystones](https://modrinth.com/plugin/teawaystones)|1.0.9|Chế tạo, đặt và tương tác, không cần lệnh quản trị|TeaWaystones/config.yml|J / B chờ|
 |[BackPacksPlus](https://modrinth.com/plugin/backpacks-plus)|2.1.0|/bp, backpacks.use và backpacks.craft theo cấp, không give/admin|BackPacksPlus/backpacks.yml và config.yml|SQLite đạt, J / B chờ|
+|[OreXRay](../src/xray/OreXRay.java)|1.0.0 nội bộ|/xray, quyền orexray.use mặc định cho người chơi|Paper API 26.3|Chờ kiểm tra hiển thị Java và Bedrock|
 |[GlowingOres](../src/glowingores/GlowingOres.java)|1.0.0 nội bộ|Tự động khi nhìn thấy quặng lộ thiên, không cần lệnh|Mã nguồn, Paper API 26.3|J hiển thị sáng, B hạt sáng, chờ kiểm tra client|
 |[SortedChest](../src/SortedChest.java)|2.0 nội bộ|Nâng cấp và sắp xếp Survival, tự sắp khi người cuối đóng, không lệnh|Mã nguồn, Paper API 26.3|Biên dịch và bật, J / B chờ|
 |[DynLight](https://modrinth.com/plugin/dynlight)|0.1.0|Cầm đuốc, gửi block ảo, không lệnh|DynLight/config.yml|J / B chờ, chưa xác nhận Geyser dịch ánh sáng|
@@ -46,3 +47,9 @@ Nếu chỉ muốn bộ bảy plugin, có thể tắt DynLight, AnvilEnhanced v�
 ## GlowingOres
 
 Dùng ops/build-ores để biên dịch sau lần chạy Paper đầu tiên. Bản đã biên dịch có trong plugins/GlowingOres.jar. Mỗi 10 tick, plugin tìm tối đa 16 khối quặng hoặc ancient debris trong bán kính 6 block tính từ mắt, chỉ xét chunk đã tải và mặt giáp không khí nhìn thấy được. Java dùng BlockDisplay không lưu xuống world với độ sáng 15. Người chơi Floodgate nhận hạt END_ROD tại bề mặt, không cần resource pack. Đây là hiệu ứng hiển thị, không làm sáng môi trường, thay block hoặc thay đổi loot. Cần kiểm tra thực tế trên từng thiết bị.
+
+## OreXRay
+
+Mặc định tắt cho từng người. Dùng `/xray` để đổi trạng thái, `/xray on` để bật, `/xray off` để tắt, `/xray status` để xem. Khi chết, dịch chuyển, đổi chiều không gian, thoát hoặc restart thì trạng thái tự tắt. Không cần OP.
+
+Trong bán kính 6 block quanh mắt, plugin gửi hình ảnh kính thay cho một số khối địa hình và hiện tọa độ quặng gần nhất. Khối thật, va chạm và vật phẩm rơi vẫn do server quản lý. Nên tắt trước khi đào để tránh nhầm loại khối hoặc tốc độ phá trên client. GlowingOres tiếp tục đánh dấu quặng lộ thiên độc lập. Dùng `ops/build-xray` để biên dịch sau khi đã có thư viện Paper. Không cần cấu hình riêng.

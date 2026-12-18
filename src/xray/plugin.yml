@@ -1,0 +1,12 @@
+name: OreXRay
+version: '1.0.0'
+api-version: '26.3'
+main: local.OreXRay
+commands:
+  xray:
+    description: Bật hoặc tắt chế độ nhìn quặng cá nhân
+    usage: /xray [on|off|status]
+    permission: orexray.use
+permissions:
+  orexray.use:
+    default: true
