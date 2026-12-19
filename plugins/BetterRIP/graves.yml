@@ -1,3 +1,95 @@
 # BetterRIP - all graves with their items. Do not edit while the server is running.
 
-next_id: 109
+next_id: 111
+graves:
+  '110':
+    owner: 00000000-0000-0000-0009-01f74bc0e026
+    owner_name: .snake_nguyen
+    world: b62ff18a-3525-405d-9200-07dab94c30ed
+    x: -940
+    y: -1
+    z: 394
+    created: 1797650958655
+    experience: 217
+    previous: ''
+    items:
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZiVZBfkJNYFJ+Tn87MwJqcX5pXwsDAIMgAAHJYIBU9AAAA
+      slot: 0
+    - data: H4sIAAAAAAAA/03KQQ5AMBAF0E8jkdpInMMFrJ3BftIOmuiM6DiPq7L01s8DDt1MRgtfJakAw9OiThF9TsLhotWmsic+okMT9BYDUHn4oPlUYbHi/jdSpo2/MwIvXaqHQF4AAAA=
+      slot: 1
+    - data: H4sIAAAAAAAA/0XKMQqAMAwF0K9FkIogehtnz+AqoY3SoYm0FbyNV9XNNz8LGHQLFVo55aACTE+LOniMMQi7RHuZQ1LZ6GaDxuklBUBlYZ3GU4WlZIPh354iHfydHngB/ExlM2AAAAA=
+      slot: 2
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCem5mXmlyUmFZiVZ6RWZIan1xanAFUwczAmpxfmlfCwMDAwwAAr7hNxEAAAAA=
+      slot: 3
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCfm5mXmlyUmFZiVZJflJzBzMCanF+aV8LAwGDAAAAMHrBROAAAAA==
+      slot: 4
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCYm5mXmlyUmFZilV6UmJdZksrMwJqcX5pXwsDAIMIAAP9fKAc6AAAA
+      slot: 5
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilZSYnZoSX5BfkliSz8zAmpxfmlfCwMDAzgAAJMlU8z8AAAA=
+      slot: 6
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCdm5mXmlyUmFZiVZCfmVeSmhKfUpRZUFySn5fKzMCanF+aV8LAwMDKAADA3hY4RAAAAA==
+      slot: 7
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZilV6UWJaaw8zAmpxfmlfCwMDAxAAAjZf4bzkAAAA=
+      slot: 8
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCfm5mXmlyUmFZiVVySmZzNzMCanF+aV8LAwMDGAACCOMRbOAAAAA==
+      slot: 9
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCXm5mXmlyUmFZilZJZVMLMwJqcX5pXwsDAwMkAAJNI5iM3AAAA
+      slot: 10
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCYm5mXmlyUmFZilZOaWJKRWsTMwJqcX5pXwsDAwMMAACHpzps6AAAA
+      slot: 11
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCXm5mXmlyUmFZilZSamsbMwJqcX5pXwsDAwMQAAAydu5g3AAAA
+      slot: 12
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZyflJSTWlySn5fKzMCanF+aV8LAwODAAAAAq6qsPgAAAA==
+      slot: 13
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCXm5mXmlyUmFZilZyfmMPMwJqcX5pXwsDAYMAAAOoHlV43AAAA
+      slot: 14
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCUm5mXmlyUmFZiVZRYHp9ZlJ/HzMCanF+aV8LAwCDAAACFDds/OwAAAA==
+      slot: 15
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZiVZRYHp+cX1CQWsTMwJqcX5pXwsDA4MAAAN79Vik9AAAA
+      slot: 16
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCdm5mXmlyUmFZilZyflJSTmhKfkppaUJyTWJLKzMCanF+aV8LAwCDPAACLciTsRAAAAA==
+      slot: 17
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCfm5mXmlyUmFZiVZJflJzBzMCanF+aV8LAwMDGAAB5j6zYOAAAAA==
+      slot: 18
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilVmUnxefmZeeX8LMwJqcX5pXwsDAwMcAAK0vU1g9AAAA
+      slot: 19
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZiVZRYHp+cX1CQWsTMwJqcX5pXwsDA4MAAAN79Vik9AAAA
+      slot: 20
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCYm5mXmlyUmFZilZKZmJufl8LMwJqcX5pXwsDAwMsAAEQqXTQ6AAAA
+      slot: 21
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZiVVxSlJmXzszAmpxfmlfCwMCgygAAy6mh/DkAAAA=
+      slot: 22
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZiVZRYHp+cX1CQWsTMwJqcX5pXwsDAwMkAAJIJ7Qg9AAAA
+      slot: 23
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZyflJSTWlySn5fKzMCanF+aV8LAwODAAAAAq6qsPgAAAA==
+      slot: 24
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZyflJSTWlySn5fKzMCanF+aV8LAwODAAAAAq6qsPgAAAA==
+      slot: 25
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCUm5mXmlyUmFZilZiXklqcWZLKzMCanF+aV8LAwGDMAACVV0xQOwAAAA==
+      slot: 26
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCUm5mXmlyUmFZilVmUnxefWJHKzMCanF+aV8LAwMDIAAAeGENxOwAAAA==
+      slot: 27
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCXm5mXmlyUmFZilZSfl8rMwJqcX5pXwsDA4MAAAIKJ0gw3AAAA
+      slot: 28
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCXm5mXmlyUmFZilZSfl8rMwJqcX5pXwsDA4MAAAIKJ0gw3AAAA
+      slot: 29
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZyflJSTWlySn5fKzMCanF+aV8LAwODAAAAAq6qsPgAAAA==
+      slot: 30
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZiVVyanlgUn5yYl8rMwJqcX5pXwsDAwMgAAHQQfWA9AAAA
+      slot: 31
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilZNYkFkcn5NYVZqTyczAmpxfmlfCwMDAzgAAw0D27j8AAAA=
+      slot: 32
+    - data: H4sIAAAAAAAA/03LMQ7CMAxA0V9SJJQuSCw9CzMnYGBFVmJoJGKjJnAdrsrat78IgekiXW66tuIGp9+BXcnMtZimVR79nItUt3xvi3/1Fdgn/1gHhkhMXt9uar0FjpsjVZ4K4xX+jmwudmYAAAA=
+      slot: 33
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilZNYkFkcn5NYVZqTyczAmpxfmlfCwMDgwAAAAZnOUT8AAAA=
+      slot: 34
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZyflJSTWlySn5fKzMCanF+aV8LAwODAAAAAq6qsPgAAAA==
+      slot: 35
+    - data: H4sIAAAAAAAA/0XKQQ5AMBAF0E8jkdpI6jTWzmArox3SRWek6jyuipX1exYw6CYqNHM+owrg7hZ1DBhSFPaZtjLGrLKsquU0aLxeUgBUFtZrOlRYPuj/HyjRzu9xwANHM/OxYgAAAA==
+      slot: 36
+    - data: H4sIAAAAAAAA/0XLMQqAMAxG4V9FkLoIDt7F2TO4SmhjCdhEaj2PV9XN+X3PAQ36hQqtnC8xBcanQy0BUxJln2kvs2TT7eAYRePVoPV2awFQOThv6TRlLV8Y/iVQosifGYEXSQPgHWUAAAA=
+      slot: 37
+    - data: H4sIAAAAAAAA/0XLMQ6DMAwF0N9GSFVYkJi4CnPP0LWyjAFLxEaJe55etd3Y38tAQv+koJfUpm7A+H3grgumoiZcaY1Zq9ubd2lxHhSS0LF/LADcMjJ7Od3EoiUMV1qo0CZ/MwI/EKO1kmcAAAA=
+      slot: 38
+    - data: H4sIAAAAAAAA/0XLQQ5AMBAF0E8jkdpIxGWsncFWJjVoojNS4zyuys7+PQ84NCMZTZyvqAJ0T40yLuhTFA6ZVhtiVpl3PhKbQxX0FgNQePig6VRhscuh/cNCiTb+TAe87GlbsWMAAAA=
+      slot: 39
