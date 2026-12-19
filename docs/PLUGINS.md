@@ -53,3 +53,18 @@ Dùng ops/build-ores để biên dịch sau lần chạy Paper đầu tiên. B�
 Mặc định tắt cho từng người. Dùng `/xray` để đổi trạng thái, `/xray on` để bật, `/xray off` để tắt, `/xray status` để xem. Khi chết, dịch chuyển, đổi chiều không gian, thoát hoặc restart thì trạng thái tự tắt. Không cần OP.
 
 Trong bán kính 6 block quanh mắt, plugin gửi hình ảnh kính thay cho một số khối địa hình và hiện tọa độ quặng gần nhất. Khối thật, va chạm và vật phẩm rơi vẫn do server quản lý. Nên tắt trước khi đào để tránh nhầm loại khối hoặc tốc độ phá trên client. GlowingOres tiếp tục đánh dấu quặng lộ thiên độc lập. Dùng `ops/build-xray` để biên dịch sau khi đã có thư viện Paper. Không cần cấu hình riêng.
+
+## Nâng cấp balo trên Bedrock
+
+BackpackBridge 1.0.0 chạy trên Paper 26.3 cùng BackPacksPlus 2.1.0 và Floodgate. Giữ cấu hình texture Geyser. Người chơi Java có thể tiếp tục chế tạo bình thường hoặc dùng lệnh.
+
+1. Mở balo một lần để tạo ID rồi đóng lại. Cầm đúng một balo ở tay chính, đứng trong phạm vi 4 block từ bàn chế tạo ở chế độ Sinh tồn.
+2. Để nguyên liệu thường trong túi đồ nhân vật. Không đặt chúng trên bàn hay trong balo. Đóng các giao diện.
+3. Gõ `/bpupgrade` một lần cho mỗi cấp. Basic lên Advanced tốn 8 thỏi vàng (27 → 45 ô). Advanced lên Mega tốn 8 kim cương (45 → 108 ô).
+4. Mở lại balo để kiểm tra. Mỗi lần nâng thành công có 5 giây chờ.
+
+Với người chơi Floodgate, plugin ẩn riêng kết quả nâng cấp ở bàn chế tạo để tránh lỗi Geyser khi đọc ItemStackRequestPacket. Lệnh dùng công thức trên ma trận riêng của Paper. Kết quả phải giữ ID, dữ liệu cũ và số ô đã dùng trước khi thay balo và trừ nguyên liệu trong cùng lần cập nhật túi. BackPacksPlus tiếp tục quản lý SQLite. Không sửa trực tiếp database. Khi thay BackPacksPlus hoặc đổi công thức, cần thử lại cả hai cấp.
+
+Quyền `backpackbridge.upgrade` mặc định bật. Lệnh kiểm tra thêm `backpacks.use.<cấp>` và `backpacks.craft.<cấp đích>`. Quyền `backpackbridge.protect` mặc định tắt, dùng nếu muốn áp dụng hạn chế ở bàn cho Java. Không cần OP. Không có tệp cấu hình riêng.
+
+Chạy `ops/build-backpack` từ gốc repo để biên dịch thành `stage/BackpackBridge.jar`. Bản hoạt động nằm ở `plugins/BackpackBridge.jar`. Để gỡ, dừng Paper an toàn, chuyển riêng JAR này ra ngoài plugins rồi khởi động lại. Tránh nâng bằng bàn trên Bedrock nếu gỡ plugin trước khi Geyser có bản sửa được xác minh.

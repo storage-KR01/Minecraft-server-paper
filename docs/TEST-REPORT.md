@@ -66,3 +66,11 @@ Chunky square Overworld tâm 0,0 hoàn tất 11/11. Mỗi mốc đã save-all fl
 |5500|473344|6d45c18|
 
 Đến 20:30 UTC không có ERROR hoặc Exception. Có cảnh báo offline mode, ba cảnh báo ICE errno=101 và 15 cảnh báo chuyển động ngựa. Spark lúc 20:30 ghi nhận TPS 15 phút đạt 20, MSPT trung vị một phút 5,5 ms và p95 7,3 ms.
+
+## Nâng balo qua Geyser · 19/12/2026
+
+Trên Geyser 2.12.2 b1338, sáu lần ngắt kết nối ở bước giải mã kết quả crafting trong ItemStackRequestPacket. Log ghi ItemDefinition null. Chưa xác định ID gây lỗi. Giữ Geyser và texture hiện có. BackpackBridge chuyển riêng nâng cấp Bedrock sang lệnh phía Paper, không sửa bộ giải mã.
+
+Thử trên Paper 26.3-277 cách ly, SQLite mới, bot Java Survival và plugin kiểm thử điều khiển sự kiện. Bật quyền bảo vệ trên bot để thử cùng nhánh xử lý với Bedrock. Kết quả nâng ở bàn trả PLAYER_HEAD khi không bật và AIR khi bật. Khi thiếu vàng, thiếu quyền, còn đang mở giao diện hoặc mang hai balo cùng ID, lệnh từ chối. Thử gọi liên tiếp hai lần chỉ trừ 8 trong 9 thỏi vàng, Advanced giữ 22 táo chia hai ô và cùng ID. Khởi động lại, mở lại đủ táo. Nâng Mega trừ 8 trong 9 kim cương và giữ đủ đồ. Đọc số liệu bằng log Paper và SQLite do bot có cảnh báo giải mã một số gói. Chưa thử thao tác cảm ứng hoặc bắt tay bằng máy Bedrock thật. Không cấp đồ thử trên server chính.
+
+Trên máy chính, Paper khởi động hoàn tất lúc 08:13:09 UTC. BackPacksPlus, BackpackBridge 1.0.0, Floodgate và Geyser đã nạp. Lệnh /bpupgrade có trong trợ giúp. Cả 4 texture có trong resource pack. SQLite trước và sau khởi động lại đều qua integrity_check, đủ 6 ID cùng loại và nội dung. Không thay đổi thiết lập mạng.

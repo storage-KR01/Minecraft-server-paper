@@ -1,0 +1,7 @@
+#!/bin/bash
+set -euo pipefail
+d=$(mktemp -d)
+trap 'rm -rf "$d"' EXIT
+mkdir -p stage
+javac -proc:none -encoding UTF-8 -cp "plugins/floodgate-spigot.jar:$(find libraries -name '*.jar' | paste -sd:)" -d "$d" src/backpack/BackpackBridge.java
+jar cf stage/BackpackBridge.jar -C "$d" . -C src/backpack plugin.yml

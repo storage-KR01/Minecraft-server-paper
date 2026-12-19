@@ -1,0 +1,16 @@
+name: BackpackBridge
+version: 1.0.0
+main: server.backpack.BackpackBridge
+api-version: '26.3'
+depend: [BackPacksPlus, floodgate]
+commands:
+  bpupgrade:
+    description: Nâng balo cầm trên tay ở cạnh bàn chế tạo
+    usage: /bpupgrade
+    permission: backpackbridge.upgrade
+permissions:
+  backpackbridge.upgrade:
+    default: true
+  backpackbridge.protect:
+    description: Use the Bedrock crafting restriction for a Java player too
+    default: false
