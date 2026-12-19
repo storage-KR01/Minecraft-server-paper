@@ -74,3 +74,11 @@ Trên Geyser 2.12.2 b1338, sáu lần ngắt kết nối ở bước giải mã 
 Thử trên Paper 26.3-277 cách ly, SQLite mới, bot Java Survival và plugin kiểm thử điều khiển sự kiện. Bật quyền bảo vệ trên bot để thử cùng nhánh xử lý với Bedrock. Kết quả nâng ở bàn trả PLAYER_HEAD khi không bật và AIR khi bật. Khi thiếu vàng, thiếu quyền, còn đang mở giao diện hoặc mang hai balo cùng ID, lệnh từ chối. Thử gọi liên tiếp hai lần chỉ trừ 8 trong 9 thỏi vàng, Advanced giữ 22 táo chia hai ô và cùng ID. Khởi động lại, mở lại đủ táo. Nâng Mega trừ 8 trong 9 kim cương và giữ đủ đồ. Đọc số liệu bằng log Paper và SQLite do bot có cảnh báo giải mã một số gói. Chưa thử thao tác cảm ứng hoặc bắt tay bằng máy Bedrock thật. Không cấp đồ thử trên server chính.
 
 Trên máy chính, Paper khởi động hoàn tất lúc 08:13:09 UTC. BackPacksPlus, BackpackBridge 1.0.0, Floodgate và Geyser đã nạp. Lệnh /bpupgrade có trong trợ giúp. Cả 4 texture có trong resource pack. SQLite trước và sau khởi động lại đều qua integrity_check, đủ 6 ID cùng loại và nội dung. Không thay đổi thiết lập mạng.
+
+## Trở lại bàn chế tạo thủ công · 19/12/2026
+
+Phần này thay thế hướng dẫn nâng cấp bằng lệnh ở lần thử trước. Đã bỏ BackpackBridge. PackPreview chỉ thay đổi gói hiển thị ô số 0 của bàn 3×3 cho bản Bedrock, không can thiệp sự kiện chế tạo hoặc cập nhật túi đồ.
+
+Trên Paper cách ly cùng BackPacksPlus 2.1.0, PacketEvents 2.15.1 và Floodgate, bộ thử đặt nguyên liệu vào ma trận rồi bot Java nhấc kết quả. Khi ép bật nhánh xem trước của Bedrock trên bot, gói gửi đi không còn profile ở ô kết quả, trong khi vật phẩm trên server vẫn có profile. Thử Basic → Advanced → Mega, mỗi lần nhấc đều làm trống 9 ô, trả đúng một balo, giữ ID và 22 táo. Vàng và kim cương đều từ 9 còn 1. Khi chạy đối chứng Java không bật nhánh đó, bot có cảnh báo đọc gói và bỏ qua lần nhấp đầu. Đóng bàn trả nguyên liệu. Kết nối lại để thử thành công Basic → Advanced với profile giữ nguyên. Đối chiếu bằng log Paper. Đây là thử nghiệm nhánh hiển thị trên bản sao, chưa xác nhận trực tiếp thao tác cảm ứng và quá trình giải mã ở Geyser bằng máy Bedrock thật.
+
+Máy chính đạt Done lúc 08:27:46 UTC. Paper trả về lệnh không xác định khi kiểm tra /bpupgrade. BackPacksPlus và PackPreview đã nạp. SQLite trước và sau restart cùng 6 bản ghi, không đổi ID, loại hoặc nội dung. Bộ tài nguyên Geyser vẫn chứa cả 4 texture.

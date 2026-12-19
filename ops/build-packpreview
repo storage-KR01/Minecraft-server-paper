@@ -1,0 +1,8 @@
+#!/bin/bash
+set -euo pipefail
+cd /home/mcadmin/minecraft-server-paper
+d=$(mktemp -d)
+trap 'rm -rf "$d"' EXIT
+javac -proc:none -cp "plugins/floodgate-spigot.jar:$(find plugins -maxdepth 1 -name "packetevents-spigot-*.jar" |paste -sd:):$(find libraries -name "*.jar" |paste -sd:)" -d "$d" src/packpreview/PackPreview.java
+jar cf "$d/PackPreview.jar" -C "$d" server -C src/packpreview plugin.yml
+install -m 600 "$d/PackPreview.jar" "${1:-stage/PackPreview.jar}"
