@@ -1,39 +1,3 @@
 # BetterRIP - all graves with their items. Do not edit while the server is running.
 
 next_id: 195
-graves:
-  '194':
-    owner: 00000000-0000-0000-0009-01f74bc0e026
-    owner_name: .snake_nguyen
-    world: f660aef3-1ff6-4e29-b508-ce224c6121e9
-    x: -291
-    y: 26
-    z: -17
-    created: 1797909718138
-    experience: 565
-    previous: minecraft:lava[level=0]
-    items:
-    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCfm5mXmlyUmFZilVhUlF/OzMCanF+aV8LAwMDEAACTbKUGOAAAAA==
-      slot: 0
-    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilZdakpFaVJSYnM3MwJqcX5pXwsDA4MAAAI9luSI9AAAA
-      slot: 1
-    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCem5mXmlyUmFZilZyfn52aEp9bWlKSn8fMwJqcX5pXwsDAwMgAAP2VTSpAAAAA
-      slot: 2
-    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZilZRYnJhTwszAmpxfmlfCwMDAxAAAKWF9bjkAAAA=
-      slot: 3
-    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilZdakpFaVJSYnM3MwJqcX5pXwsDAIMoAAJ7MdeU9AAAA
-      slot: 4
-    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilZdakpFaVJSYnM3MwJqcX5pXwsDAwMkAAMORAgM9AAAA
-      slot: 5
-    - data: H4sIAAAAAAAA/02NQQrCMBBFvw2CxI2gCHoU157BrYzJWIcyMyVNwdt4VeOqbv/jvxeBgO2VKt24TOIG7D8bdJJxUjFOhZ71koXULd9HSQO9OWCdfLYKYBURk+voxlaniONyYksvsqo/EHBYwGyPwjSI9U3Qtf7ur0RKPbf9DHwBnbnnb5wAAAA=
-      slot: 6
-    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilZSYnZoSX5BfkliSz8zAmpxfmlfCwMAgxQAAOKU4DD8AAAA=
-      slot: 7
-    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZiVViaWFRSxczAmpxfmlfCwMAgxwAAV4/nUTkAAAA=
-      slot: 8
-    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilZSTmJxdXJKfl8rMwJqcX5pXwsDAwMgAAFdz7Fo9AAAA
-      slot: 9
-    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCem5mXmlyUmFZilZdakpFaFJ9UlJmcXczMwJqcX5pXwsDAwM4AAKIXKoFAAAAA
-      slot: 10
-    - data: H4sIAAAAAAAA/0XLQQ5AMBBG4R+RNLWRSBzG2hlsZbRDmuiMVJ3HVbGyft+zQIVmpEwTpzOoAN1tUAaPPgZhl2jNw6a7Z5kX1XxWqJ1ekgEUFtZpPFRYvtD+h6dIG7/GAA8cI3lbZAAAAA==
-      slot: 36
