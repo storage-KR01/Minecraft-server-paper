@@ -1,3 +1,41 @@
 # BetterRIP - all graves with their items. Do not edit while the server is running.
 
-next_id: 217
+next_id: 221
+graves:
+  '220':
+    owner: 00000000-0000-0000-0009-01f9cc0dbee2
+    owner_name: .Devils8215
+    world: b62ff18a-3525-405d-9200-07dab94c30ed
+    x: -859
+    y: 70
+    z: 376
+    created: 1797998289731
+    experience: 469
+    previous: ''
+    items:
+    - data: H4sIAAAAAAAA/03LsQmAMBAF0K9BkNgI4jLWzmArR3JKitxJEsFtXMERtbR/zwIG3UyFFk45qADD3aIOHmMMwi7RViYfKKr4lS42aJyeUgBUFtZpPFRYSjbof4Ei7fyZB3gBGPnuWmMAAAA=
+      slot: 0
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZyfn52aEp+UmprGzMCanF+aV8IA0ggABFe+tz4AAAA=
+      slot: 1
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilZ6fkxKfmZeeX8LMwJqcX5pXwsDAoMYAAAcJS589AAAA
+      slot: 3
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZiVZBfkliSz8zAmpxfmlfCwMAgwgAAjtPNjjkAAAA=
+      slot: 10
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilZSYnZoSX5BfkliSz8zAmpxfmlfCwMDAyAAAom4OpT8AAAA=
+      slot: 19
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZ6fkxKfV5qenlrCzMCanF+aV8LAwKDIAADgoUxnPgAAAA==
+      slot: 21
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCZm5mXmlyUmFZilZyfn52aEl+QX5SdnJFfwMzAmpxfmlfCwMDAxAAA5qV6QkIAAAA=
+      slot: 28
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZ6fkxKfV5qenlrCzMCanF+aV8LAwODAAAAG+6obPgAAAA==
+      slot: 30
+    - data: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCfm5mXmlyUmFZiVZJflJzBzMCanF+aV8LAwMDIAAC+Ge2XOAAAAA==
+      slot: 32
+    - data: H4sIAAAAAAAA/03LMQ5AQBBG4Z+NRFYjUbiL2hm0MnaHbLEzslbpLK6KTv2+ZwGDZqRME6cjqADdXaMMHn0Mwi7RmgcfKKr4eVHNh0Hl9JQMoLCwTuOuwvKF9rdQpI1fcwEP7AkdPmUAAAA=
+      slot: 36
+    - data: H4sIAAAAAAAA/03LMQqAMAxG4V9FkAoiuHkUZ8/gKqGNJWAT0Xoer6qj8/ueAyq0M2Va+LzEFBieBqUEjEmU/UlbnoJQMg3rzjGKxqtC7e3WDKBwcN7SYcqav9D/LkoU+TMd8AKBEwi3aAAAAA==
+      slot: 37
+    - data: H4sIAAAAAAAA/03LQQqDQAwF0G8HoYwggtuepOueodsSMrENdBJx4nl61bp0/14GEoYHBT1la+oGzL8rLlpwq2rCGy1xL0rVrbz4Iy3WL4Uk9Oy7BYAuI7PX1U0sWsJ0elTpLYcZgT8dJJdZagAAAA==
+      slot: 38
+    - data: H4sIAAAAAAAA/03LMQ6DMAwF0A9RJZQuSF04CzNn6IqsxJRI2K6CO3IWrlpG9vciEPCcyOnNdS+mwOvs0JaMQYpyqrT4mAuJaZ5X3oQ94JHspw6giYjJ5GvK6ntAfzsk9OHLHMAfxLFS0GYAAAA=
+      slot: 39
